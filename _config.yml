@@ -4,3 +4,15 @@ permalink: /:year/:month/:day/:title/
 future: true
 # GitHub Pages defaults (optional)
 plugins: []
+# 2026-12-01: keep non-site files out of the published site. Revert: remove this block.
+exclude:
+  - README.md
+  - scripts
+  - _cloudflare
+  - .github
+  - .gitignore
+  - .gitattributes
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
