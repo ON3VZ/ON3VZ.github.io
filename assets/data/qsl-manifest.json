@@ -518,5 +518,20 @@
     "mode": "SSB",
     "freq": "14.300",
     "rst": "59"
+  },
+  {
+    "id": "cx6tu-2026-07-13",
+    "image": "/assets/images/qsl/cx6tu-2026-07-13.jpg",
+    "fromCall": "CX6TU",
+    "fromName": "Boris Danilo Morrones Terra",
+    "qth": "Pueblo 19 de Abril, Rocha, GF25XP",
+    "country": "Uruguay",
+    "continent": "South America",
+    "date": "2026-07-13",
+    "time": "22:08z",
+    "band": "20m",
+    "mode": "FT8",
+    "freq": "14.074",
+    "rst": "-10"
   }
 ]
