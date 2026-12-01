@@ -1,0 +1,92 @@
+---
+layout: default
+title: ON3VZ The 12 Days of QRZ tracker
+permalink: /trackers/12-days-of-qrz/
+extra_css:
+  - /css/qrz12.css
+extra_js:
+  - /js/qrz12.js
+---
+<!-- QRZ12 2026-12-02: The 12 Days of QRZ tracker. Revert by deleting this file, css/qrz12.css, js/qrz12.js and the QRZ12 card in trackers.html -->
+
+<div class="q12-page">
+
+  <header class="q12-hero">
+    <div class="container">
+      <a class="q12-back" href="/trackers/">← All trackers</a>
+
+      <div class="q12-hero-top">
+        <div class="q12-badge" aria-hidden="true">12</div>
+        <div>
+          <h1 class="q12-hero-title">The 12 Days of QRZ</h1>
+          <p class="q12-hero-sub">QRZ.com winter event, 1 December 2026 to 28 February 2027</p>
+        </div>
+      </div>
+
+      <div class="q12-ended" id="q12Ended" hidden>
+        <strong>The event has ended.</strong> This page shows my final result.
+      </div>
+
+      <div class="q12-hero-main">
+        <div class="q12-score-box">
+          <div><span class="q12-score" id="q12Days">0</span><span class="q12-score-unit">/ 12 days</span></div>
+          <div class="q12-score-line" id="q12Status">&nbsp;</div>
+        </div>
+        <dl class="q12-facts">
+          <div><dt>Days on the air</dt><dd id="q12Worked">0</dd></div>
+          <div><dt>QSOs</dt><dd id="q12Qsos">0</dd></div>
+          <div><dt>Confirmed QSOs</dt><dd id="q12Conf">0</dd></div>
+          <div id="q12LeftBox"><dt>Days left</dt><dd id="q12Left">0</dd></div>
+        </dl>
+      </div>
+
+      <div class="q12-strip" id="q12Strip" aria-label="Twelve days, one light per confirmed day"></div>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <section class="q12-block" aria-labelledby="q12RulesH">
+      <h2 class="q12-h" id="q12RulesH">How it works</h2>
+      <p class="q12-note">Log at least one confirmed QSO in the QRZ Logbook on 12 different days between 1 December and 28 February. The days do not have to be consecutive. Band and mode endorsements work the same way: 12 confirmed days on that band or in that mode. More on <a href="https://www.qrz.com/awards/" target="_blank" rel="noopener">QRZ.com</a>.</p>
+      <p class="q12-note">Only contacts dated inside the event window count. A contact from the window that is confirmed later still counts. Dates are in UTC.</p>
+    </section>
+
+    <section class="q12-block" aria-labelledby="q12MatrixH">
+      <h2 class="q12-h" id="q12MatrixH">Band and mode matrix</h2>
+      <p class="q12-note">Each cell shows the confirmed days on that band and mode, out of 12. The bar fills as I get closer, and the cell turns green at 12. Click a cell to see the contacts behind it. My Class C licence covers these bands, and there is no phone on 30 m.</p>
+      <div class="q12-scroll"><table class="q12-table" id="q12Table"></table></div>
+      <p class="q12-note q12-legend">
+        <span class="q12-key"><i class="q12-dot q12-dot--done"></i> 12 days reached</span>
+        <span class="q12-key"><i class="q12-dot q12-dot--busy"></i> in progress</span>
+        <span class="q12-key"><i class="q12-dot"></i> nothing yet</span>
+        <span class="q12-key">n/a means not available on that band</span>
+      </p>
+    </section>
+
+    <section class="q12-block" aria-labelledby="q12CalH">
+      <h2 class="q12-h" id="q12CalH">Calendar</h2>
+      <p class="q12-note">Every day of the event. A filled day has a confirmed contact, an outlined day has contacts that are not confirmed yet. Click a day to see its contacts.</p>
+      <div class="q12-cal" id="q12Cal"></div>
+    </section>
+
+    <p class="q12-note q12-foot">This is my own tally from my QRZ Logbook export, so it updates with every log upload. 73 de ON3VZ</p>
+  </div>
+</div>
+
+<div class="q12-modal" id="q12Modal" hidden>
+  <div class="q12-modal-box" role="dialog" aria-modal="true" aria-labelledby="q12ModalTitle">
+    <div class="q12-modal-head">
+      <div>
+        <h3 class="q12-modal-title" id="q12ModalTitle"></h3>
+        <div class="q12-modal-sub" id="q12ModalSub"></div>
+      </div>
+      <button type="button" class="q12-modal-close" id="q12ModalClose" aria-label="Close">×</button>
+    </div>
+    <div class="q12-modal-tabs" id="q12ModalTabs">
+      <button type="button" data-view="day" class="is-on">By day</button>
+      <button type="button" data-view="dxcc">By DXCC</button>
+    </div>
+    <div class="q12-modal-body" id="q12ModalBody"></div>
+  </div>
+</div>

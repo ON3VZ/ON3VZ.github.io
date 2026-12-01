@@ -31,6 +31,20 @@ permalink: /trackers/
           <span style="font-family:var(--f-mono);font-size:0.6rem;color:var(--c-text-3);" id="trkOr80afScore"></span>
         </div>
       </a>
+      <!-- QRZ12 2026-12-02: remove this card to revert -->
+      <a class="blog-card" href="/trackers/12-days-of-qrz/" style="text-decoration:none;">
+        <div class="blog-card__inner">
+          <div class="blog-card__meta">
+            <span class="blog-card__tag">Award</span>
+            <span class="trk-status" id="trkQrz12Status">1 Dec 2026 to 28 Feb 2027</span>
+          </div>
+          <div class="blog-card__title">The 12 Days of QRZ</div>
+          <p class="blog-card__excerpt">QRZ.com winter event: a confirmed contact on 12 different days. A band and mode matrix shows where I still need days for the endorsements.</p>
+        </div>
+        <div class="blog-card__footer">
+          <span class="read-more">Open tracker →</span>
+        </div>
+      </a>
       <!-- CERTIFICATES 2026-10-20: remove this card to revert -->
       <a class="blog-card" href="/certificates/" style="text-decoration:none;">
         <div class="blog-card__inner">
@@ -56,5 +70,7 @@ permalink: /trackers/
     var ended = d.frozen || new Date().toISOString().slice(0, 10) > '2026-10-31';
     if (ended) { var s = document.getElementById('trkOr80afStatus'); s.textContent = 'Ended, final result'; s.className = 'trk-status trk-status--end'; }
   }).catch(function () {});
+  // QRZ12 2026-12-02: mark the card as ended after the window closes
+  if (new Date().toISOString().slice(0, 10) > '2027-02-28') { var q = document.getElementById('trkQrz12Status'); if (q) { q.textContent = 'Ended, final result'; q.className = 'trk-status trk-status--end'; } }
 })();
 </script>
