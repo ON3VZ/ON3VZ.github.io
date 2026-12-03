@@ -533,5 +533,20 @@
     "mode": "FT8",
     "freq": "14.074",
     "rst": "-10"
+  },
+  {
+    "id": "gb1xms-2026-12-03",
+    "image": "/assets/images/qsl/gb1xms-2026-12-03.jpg",
+    "fromCall": "GB1XMS",
+    "fromName": "Special Event Station",
+    "qth": "Skipsea Beach, East Yorkshire",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "date": "2026-12-03",
+    "time": "10:15z",
+    "band": "40m",
+    "mode": "SSB",
+    "freq": "7.150",
+    "rst": "59"
   }
 ]
