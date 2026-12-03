@@ -76,7 +76,7 @@ The radio held **17 channels**. Reading them back in the software was a little e
 - **Channel 3, "ON0AN An", was not ON0AN at all.** It was on 438.650, which is **ON0BEL**. Somewhere along the way I had typed the wrong name, and it was on Middle power while everything else was on High.
 - **Channel 14, ON0BXL, had the wrong tone:** 254.1 Hz instead of **131.8 Hz**. With that tone the repeater should not even open.
 - **ON0ORA was in twice**, once as ON0ORA and once as ORA_SVX, identical in every field.
-- **Three mixed repeaters:** ON0ANR (145.7625), ON0SNW and ON0DP carry digital traffic as well. On an FM-only radio you hear that as noise.
+- **Three mixed repeaters programmed as plain FM channels:** ON0ANR (145.7625), ON0SNW and ON0DP carry digital traffic as well. Without any filtering, an FM-only radio turns that into noise.
 - An old **club simplex channel** I no longer use.
 - In the VFO settings, **side B had a minus shift switched on**. Tune the VFO to a simplex frequency, press PTT, and you transmit 600 kHz lower without noticing.
 - The **tuning step was 5 kHz**, while Belgian repeaters sit on a 12.5 kHz raster (145.6375, 438.9875, and so on).
@@ -85,13 +85,28 @@ Nothing dramatic. But exactly the kind of small mess that makes you think a repe
 
 ## The rules: the same as for the other radios
 
-I used the same design rules as for the handheld. They are explained in detail in [FT-65 Part 1](/2026/11/30/ft-65-part-1-banks-and-download/), so here is the short version:
+I used the same design rules as for the handheld, with one exception for this radio. The rules are explained in detail in [FT-65 Part 1](/2026/11/30/ft-65-part-1-banks-and-download/), so here is the short version:
 
-1. **Only pure FM repeaters.** No repeaters that share the frequency with C4FM, DMR or D-STAR. Good repeaters, just not for an FM-only radio. That is why ON0WAL in Walem (Mechelen) is not in, even though it is close: it also runs C4FM with Wires-X.
+1. **Pure FM repeaters first.** A repeater that shares its frequency with C4FM, DMR or D-STAR sends digital traffic that an FM radio can only play as noise.
 2. **The tone on transmit only.** Enc QT/DQT gets the repeater tone, Dec QT/DQT stays on **None**. I would rather hear a little noise than miss a call because a repeater does not send its tone back.
 3. **SvxLink repeaters start with a star:** \*ON0BXL, \*ON0ORA, \*ON0DEN. One glance and you know the whole network hears you.
-4. **Eight-character names**, with V or U when a site has both bands: ON0ZK V, ON0ZK U1.
+4. **Eight-character names**, with V or U when a site has both bands: ON0ZK V, ON0ZK U1, ON0UBA V. Where the name is too long for a space, the band goes straight after it: ON0DEN2m.
 5. **The club frequency always on side A.** The radio has two sides. Side A stays on **WLD 2m (144.675)**, my club's simplex frequency. Side B is for the repeaters.
+
+### The exception: mixed repeaters with tone squelch
+
+Some strong repeaters around me run **FM and C4FM** on the same frequency: ON0UBA on the Zuidertoren in Brussels, ON0RCL in Leuven, ON0WAL in Walem and ON0DP in Boom. On the handheld I left them out. In the shack I wanted them, because they are among the best placed repeaters in the region.
+
+The trick is the **CTCSS tone on receive**. A repeater that sends its 131.8 Hz tone back when it repeats an FM signal gives you something to filter on, because digital C4FM traffic carries no CTCSS tone. So for these channels only, I set **Dec QT/DQT to 131.8** as well:
+
+- someone talks in **FM**: the repeater sends the tone, my squelch opens, I hear them;
+- someone talks in **C4FM**: no tone, my squelch stays closed, no noise.
+
+ON0UBA and ON0RCL are listed with 131.8 on both input and output. For ON0WAL and ON0DP I could not confirm it, so those two are a test. It only works when the repeater really sends the tone back. If the S-meter moves during a clear FM conversation but you hear nothing, that repeater does not send its tone: set Dec back to None for that channel and accept the occasional burst of digital noise.
+
+It does **not** work for ON0AN on 439.350 at the Bosto tower. That repeater shares its frequency with DMR and sends **no** tone on 70 cm, so there is nothing to filter on. It stays out. ON0ANR (145.7625) stays out for now as well: the club lists 131.8, a club news item mentions 67 Hz, and I want to be sure before I program it.
+
+### One more check: ON0LIR
 
 One question came up during the check: **is ON0LIR in Lier a mixed repeater?** An old channel name in my car radio said "DSTR". I checked the UBA data, the ON0.be list and RepeaterBook (updated in February 2026). All three list it as plain FM with 131.8 Hz, so it stays.
 
@@ -99,7 +114,7 @@ One question came up during the check: **is ON0LIR in Lier a mixed repeater?** A
 
 A shack radio has one big advantage over a handheld: it never moves. So the question is simple: what can I work from **this** antenna, at **this** height, with **50 W**?
 
-I started from what already works. ON0AND, ON0BEL, ON0WL, ON0LIR, ON0KVG, ON0HRT, ON0BXL, ON0ORA and ON0DEN are the same set as the home bank in the FT-65, and they were already in this radio.
+I started from what already works. ON0AND, ON0BEL, ON0WL, ON0LIR, ON0KVG, ON0HRT, ON0BXL, ON0ORA and ON0DEN are the same set as the home bank in the FT-65, and they were already in this radio. ON0DEN also has a 2 m repeater on 145.6125, only 23 km away, so that one is in too.
 
 For Brussels and the area around it I used a simple estimate: the **radio horizon**. VHF and UHF travel more or less in a straight line, so the higher both antennas are, the further they can see each other. A rule of thumb:
 
@@ -120,6 +135,9 @@ The site height and antenna height of every Belgian repeater are in the ON0.be l
 | ON0BT | Brussels | 35 km | 55 km | added |
 | ON0MSF | Ixelles | 40 km | 56 km | added |
 | ON0BTS | Wavre | 57 km | 65 km | added, borderline |
+| ON0UBA | Brussels, Zuidertoren | 35 km | 70 km | added (2 m and 70 cm), with tone squelch |
+| ON0RCL | Leuven | 40 km | 63 km | added, with tone squelch |
+| ON0GAL, ON0PAJ | Galmaarden | 52 km | 61 km | not added, listen first |
 | ON0TLO | Zichem | 48 km | 46 km | not added (and linked to ON0BEL anyway) |
 | ON0HAL | Halle | 50 km | 49 km | not added, listen first |
 | ON0BA | Boutersem | 58 km | 54 km | not added, listen first |
@@ -132,34 +150,40 @@ This is an estimate, not a guarantee. Buildings, trees and the shape of the land
 ## The new channel list
 
 <figure>
-<img src="/assets/images/amt920uv/after-memories.png" alt="KG-UV920P software showing the 16 new channels" loading="lazy">
-<figcaption>After: 16 channels. The club frequency first, then 2 m repeaters, then 70 cm, and the SvxLink repeaters at the end.</figcaption>
+<img src="/assets/images/amt920uv/after-memories.png" alt="KG-UV920P software showing the 22 new channels" loading="lazy">
+<figcaption>After: 22 channels. The club frequency first, then the FM repeaters by band, the SvxLink repeaters, and at the end the mixed repeaters with 131.8 in the Dec column.</figcaption>
 </figure>
 
 <div class="fx-table" markdown="1">
 
-| CH | Name | Output | Input | Tone (TX) | W/N |
-|---|---|---|---|---|---|
-| 1 | WLD 2m | 144.675 | simplex | none | Wide |
-| 2 | ON0HRT | 145.725 | 145.125 | 79.7 | Narrow |
-| 3 | ON0BT | 145.675 | 145.075 | 131.8 | Wide |
-| 4 | ON0ZK V | 145.6375 | 145.0375 | 131.8 | Wide |
-| 5 | ON0AND | 438.9875 | 431.3875 | 131.8 | Narrow |
-| 6 | ON0BEL | 438.650 | 431.050 | 131.8 | Wide |
-| 7 | ON0WL | 438.775 | 431.175 | 79.7 | Wide |
-| 8 | ON0LIR | 439.2875 | 431.6875 | 131.8 | Narrow |
-| 9 | ON0KVG | 439.3875 | 431.7875 | 131.8 | Narrow |
-| 10 | ON0MSF | 439.275 | 431.675 | 131.8 | Wide |
-| 11 | ON0BTS | 438.750 | 431.150 | 131.8 | Wide |
-| 12 | ON0ZK U1 | 438.825 | 431.225 | 131.8 | Wide |
-| 13 | ON0ZK U2 | 439.200 | 431.600 | 131.8 | Wide |
-| 14 | \*ON0BXL | 439.550 | 431.950 | 131.8 | Narrow |
-| 15 | \*ON0ORA | 438.800 | 431.200 | 131.8 | Wide |
-| 16 | \*ON0DEN | 439.0375 | 431.4375 | 79.7 | Narrow |
+| CH | Name | Output | Input | Enc (TX) | Dec (RX) | W/N |
+|---|---|---|---|---|---|---|
+| 1 | WLD 2m | 144.675 | simplex | none | none | Wide |
+| 2 | ON0HRT | 145.725 | 145.125 | 79.7 | none | Narrow |
+| 3 | ON0BT | 145.675 | 145.075 | 131.8 | none | Wide |
+| 4 | ON0ZK V | 145.6375 | 145.0375 | 131.8 | none | Wide |
+| 5 | ON0AND | 438.9875 | 431.3875 | 131.8 | none | Narrow |
+| 6 | ON0BEL | 438.650 | 431.050 | 131.8 | none | Wide |
+| 7 | ON0WL | 438.775 | 431.175 | 79.7 | none | Wide |
+| 8 | ON0LIR | 439.2875 | 431.6875 | 131.8 | none | Narrow |
+| 9 | ON0KVG | 439.3875 | 431.7875 | 131.8 | none | Narrow |
+| 10 | ON0MSF | 439.275 | 431.675 | 131.8 | none | Wide |
+| 11 | ON0BTS | 438.750 | 431.150 | 131.8 | none | Wide |
+| 12 | ON0ZK U1 | 438.825 | 431.225 | 131.8 | none | Wide |
+| 13 | ON0ZK U2 | 439.200 | 431.600 | 131.8 | none | Wide |
+| 14 | \*ON0BXL | 439.550 | 431.950 | 131.8 | none | Narrow |
+| 15 | \*ON0ORA | 438.800 | 431.200 | 131.8 | none | Wide |
+| 16 | \*ON0DEN | 439.0375 | 431.4375 | 79.7 | none | Narrow |
+| 17 | ON0UBA V | 145.750 | 145.150 | 131.8 | **131.8** | Wide |
+| 18 | ON0UBA U | 439.225 | 431.625 | 131.8 | **131.8** | Wide |
+| 19 | ON0RCL | 438.850 | 431.250 | 131.8 | **131.8** | Wide |
+| 20 | ON0DEN2m | 145.6125 | 145.0125 | 79.7 | none | Wide |
+| 21 | ON0WAL | 439.075 | 431.475 | 131.8 | **131.8** | Wide |
+| 22 | ON0DP | 145.7875 | 145.1875 | 131.8 | **131.8** | Wide |
 
 </div>
 
-Every channel: power **High**, Dec QT/DQT **None**, Mute Mode **QT**, Scrambler and Compander **OFF**, Scan Add **ON**. For the Brussels repeaters I could not confirm wide or narrow, so they are on Wide for now. If you sound distorted, try Narrow; if you sound quiet, try Wide.
+Every channel: power **High**, Mute Mode **QT**, Scrambler and Compander **OFF**, Scan Add **ON**. Dec QT/DQT is **None** everywhere except on the four mixed repeaters. For the Brussels repeaters and the new ones at the end I could not confirm wide or narrow, so they are on Wide for now. If you sound distorted, try Narrow; if you sound quiet, try Wide.
 
 ## Scan groups: the radio's version of zones
 
@@ -167,10 +191,10 @@ This radio has no banks or zones. It has one long list of 999 channels and **fou
 
 <div class="fx-how" markdown="1">
 <p class="fx-how-label">Scan Group tab</p>
-- **Group 1 (active):** CH-002 to CH-016, all repeaters
-- **Group 2:** CH-002 to CH-013, the normal repeaters only
+- **Group 1 (active):** CH-002 to CH-022, all repeaters
+- **Group 2:** CH-002 to CH-013, the normal FM repeaters only
 - **Group 3:** CH-014 to CH-016, the SvxLink repeaters only
-- **Group 4:** left as it was
+- **Group 4:** CH-017 to CH-022, the mixed repeaters and ON0DEN 2 m
 </div>
 
 <figure>
@@ -227,9 +251,9 @@ After four radios, this is my short list. It takes an evening, and you will be s
 - Read the radio and **save a backup** before you change anything.
 - Look for **duplicates** and **names that do not match the frequency**.
 - Check every **tone** against a current list (ON0.be, RepeaterBook, or the club that runs the repeater).
-- Remove repeaters that **share the frequency with digital modes** if your radio is FM only.
+- For repeaters that **share the frequency with digital modes**: use tone squelch if the repeater sends its tone back, otherwise leave them out of an FM-only radio.
 - Set the **step to 12.5 kHz** and switch off any **shift in the VFO**.
-- Use the **tone on transmit only**, unless you have a reason not to.
+- Use the **tone on transmit only**, unless you have a reason not to (like the mixed repeaters above).
 - Look at **scan resume**: carrier mode is usually what you want.
 - Switch off **remote kill, stun and automatic ID** if the radio has them.
 - Write, then **test on air**. A repeater that answers is the only real proof.
