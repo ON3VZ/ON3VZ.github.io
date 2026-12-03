@@ -132,9 +132,11 @@
     var cd = days(list, true), wd = days(list, false);
     var pct = Math.min(100, cd / CFG.goal * 100);
     var state = cd >= CFG.goal ? 'done' : (wd ? 'busy' : 'todo');
-    var sub = list.length ? plural(list.length, 'QSO') + (wd > cd ? ', ' + (wd - cd) + ' open' : '') : '&nbsp;';
+    var nconf = list.filter(function (q) { return q.conf; }).length;
+    var sub = list.length ? list.length + ' QSO' + (list.length === 1 ? '' : 's') + ' · ' + nconf + ' ✓' : '&nbsp;';
+    var tip = list.length ? plural(list.length, 'QSO') + ', ' + nconf + ' confirmed' + (wd > cd ? ', ' + plural(wd - cd, 'day') + ' waiting for confirmation' : '') : '';
     return '<td class="q12-cell q12-cell--' + state + (cls ? ' ' + cls : '') + '">' +
-      '<button type="button" data-band="' + (band || '') + '" data-mode="' + (mode || '') + '"' + (list.length ? '' : ' disabled') + '>' +
+      '<button type="button" data-band="' + (band || '') + '" data-mode="' + (mode || '') + '"' + (tip ? ' title="' + tip + '"' : '') + (list.length ? '' : ' disabled') + '>' +
       '<span class="q12-num">' + cd + '<small>/' + CFG.goal + '</small></span>' +
       '<span class="q12-bar"><i style="width:' + pct + '%"></i></span>' +
       '<span class="q12-sub">' + sub + '</span></button></td>';
