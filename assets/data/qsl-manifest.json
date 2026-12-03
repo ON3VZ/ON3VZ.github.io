@@ -548,5 +548,19 @@
     "mode": "SSB",
     "freq": "7.150",
     "rst": "59"
+  },
+  {
+    "id": "pi26santa-2026-12-03",
+    "image": "/assets/images/qsl/pi26santa-2026-12-03.jpg",
+    "fromCall": "PI26SANTA",
+    "fromName": "Clubstation PI4X",
+    "qth": "Wierden",
+    "country": "Netherlands",
+    "continent": "Europe",
+    "date": "2026-12-03",
+    "time": "23:31z",
+    "band": "80m",
+    "mode": "FT8",
+    "rst": "-08"
   }
 ]
