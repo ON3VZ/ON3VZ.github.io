@@ -562,5 +562,20 @@
     "band": "80m",
     "mode": "FT8",
     "rst": "-08"
+  },
+  {
+    "id": "ik1xzk-2026-12-05",
+    "image": "/assets/images/qsl/ik1xzk-2026-12-05.jpg",
+    "fromCall": "IK1XZK",
+    "fromName": "William",
+    "qth": "Volpiano (TO)",
+    "country": "Italy",
+    "continent": "Europe",
+    "date": "2026-12-05",
+    "time": "21:17z",
+    "band": "80m",
+    "mode": "SSB",
+    "freq": "3.660",
+    "rst": "59"
   }
 ]
