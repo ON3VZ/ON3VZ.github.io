@@ -255,8 +255,8 @@ The tape protects the insulation of the cores against the sharp edges of the fer
 </figure>
 
 <figure>
-<img src="/assets/images/mains-filter/photo-rings.jpg" alt="The taped ring pair for choke A and the bare ring for choke B" loading="lazy">
-<figcaption>The taped ring pair for choke A, and the bare ring for choke B.</figcaption>
+<img src="/assets/images/mains-filter/photo-rings.jpg" alt="The bare ring for choke B, the taped ring pair for choke A and two cable glands" loading="lazy">
+<figcaption>Left the bare ring for choke B, right the taped ring pair for choke A, with the two cable glands above.</figcaption>
 </figure>
 
 <div class="fx-warn" markdown="1">
