@@ -2,8 +2,7 @@
 layout: post
 title: "SAQ Grimeton: Listening to a 1924 Machine on 17.2 kHz with ON5JK's Loop"
 tags: ['SAQ', 'Grimeton', 'VLF', '17.2 kHz', 'Alexanderson alternator', 'Loop antenna', 'Spectrum Lab', 'SAQrx', 'CW', 'Heritage', 'ON5JK', 'Beginners']
-excerpt: "Eddy ON5JK passed on his VLF loop. A complete beginner's guide to SAQ Grimeton: the history, how the 1924 Alexanderson alternator makes 17.2 kHz and how 200 kW is keyed, the start up ritual, how a tuned magnetic loop works and how to aim it from JO21EE, sound card software, reading the Morse by ear, the reception report and e-QSL, and when to listen. With a Dutch version and a Dutch PDF."
-topics: ['Club, CW & Heritage']
+excerpt: "Eddy ON5JK passed on his VLF loop. A complete beginner's guide to SAQ Grimeton: the history, how the 1924 Alexanderson alternator makes 17.2 kHz and how 200 kW is keyed, the start up ritual, how a tuned magnetic loop works and how to aim it from JO21EE, sound card software, reading the Morse by ear, the reception report and e-QSL, and when to listen. With a Dutch version, a Dutch PDF and a technical addendum: the build plan, the wiring of my receive chain with photos, and how to tune and aim at home."
 ---
 <!-- SAQ 2026-11-15: new post. Revert by deleting this file, the folder assets/images/saq/ and assets/files/ON3VZ-SAQ-Grimeton-NL.pdf -->
 <style>
@@ -51,7 +50,18 @@ topics: ['Club, CW & Heritage']
 .saq-details ol.steps i { color: var(--saq-green); font-style: normal; font-weight: 700; }
 .saq-sign { font-family: var(--f-mono); font-weight: 700; color: var(--saq-blue) !important; }
 .saq-small { font-size: .82rem; color: var(--c-text-3) !important; }
-@media (max-width: 640px) { .saq-pair { grid-template-columns: 1fr; } .saq-toc ol { columns: 1; } .saq-mast-1 { font-size: 2rem; } .saq-mast-2 { font-size: 1.25rem; } }
+.saq-toc-add { margin: .9rem 0 .2rem; padding-top: .7rem; border-top: 1px dashed var(--c-border); }
+.saq-addendum { margin: 3.2rem 0 1.5rem; padding: 0 1.5rem 1.2rem; border: 2px solid var(--saq-blue); border-radius: 16px; background: var(--c-surface-2); }
+.saq-addendum-head { margin: 0 -1.5rem 1.6rem; padding: 1.3rem 1.5rem 1rem; background: var(--saq-blue); border-radius: 13px 13px 0 0; }
+.saq-addendum-head p, .saq-addendum-head li { color: #fff !important; }
+.saq-addendum-label { font-family: var(--f-mono); font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; opacity: .85; margin: 0 !important; }
+.saq-article .saq-addendum-head h2 { color: #fff !important; border-top: 0; padding-top: 0; margin: .2rem 0 .7rem; font-size: 1.9rem; }
+.saq-addendum-toc { margin: .5rem 0 .2rem 1.2rem; } .saq-addendum-toc a { color: #fff !important; text-decoration: underline; }
+.saq-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
+.saq-gallery img { aspect-ratio: 2 / 3; object-fit: cover; }
+.saq-cellcap { font-size: .8rem; line-height: 1.4; color: var(--c-text-3); margin: .4rem 0 0 !important; }
+.saq-cellcap b { color: var(--saq-blue); margin-right: .25rem; }
+@media (max-width: 640px) { .saq-pair { grid-template-columns: 1fr; } .saq-toc ol { columns: 1; } .saq-gallery { grid-template-columns: 1fr 1fr; } .saq-addendum { padding: 0 1rem 1rem; } .saq-addendum-head { margin: 0 -1rem 1.4rem; } .saq-mast-1 { font-size: 2rem; } .saq-mast-2 { font-size: 1.25rem; } }
 </style>
 <div class="saq-article" lang="en">
 <div class="saq-langbar" role="group" aria-label="Language">
@@ -85,7 +95,6 @@ topics: ['Club, CW & Heritage']
     <li><a href="#en-ritual">Starting a 100 year old transmitter</a></li>
     <li><a href="#en-loop">Why a small loop can hear 17.2 kHz</a></li>
     <li><a href="#en-build">ON5JK's loop: how it is built</a></li>
-    <li><a href="#en-buildplan">Build plan: the engineering drawings</a></li>
     <li><a href="#en-aim">Placing and aiming the loop from JO21EE</a></li>
     <li><a href="#en-pc">From antenna to PC</a></li>
     <li><a href="#en-software">Software: Spectrum Lab, SAQrx, Audacity, WebSDR</a></li>
@@ -95,6 +104,7 @@ topics: ['Club, CW & Heritage']
     <li><a href="#en-checklist">Checklist for transmission day</a></li>
     <li><a href="#en-sources">Sources and image credits</a></li>
   </ol>
+  <p class="saq-toc-add"><strong>Addendum:</strong> <a href="#en-addendum">Technical file with the build plan, the wiring of my receive chain, tuning and aiming</a></p>
 </nav>
 
 <h2 id="en-what">1. What is SAQ, in one minute</h2>
@@ -309,14 +319,207 @@ topics: ['Club, CW & Heritage']
 </figure>
 
 <h3>The optional amplifier</h3>
-<p>Later Eddy added a FET amplifier based on the Miniwhip by PA0RDT, without the small antenna plate. The loop is coupled to the amplifier through 56 nF, so the loop itself (about 2 kohm output impedance) is no longer loaded. The amplifier is powered with 9 to 12 V DC through the coax; with an adjustable adapter you can vary the sensitivity a little. Eddy stresses that good reception is possible without it too.</p>
+<p>Later Eddy added a FET amplifier based on the Miniwhip by PA0RDT, without the small antenna plate. The loop is coupled to the amplifier through 56 nF, so the loop itself (about 2 kohm output impedance) is no longer loaded. The amplifier is powered with 9 to 12 V DC through the coax; with an adjustable adapter you can vary the sensitivity a little. Eddy stresses that good reception is possible without it too.</p> <p>How I wire the whole receive chain, with a schematic and photos of the real parts, is in <a href="#en-chain">Addendum B</a>.</p>
 
 <figure class="saq-fig saq-narrow">
   <img src="/assets/images/saq/saq-eddy-fig7-finished-loop.jpg" alt="Eddy's finished diamond shaped loop in front of a garage door" loading="lazy">
   <figcaption><span class="saq-figno">Fig. 9</span> The finished loop, mounted as a diamond. The frame measures 107 cm from tip to tip; Eddy's second loop measures 127 cm. Photo: Eddy ON5JK, CQ-QSO 05/06-2010.</figcaption>
 </figure>
 
-<h2 id="en-buildplan">9. Build plan: the engineering drawings</h2>
+<h2 id="en-aim">9. Placing and aiming the loop from JO21EE</h2>
+<div class="saq-box saq-steps">
+  <p class="saq-box-label">Bearing from Hoboken (JO21EE)</p>
+  <p>Grimeton lies at about <strong>35 degrees</strong> (north east), about <strong>840 km</strong> away (great circle, calculated from the centre of JO21EE). The plane of the loop must point at 35 degrees, which is the same as 215 degrees.</p>
+</div>
+<h3>Where to put it</h3>
+<ul>
+  <li><strong>High and outside</strong> is best. Eddy clamped the support tube to the balustrade of his garden stairs, at about 6 m.</li>
+  <li><strong>Away from noise sources:</strong> power lines, solar panel inverters, LED drivers, chargers and the PC itself.</li>
+  <li><strong>Rotatable:</strong> the loop is mounted on a 50 cm aluminium tube that slides into or over the mast, so you can turn it. That is essential.</li>
+</ul>
+<h3>How to aim it, step by step</h3>
+<ol>
+  <li><strong>Rough aim with a compass.</strong> Open a compass app on your phone, stand behind the loop and look towards 35 degrees. Turn the loop until you see it edge on. The magnetic declination at Hoboken is about 2.6 degrees east, so 35 degrees true reads about 32 degrees on a magnetic compass. That is small enough to ignore here.</li>
+  <li><strong>Or use a map.</strong> Draw a line from your house towards Grimeton on an online map, pick a landmark on that line (a church tower, a crane) and point the edge of the loop at it.</li>
+  <li><strong>Fine tune on the null.</strong> Nulls are much sharper than maxima. During the VVV period, slowly turn the loop until SAQ almost disappears from the waterfall. Note that position and turn the loop exactly 90 degrees. Now you are on the maximum.</li>
+  <li><strong>Test before the big day.</strong> Other VLF stations transmit continuously. The German navy station DHO38 on 23.4 kHz lies at about 45 degrees from Hoboken, roughly 300 km away. It sends data, so it shows as a wide band on the waterfall, not as Morse. It is near the upper limit of a 48 kHz sound card, so you may need 96 kHz sampling to see it. Practising the null method on it is a good dry run.</li>
+</ol>
+
+<p>Tuning at home and an easy way to set the aim once and mark it are in <a href="#en-tune">Addendum C</a>.</p>
+
+<h2 id="en-pc">10. From antenna to PC</h2>
+<figure class="saq-fig">
+  <img src="/assets/images/saq/saq-receive-chain-en.svg" alt="Receiving chain from tuned loop through coax and transformer to sound card, software and your ears" loading="lazy">
+  <figcaption><span class="saq-figno">Fig. 10</span> The receiving chain. No radio needed: the sound card of the PC is the receiver. Drawing: ON3VZ.</figcaption>
+</figure>
+<p>My own wiring, with a schematic and photos of the real parts, is in <a href="#en-chain">Addendum B</a>.</p>
+<p>No ordinary receiver goes down to 17.2 kHz. But a PC sound card does: at a sample rate of 48 kHz it handles frequencies up to about 24 kHz. So the sound card, with the right software, becomes your receiver.</p>
+<ul>
+  <li><strong>Coax:</strong> RG-58 from the loop to the shack. Its own capacitance adds to the tuning, but according to Eddy that makes little difference.</li>
+  <li><strong>Transformer:</strong> between coax and sound card Eddy used an old 600 / 10,000 ohm microphone transformer. It steps up the voltage and isolates the antenna galvanically from the PC, which protects the sound card.</li>
+  <li><strong>Simple alternative protection:</strong> two small diodes in anti parallel across the input (a tip from the German DARC).</li>
+  <li><strong>Mic or line input?</strong> Sources disagree. The association and DL4YHF advise the microphone input with gain at maximum; others prefer line in. Try both. Some built in inputs filter away everything above about 16 to 20 kHz. If you see no noise at all around 17 kHz, try the other input or a USB sound card.</li>
+</ul>
+<div class="saq-box saq-steps">
+  <p class="saq-box-label">Sound card settings in Windows, step by step</p>
+  <ol>
+    <li>Plug the antenna cable into the sound card input.</li>
+    <li>Open Settings, System, Sound. Under Input, select the input you use and open its properties. (In older Windows: right click the speaker icon, Sounds, tab Recording, select the input, Properties.)</li>
+    <li>Set the format to <strong>48,000 Hz</strong> (or 96,000 Hz if offered). In the classic window this is on the tab Advanced, Default Format.</li>
+    <li>Switch off all <strong>audio enhancements</strong>, noise suppression and automatic gain. They can remove exactly the signal you are looking for.</li>
+    <li>Set the input volume high. Spectrum Lab cannot change the Windows mixer itself, so this is done here.</li>
+  </ol>
+  <p>Menu names differ a little between Windows versions.</p>
+</div>
+
+<h2 id="en-software">11. Software: Spectrum Lab, SAQrx, Audacity, WebSDR</h2>
+<h3>Spectrum Lab (DL4YHF), the one Eddy uses</h3>
+<p>Free, from Wolfgang Buescher, DL4YHF. It shows the spectrum as a <strong>waterfall</strong>, on which you literally see the Morse appear as short and long marks.</p>
+<ol>
+  <li>Download it from the DL4YHF website and install it.</li>
+  <li>Load the ready made SAQ profile <strong>SaqRcvr1.usr</strong>, included since version 1.65. In DL4YHF's own description (from 2001) this is under the menu Quick Settings, User defined menus, Import. Menu names may differ in the current version.</li>
+  <li>The profile mixes 17.2 kHz down to an audible <strong>650 Hz tone</strong> (local oscillator at 16,550 Hz) and filters it with a bandwidth of 100 Hz.</li>
+  <li>Look for the line at 17.2 kHz in the waterfall. Fine tune by dragging the red marker on the frequency scale.</li>
+  <li>Red blocks in the circuit window mean the PC is too slow or the sound card is not supported.</li>
+</ol>
+<figure class="saq-fig saq-narrow">
+  <img src="/assets/images/saq/saq-eddy-fig8-waterfall-2009.jpg" alt="Spectrum Lab waterfall of SAQ on Christmas Eve 2009 with visible dots and dashes" loading="lazy">
+  <figcaption><span class="saq-figno">Fig. 11</span> SAQ in Spectrum Lab on Christmas Eve 2009, received by Eddy with this loop: Morse 25 to 30 dB above the noise. You can read the dots and dashes on the screen. Screenshot: Eddy ON5JK, CQ-QSO 05/06-2010.</figcaption>
+</figure>
+
+<h3>SAQrx (SM6LKM), the simplest</h3>
+<p>Written by Johan, SM6LKM, for the Christmas transmission of 2006. One file, no installation, nothing written to the registry. A sound card receiver from 0 to 22 kHz in USB with filters of 300, 1000 or 2400 Hz. Tune to 17.2 kHz and you hear the Morse as a tone. There is also an extended version by SWL Roland with higher sample rates and recording to a .wav file.</p>
+
+<h3>Audacity, if you only want to record</h3>
+<ol>
+  <li>Record at 48,000 samples per second (at least 44,100).</li>
+  <li>Use Analyze, Plot Spectrum: look for a peak at 17,200 Hz.</li>
+  <li>Filter around that peak and shift the pitch from 17,200 Hz down to about 750 Hz.</li>
+  <li>Listen, or read the marks visually.</li>
+</ol>
+
+<h3>No antenna? Use a WebSDR</h3>
+<p>The WebSDR of the University of Twente (Netherlands) covers VLF. Type 17.2 as frequency, choose CW narrow, and set the waterfall contrast high. The official report form explicitly allows this, as long as you tick "Web- or Kiwi-SDR & remote antenna". And you can always watch the machine at work on the association's YouTube livestream.</p>
+
+<h2 id="en-cw">12. No Morse needed to start, but the art is your ear</h2>
+<p><strong>You do not need to know Morse code to listen to SAQ.</strong> You can record the transmission, look at the waterfall, and send a report. Your report is welcome even if you did not hear anything.</p>
+<p>But this is the place to be honest: the real experience is reading it yourself. The message is sent by hand by a telegraphist, at about 15 words per minute, with a human rhythm. That is the same Morse that crossed the Atlantic in 1924. Hearing it and turning it into letters in your own head connects you to a hundred years of operators.</p>
+<div class="saq-box saq-steps">
+  <p class="saq-box-label">How to prepare, even as a beginner</p>
+  <ol>
+    <li><strong>Learn the opening first.</strong> Every transmission starts with VVV DE SAQ. That is only five characters:
+      <span class="saq-morse">V <code>...-</code> &nbsp; D <code>-..</code> &nbsp; E <code>.</code> &nbsp; S <code>...</code> &nbsp; A <code>.-</code> &nbsp; Q <code>--.-</code></span>
+      Learn them as sounds (di di di dah), not as dots and dashes on paper.</li>
+    <li><strong>Practise with a Koch trainer</strong> in the weeks before. See my article on <a href="/2026/03/24/learning-cw/">learning CW</a>.</li>
+    <li><strong>On the day, write down what you hear,</strong> letter by letter, with a gap where you missed one. Do not stop when you miss something; just continue.</li>
+    <li><strong>Record everything</strong> (Spectrum Lab, SAQrx or Audacity), so you can listen again.</li>
+    <li><strong>Only afterwards</strong> compare with a decoder (fldigi or a CW decoder app) or with the published text. The decoder is your check, not your ears.</li>
+  </ol>
+</div>
+<p>Decoders often struggle with hand sent rhythm and static. Your brain is surprisingly good at it. Every letter you catch yourself is worth more than a perfect printout.</p>
+
+<h2 id="en-report">13. Sending a reception report and getting the e-QSL</h2>
+<p>The association asks for reception reports after every transmission, including "not heard". They use them to build a list and a world map of listeners. For the transmission of 16 November 2022 they received 396 reports, of which 357 heard SAQ. Among the regular listeners is Hugo Matten from Veurne, with a 385 m Beverage antenna.</p>
+<ul>
+  <li>Use the <strong>official online form</strong>. The current link is on alexander.n.se, under the announcement of the transmission. Only reports through the form are guaranteed an e-QSL; e-mail or post are not.</li>
+  <li><strong>One report</strong> per transmission day, even if there were two transmissions.</li>
+  <li>The form is open for a few weeks after the transmission.</li>
+</ul>
+<table>
+  <thead><tr><th>Field</th><th>What to fill in</th></tr></thead>
+  <tbody>
+    <tr><td>E-mail, name</td><td>Required. You receive a copy of your answers.</td></tr>
+    <tr><td>Transmission</td><td>Choose the transmission. One report, even with two transmissions on the same day.</td></tr>
+    <tr><td>Street, postcode, city, country</td><td>Required, for the listener map. Do <strong>not</strong> enter a locator or coordinates here.</td></tr>
+    <tr><td>Call sign</td><td>Optional. It is printed on your e-QSL.</td></tr>
+    <tr><td>Reception quality</td><td>Free text: for example RST 579, or "Unheard".</td></tr>
+    <tr><td>Equipment</td><td>Choose one: Radio receiver &amp; local antenna, SDR- or Kiwi-SDR &amp; local antenna, or Web- or Kiwi-SDR &amp; remote antenna. A PC sound card with software counts as SDR, so with a loop choose "SDR- or Kiwi-SDR &amp; local antenna".</td></tr>
+    <tr><td>Equipment details, additional info</td><td>Optional: loop, sound card, software, locator, links to your recording or screenshot.</td></tr>
+  </tbody>
+</table>
+<div class="saq-box saq-mean">
+  <p class="saq-box-label">RST in one line</p>
+  <p>R = readability (1 to 5), S = strength (1 to 9), T = tone (1 to 9). 599 means perfectly readable, very strong, pure tone. Be honest; a 449 with a real recording says more than a 599 out of habit.</p>
+</div>
+
+<h2 id="en-when">14. When can you listen?</h2>
+<ul>
+  <li><strong>Christmas Eve, 24 December:</strong> the traditional morning transmission. In 2025 the pattern was: livestream 07:20 UTC, start up 07:30 UTC, message <strong>08:00 UTC</strong> (09:00 Belgian time). Test transmissions took place a few days before, in the afternoon.</li>
+  <li><strong>Alexanderson Day:</strong> a Sunday around 2 July, usually with a morning and an afternoon transmission.</li>
+  <li><strong>Special days:</strong> for example UN Day (24 October 2026) and anniversaries such as 1 December 2024.</li>
+</ul>
+<div class="saq-box saq-warn">
+  <p class="saq-box-label">Status at the time of writing (15 November 2026)</p>
+  <p>The Christmas Eve 2026 transmission (Thursday 24 December) has <strong>not been officially announced yet</strong>. If it follows tradition, the message will be at 08:00 UTC. Alexanderson Day 2027 would then fall on Sunday 4 July, but that is my own calculation, not an announcement. Always check alexander.n.se: transmissions can be changed or cancelled at short notice. This is living heritage.</p>
+</div>
+<p>During many transmissions the amateur station <strong>SK6SAQ</strong> is also active on the HF bands in CW and SSB, with its own QSL.</p>
+
+<h2 id="en-checklist">15. Checklist for transmission day</h2>
+<div class="saq-box saq-check">
+  <p class="saq-box-label">The day before</p>
+  <ul>
+    <li>Loop up, aimed at 35 degrees, connections dry.</li>
+    <li>PC: sound card at 48 kHz, enhancements off, software started, noise visible on the waterfall.</li>
+    <li>Test on another VLF station or on the SAQ test transmission if there is one.</li>
+    <li>Clock set to UTC. Paper and pencil ready.</li>
+  </ul>
+  <p class="saq-box-label">During the transmission</p>
+  <ul>
+    <li>Start recording well before the start up.</li>
+    <li>During VVV DE SAQ: fine tune the frequency and the null, then turn back 90 degrees.</li>
+    <li>Note the UTC times, an RST, the conditions and the letters you read yourself.</li>
+    <li>Take a screenshot of the waterfall.</li>
+  </ul>
+  <p class="saq-box-label">Afterwards</p>
+  <ul>
+    <li>Compare your notes with a decoder or the published text.</li>
+    <li>Fill in the official form, once.</li>
+    <li>Wait for your e-QSL, and tell someone else how it went. That is how knowledge gets passed on.</li>
+  </ul>
+</div>
+
+<!-- QUOTE SLOT: a short quote from Eddy ON5JK on why he passes this on. -->
+<p>Thank you, Eddy, for the antenna, the article and the push. I hope to hear the VVV coming through the noise on Christmas Eve, and to report back here.</p>
+<p class="saq-sign">73 de ON3VZ</p>
+
+<h2 id="en-sources">16. Sources and image credits</h2>
+<h3>Sources</h3>
+<ul class="saq-sources">
+  <li>Alexander Grimeton Friendship Association: <a href="https://alexander.n.se/en/">alexander.n.se</a> (transmitter, reception, transmissions, forum, report form).</li>
+  <li>Livestreams of the association: Alexanderson Day 2024, Christmas Eve 2024, Alexanderson Day 2025, UN Day 2026 (<a href="https://www.youtube.com/channel/UC-83S-l9JKD1iuhsXx3XQ3g">YouTube channel</a>).</li>
+  <li>Grimeton Radio Station, World Heritage: <a href="https://grimeton.org/">grimeton.org</a>.</li>
+  <li>Robert Petersson, "Generating 200 kW of CW in the 1920s", CWRF 2026, Lund.</li>
+  <li>FHT, "History of antennas in Sweden".</li>
+  <li>Eddy ON5JK, "SAQ, De wondere wereld van weleer", CQ-QSO 05/06-2010, pages 22 to 23, in the <a href="https://www.uba.be/nl/onthaal/e-cq-qso/cq-qso">UBA CQ-QSO archive</a> (UBA members only).</li>
+  <li>ON5EX, "Logging SAQ", CQ-QSO 3-4/2008.</li>
+  <li>DL4YHF, "Using a PC with soundcard as a VLF receiver" and Spectrum Lab: <a href="https://www.qsl.net/dl4yhf/spectra1.html">qsl.net/dl4yhf</a>.</li>
+  <li>SM6LKM, SAQrx VLF receiver: <a href="https://sites.google.com/site/sm6lkm/saqrx-vlf-receiver">sites.google.com/site/sm6lkm</a>.</li>
+  <li>University of Twente WebSDR: <a href="http://websdr.ewi.utwente.nl:8901/">websdr.ewi.utwente.nl</a>.</li>
+  <li>UBA news (ON4CAS) on the 100 year and Christmas 2025 transmissions; VERON news, 19 December 2022.</li>
+  <li>Wikipedia: Grimeton Radio Station; Alexanderson alternator.</li>
+</ul>
+<h3>Image credits</h3>
+<ul class="saq-sources">
+  <li>Fig. 1, 2, 3, 10, A1 to A4 and the build plan: drawings by ON3VZ for this article, after the design of Eddy ON5JK.</li>
+  <li>Fig. A5 and A6: photos by ON3VZ.</li>
+  <li>Fig. 4 to 9 and 11: Eddy ON5JK, from CQ-QSO 05/06-2010.</li>
+  <li>Photos of Grimeton: Hans Lindqvist (CC BY-SA 3.0), Gunther Tschuch (CC BY 2.5), Grimetonmasterna.jpg (CC BY-SA 3.0) and the main building photo, all via Wikimedia Commons.</li>
+</ul>
+<p class="saq-small">Bearing and distance calculated from the centre of locator JO21EE. All figures about the machine come from the association and its operators; where sources disagreed, I used the operators' own numbers or kept the wording deliberately approximate.</p>
+
+<div class="saq-addendum" id="en-addendum">
+<div class="saq-addendum-head">
+  <p class="saq-addendum-label">Addendum</p>
+  <h2 id="en-addendum-title">Technical file</h2>
+  <p>Everything above is the story. This is the workshop. It is for the person who wants to build the loop, wire it up and tune it. You do not need any of it to enjoy the article.</p>
+  <ul class="saq-addendum-toc">
+    <li><a href="#en-buildplan">A. Build plan: the engineering drawings</a></li>
+    <li><a href="#en-chain">B. My receive chain, wired step by step, with photos</a></li>
+    <li><a href="#en-tune">C. Tuning at home and aiming on the day</a></li>
+  </ul>
+</div>
+<!--BP-START-->
+<h2 id="en-buildplan">A. Build plan: the engineering drawings</h2>
 <p>For anyone who wants to build this loop, I worked Eddy's article out into a technical build plan, as an engineer would: a general arrangement drawing with all dimensions, detail drawings, a bill of materials with item numbers, the electrical schematic, the design calculation, build steps with a check after each step, a tuning procedure, troubleshooting and a final inspection list.</p>
 <div class="saq-langbar">
   <a href="/assets/files/ON3VZ-SAQ-Loop-Build-Plan-EN.pdf" download>Download build plan (English, PDF)</a>
@@ -324,15 +527,15 @@ topics: ['Club, CW & Heritage']
 </div>
 <figure class="saq-fig">
   <img src="/assets/images/saq/saq-loop-sheet1-en.svg" alt="General arrangement drawing of the SAQ loop antenna with front view, side view and bill of materials" loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 9a</span> General arrangement, sheet 1 of 3. Drawing: ON3VZ, after the design of Eddy ON5JK.</figcaption>
+  <figcaption><span class="saq-figno">Fig. A1</span> General arrangement, sheet 1 of 3. Drawing: ON3VZ, after the design of Eddy ON5JK.</figcaption>
 </figure>
 <figure class="saq-fig">
   <img src="/assets/images/saq/saq-loop-sheet2-en.svg" alt="Sheet 2 of 3: details A hub, B wire guide, C mast clamp, D tuning box." loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 9b</span> Sheet 2 of 3: details A hub, B wire guide, C mast clamp, D tuning box. Drawing: ON3VZ, after the design of Eddy ON5JK.</figcaption>
+  <figcaption><span class="saq-figno">Fig. A2</span> Sheet 2 of 3: details A hub, B wire guide, C mast clamp, D tuning box. Drawing: ON3VZ, after the design of Eddy ON5JK.</figcaption>
 </figure>
 <figure class="saq-fig">
   <img src="/assets/images/saq/saq-loop-sheet3-en.svg" alt="Sheet 3 of 3: electrical schematic, tuning set-up and design data." loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 9c</span> Sheet 3 of 3: electrical schematic, tuning set-up and design data. Drawing: ON3VZ, after the design of Eddy ON5JK.</figcaption>
+  <figcaption><span class="saq-figno">Fig. A3</span> Sheet 3 of 3: electrical schematic, tuning set-up and design data. Drawing: ON3VZ, after the design of Eddy ON5JK.</figcaption>
 </figure>
 <div class="saq-box saq-mean">
   <p class="saq-box-label">Three things the drawing revealed</p>
@@ -467,185 +670,107 @@ topics: ['Club, CW & Heritage']
 
 <h3>12. Sources and revision</h3>
 <p>Eddy ON5JK (WLD section), "SAQ, De wondere wereld van weleer", CQ-QSO 05/06-2010, pp. 22-23 (UBA members: CQ-QSO archive on uba.be). Inductance formula: F. W. Grover, Inductance Calculations, square multilayer coil (Rosa/Grover formula). Miniwhip: PA0RDT. Revision A, 16 November 2026: first issue. Full article and background on SAQ: on3vz.github.io, blog "SAQ Grimeton".</p>
+<!--BP-END-->
 
-
-
-<h2 id="en-aim">10. Placing and aiming the loop from JO21EE</h2>
-<div class="saq-box saq-steps">
-  <p class="saq-box-label">Bearing from Hoboken (JO21EE)</p>
-  <p>Grimeton lies at about <strong>35 degrees</strong> (north east), about <strong>840 km</strong> away (great circle, calculated from the centre of JO21EE). The plane of the loop must point at 35 degrees, which is the same as 215 degrees.</p>
-</div>
-<h3>Where to put it</h3>
-<ul>
-  <li><strong>High and outside</strong> is best. Eddy clamped the support tube to the balustrade of his garden stairs, at about 6 m.</li>
-  <li><strong>Away from noise sources:</strong> power lines, solar panel inverters, LED drivers, chargers and the PC itself.</li>
-  <li><strong>Rotatable:</strong> the loop is mounted on a 50 cm aluminium tube that slides into or over the mast, so you can turn it. That is essential.</li>
-</ul>
-<h3>How to aim it, step by step</h3>
-<ol>
-  <li><strong>Rough aim with a compass.</strong> Open a compass app on your phone, stand behind the loop and look towards 35 degrees. Turn the loop until you see it edge on. The magnetic declination in Belgium is only about 2 degrees, small enough to ignore here.</li>
-  <li><strong>Or use a map.</strong> Draw a line from your house towards Grimeton on an online map, pick a landmark on that line (a church tower, a crane) and point the edge of the loop at it.</li>
-  <li><strong>Fine tune on the null.</strong> Nulls are much sharper than maxima. During the VVV period, slowly turn the loop until SAQ almost disappears from the waterfall. Note that position and turn the loop exactly 90 degrees. Now you are on the maximum.</li>
-  <li><strong>Test before the big day.</strong> Other VLF stations transmit continuously. The German navy station DHO38 on 23.4 kHz lies at about 45 degrees from Hoboken, roughly 300 km away. It sends data, so it shows as a wide band on the waterfall, not as Morse. It is near the upper limit of a 48 kHz sound card, so you may need 96 kHz sampling to see it. Practising the null method on it is a good dry run.</li>
-</ol>
-
-<h2 id="en-pc">11. From antenna to PC</h2>
+<h2 id="en-chain">B. My receive chain, wired step by step</h2>
+<p>Alongside the loop came a handful of loose parts: a blue box, a copper tube, a splitter, a grey cable and a wall adapter. This is how I connect them, from the antenna to the laptop. Fig. A4 shows the chain and the photos show the real parts. A question mark means that it is my reading of a part. I confirm those by measuring before I connect the antenna, see the checks below.</p>
 <figure class="saq-fig">
-  <img src="/assets/images/saq/saq-receive-chain-en.svg" alt="Receiving chain from tuned loop through coax and transformer to sound card, software and your ears" loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 10</span> The receiving chain. No radio needed: the sound card of the PC is the receiver. Drawing: ON3VZ.</figcaption>
+  <img src="/assets/images/saq/saq-chain-en.svg" alt="Schematic of the receive chain: loop antenna, amplifier box, 20 m coax, blue bias-T box, copper tube, grey cable, USB sound card and laptop, with the adapter feeding DC power up the coax" loading="lazy">
+  <figcaption><span class="saq-figno">Fig. A4</span> The receive chain as wired at ON3VZ. Solid green: signal. Dashed amber: DC power for the amplifier, which travels up the same coax. Drawing: ON3VZ.</figcaption>
 </figure>
-<p>No ordinary receiver goes down to 17.2 kHz. But a PC sound card does: at a sample rate of 48 kHz it handles frequencies up to about 24 kHz. So the sound card, with the right software, becomes your receiver.</p>
-<ul>
-  <li><strong>Coax:</strong> RG-58 from the loop to the shack. Its own capacitance adds to the tuning, but according to Eddy that makes little difference.</li>
-  <li><strong>Transformer:</strong> between coax and sound card Eddy used an old 600 / 10,000 ohm microphone transformer. It steps up the voltage and isolates the antenna galvanically from the PC, which protects the sound card.</li>
-  <li><strong>Simple alternative protection:</strong> two small diodes in anti parallel across the input (a tip from the German DARC).</li>
-  <li><strong>Mic or line input?</strong> Sources disagree. The association and DL4YHF advise the microphone input with gain at maximum; others prefer line in. Try both. Some built in inputs filter away everything above about 16 to 20 kHz. If you see no noise at all around 17 kHz, try the other input or a USB sound card.</li>
-</ul>
-<div class="saq-box saq-steps">
-  <p class="saq-box-label">Sound card settings in Windows, step by step</p>
-  <ol>
-    <li>Plug the antenna cable into the sound card input.</li>
-    <li>Open Settings, System, Sound. Under Input, select the input you use and open its properties. (In older Windows: right click the speaker icon, Sounds, tab Recording, select the input, Properties.)</li>
-    <li>Set the format to <strong>48,000 Hz</strong> (or 96,000 Hz if offered). In the classic window this is on the tab Advanced, Default Format.</li>
-    <li>Switch off all <strong>audio enhancements</strong>, noise suppression and automatic gain. They can remove exactly the signal you are looking for.</li>
-    <li>Set the input volume high. Spectrum Lab cannot change the Windows mixer itself, so this is done here.</li>
-  </ol>
-  <p>Menu names differ a little between Windows versions.</p>
-</div>
-
-<h2 id="en-software">12. Software: Spectrum Lab, SAQrx, Audacity, WebSDR</h2>
-<h3>Spectrum Lab (DL4YHF), the one Eddy uses</h3>
-<p>Free, from Wolfgang Buescher, DL4YHF. It shows the spectrum as a <strong>waterfall</strong>, on which you literally see the Morse appear as short and long marks.</p>
-<ol>
-  <li>Download it from the DL4YHF website and install it.</li>
-  <li>Load the ready made SAQ profile <strong>SaqRcvr1.usr</strong>, included since version 1.65. In DL4YHF's own description (from 2001) this is under the menu Quick Settings, User defined menus, Import. Menu names may differ in the current version.</li>
-  <li>The profile mixes 17.2 kHz down to an audible <strong>650 Hz tone</strong> (local oscillator at 16,550 Hz) and filters it with a bandwidth of 100 Hz.</li>
-  <li>Look for the line at 17.2 kHz in the waterfall. Fine tune by dragging the red marker on the frequency scale.</li>
-  <li>Red blocks in the circuit window mean the PC is too slow or the sound card is not supported.</li>
-</ol>
-<figure class="saq-fig saq-narrow">
-  <img src="/assets/images/saq/saq-eddy-fig8-waterfall-2009.jpg" alt="Spectrum Lab waterfall of SAQ on Christmas Eve 2009 with visible dots and dashes" loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 11</span> SAQ in Spectrum Lab on Christmas Eve 2009, received by Eddy with this loop: Morse 25 to 30 dB above the noise. You can read the dots and dashes on the screen. Screenshot: Eddy ON5JK, CQ-QSO 05/06-2010.</figcaption>
+<figure class="saq-fig">
+  <img src="/assets/images/saq/saq-chain-floor.jpg" alt="The parts of the receive chain laid out on a tiled floor: blue box, copper tube with splitter, grey cable and coax" loading="lazy">
+  <figcaption><span class="saq-figno">Fig. A5</span> The parts laid out in the order in which they will be connected. Photo: ON3VZ.</figcaption>
+</figure>
+<figure class="saq-fig">
+  <div class="saq-gallery">
+  <div><img src="/assets/images/saq/saq-chain-photo-1-mast.jpg" alt="Two boxes on the support lath of the loop, a grey one on top and an aluminium one below" loading="lazy"><p class="saq-cellcap"><b>a</b> Two boxes on the support lath of the loop. The BNC socket sits on the underside of the aluminium box.</p></div>
+  <div><img src="/assets/images/saq/saq-chain-photo-2-blue-bnc.jpg" alt="Blue box seen from the BNC end" loading="lazy"><p class="saq-cellcap"><b>b</b> Blue box, BNC end. The 20 m coax from the antenna goes here.</p></div>
+  <div><img src="/assets/images/saq/saq-chain-photo-3-blue-dc.jpg" alt="Blue box seen from the other end with a DC jack and a black cable" loading="lazy"><p class="saq-cellcap"><b>c</b> Blue box, other end: DC jack for the adapter and the fixed black cable to the copper tube.</p></div>
+  <div><img src="/assets/images/saq/saq-chain-photo-4-tube.jpg" alt="Copper tube with a BNC plug at the bottom and an RCA splitter on top" loading="lazy"><p class="saq-cellcap"><b>d</b> Copper tube: BNC at the bottom, RCA splitter on top.</p></div>
+  <div><img src="/assets/images/saq/saq-chain-photo-5-cable.jpg" alt="Grey cable with two RCA plugs and one 3.5 mm plug" loading="lazy"><p class="saq-cellcap"><b>e</b> Grey cable: two RCA plugs on one end, a 3.5 mm plug on the other.</p></div>
+  <div><img src="/assets/images/saq/saq-chain-photo-6-adapter.jpg" alt="Blue box with its black cable, the coax and a wall adapter on a table" loading="lazy"><p class="saq-cellcap"><b>f</b> The blue box with its black cable, the coax and the wall adapter, as received.</p></div>
+  </div>
+  <figcaption><span class="saq-figno">Fig. A6</span> The real parts. Photos: ON3VZ.</figcaption>
 </figure>
 
-<h3>SAQrx (SM6LKM), the simplest</h3>
-<p>Written by Johan, SM6LKM, for the Christmas transmission of 2006. One file, no installation, nothing written to the registry. A sound card receiver from 0 to 22 kHz in USB with filters of 300, 1000 or 2400 Hz. Tune to 17.2 kHz and you hear the Morse as a tone. There is also an extended version by SWL Roland with higher sample rates and recording to a .wav file.</p>
+<h3>What each part does</h3>
+<div class="saq-tablewrap"><table><tr><th>Part</th><th>What it does</th><th>Connections</th></tr>
+<tr><td>Loop and amplifier box</td><td>The loop picks up the magnetic field and is tuned by 60 nF. The FET stage after it buffers the signal. Its DC power arrives through the coax.</td><td>BNC socket (female) under the aluminium box</td></tr>
+<tr><td>20 m RG-58 coax</td><td>Signal goes down, DC goes up.</td><td>BNC plug at both ends. Fits the amplifier box and the blue box without adapters.</td></tr>
+<tr><td>Blue box</td><td>Probably a bias-T: puts the DC of the adapter on the coax and keeps it away from the output.</td><td>BNC socket in, DC jack, fixed black cable out</td></tr>
+<tr><td>Copper tube</td><td>Probably Eddy's 600 / 10,000 ohm transformer: steps up the voltage and isolates the loop from the PC.</td><td>BNC plug in, RCA splitter out</td></tr>
+<tr><td>Grey cable</td><td>Two RCA plugs to one 3.5 mm plug.</td><td>Splitter on the tube, sound card</td></tr>
+<tr><td>USB sound card</td><td>Digitises the signal. My laptop has only a combined headset jack, which is no clean microphone input, so I add a USB card with a mic input.</td><td>3.5 mm plug in, USB to the laptop</td></tr>
+<tr><td>Adapter</td><td>9 to 12 V DC for the amplifier.</td><td>DC jack of the blue box</td></tr></table></div>
 
-<h3>Audacity, if you only want to record</h3>
-<ol>
-  <li>Record at 48,000 samples per second (at least 44,100).</li>
-  <li>Use Analyze, Plot Spectrum: look for a peak at 17,200 Hz.</li>
-  <li>Filter around that peak and shift the pitch from 17,200 Hz down to about 750 Hz.</li>
-  <li>Listen, or read the marks visually.</li>
-</ol>
-
-<h3>No antenna? Use a WebSDR</h3>
-<p>The WebSDR of the University of Twente (Netherlands) covers VLF. Type 17.2 as frequency, choose CW narrow, and set the waterfall contrast high. The official report form explicitly allows this, as long as you tick "Web- or Kiwi-SDR & remote antenna". And you can always watch the machine at work on the association's YouTube livestream.</p>
-
-<h2 id="en-cw">13. No Morse needed to start, but the art is your ear</h2>
-<p><strong>You do not need to know Morse code to listen to SAQ.</strong> You can record the transmission, look at the waterfall, and send a report. Your report is welcome even if you did not hear anything.</p>
-<p>But this is the place to be honest: the real experience is reading it yourself. The message is sent by hand by a telegraphist, at about 15 words per minute, with a human rhythm. That is the same Morse that crossed the Atlantic in 1924. Hearing it and turning it into letters in your own head connects you to a hundred years of operators.</p>
+<h3>Check before you connect the antenna</h3>
 <div class="saq-box saq-steps">
-  <p class="saq-box-label">How to prepare, even as a beginner</p>
+  <p class="saq-box-label">Four checks, five minutes</p>
   <ol>
-    <li><strong>Learn the opening first.</strong> Every transmission starts with VVV DE SAQ. That is only five characters:
-      <span class="saq-morse">V <code>...-</code> &nbsp; D <code>-..</code> &nbsp; E <code>.</code> &nbsp; S <code>...</code> &nbsp; A <code>.-</code> &nbsp; Q <code>--.-</code></span>
-      Learn them as sounds (di di di dah), not as dots and dashes on paper.</li>
-    <li><strong>Practise with a Koch trainer</strong> in the weeks before. See my article on <a href="/2026/03/24/learning-cw/">learning CW</a>.</li>
-    <li><strong>On the day, write down what you hear,</strong> letter by letter, with a gap where you missed one. Do not stop when you miss something; just continue.</li>
-    <li><strong>Record everything</strong> (Spectrum Lab, SAQrx or Audacity), so you can listen again.</li>
-    <li><strong>Only afterwards</strong> compare with a decoder (fldigi or a CW decoder app) or with the published text. The decoder is your check, not your ears.</li>
+    <li><strong>Read the adapter label.</strong> You need 9 to 12 V DC (a straight line with a dashed line under it, not a wave). The polarity symbol should show plus on the centre pin. The plug is usually 5.5 mm outside and 2.1 mm inside. Do not force it if it does not fit.</li>
+    <li><strong>Measure the DC at the blue box.</strong> Leave the antenna coax disconnected. Plug the adapter into the DC jack and into the mains. Set the multimeter to DC volts (20 V range). Put the red probe on the centre pin of the BNC socket and the black probe on its metal ring. Expect 9 to 12 V. Then measure the same way on the BNC at the end of the black cable: expect about 0 V. If it is the other way round, the box sits the other way round, so stop and ask Eddy.</li>
+    <li><strong>Measure the copper tube.</strong> Multimeter on ohms, adapter disconnected. Between the centre pin of the BNC and its outer ring a transformer winding shows tens of ohms. Between the centre pin of the RCA socket and its outer ring expect hundreds of ohms to a few kilo-ohms. No reading at all means a capacitor or a DC block instead, and 0 ohm means a straight through adapter.</li>
+    <li><strong>Use one RCA plug only.</strong> The microphone input of a sound card is mono. On a 3.5 mm plug the tip is the left channel and the ring is the right channel, and on many cards the ring carries the microphone bias voltage. Put only the white (left) RCA plug in the splitter, so the signal reaches the tip only. If you see no noise at all in Spectrum Lab, try the red one instead.</li>
   </ol>
 </div>
-<p>Decoders often struggle with hand sent rhythm and static. Your brain is surprisingly good at it. Every letter you catch yourself is worth more than a perfect printout.</p>
 
-<h2 id="en-report">14. Sending a reception report and getting the e-QSL</h2>
-<p>The association asks for reception reports after every transmission, including "not heard". They use them to build a list and a world map of listeners. For the transmission of 16 November 2022 they received 396 reports, of which 357 heard SAQ. Among the regular listeners is Hugo Matten from Veurne, with a 385 m Beverage antenna.</p>
+<h3>Connect in this order</h3>
+<ol>
+  <li>Do everything mechanical first, with the adapter out of the mains.</li>
+  <li>Plug the 3.5 mm plug into the microphone input (pink) of the USB sound card and the card into the laptop. Set it to 48 kHz as in chapter 10.</li>
+  <li>Connect the 20 m coax to the amplifier box and to the BNC socket of the blue box.</li>
+  <li>Put the adapter in the DC jack and plug it into the mains last. To disconnect, go in reverse and unplug the adapter first.</li>
+</ol>
+
+<h3>Outdoors: protect the connector and plan the length</h3>
 <ul>
-  <li>Use the <strong>official online form</strong>. The current link is on alexander.n.se, under the announcement of the transmission. Only reports through the form are guaranteed an e-QSL; e-mail or post are not.</li>
-  <li><strong>One report</strong> per transmission day, even if there were two transmissions.</li>
-  <li>The form is open for a few weeks after the transmission.</li>
+  <li>The BNC sits on the underside of the box, which is good, because water runs off. Wrap self amalgamating tape around the joint, with PVC tape over it. Let the cable make a drip loop before it climbs up to the connector, and fix it so the weight of the cable does not hang on the BNC.</li>
+  <li>My route is about 8 m down, a few metres over the roof and about 5 m indoors, so roughly 16 m plus slack for the drip loop. One 20 m cable covers that without a joint. Measure your own route with a string and add 2 m.</li>
 </ul>
-<table>
-  <thead><tr><th>Field</th><th>What to fill in</th></tr></thead>
-  <tbody>
-    <tr><td>E-mail, name</td><td>Required. You receive a copy of your answers.</td></tr>
-    <tr><td>Transmission</td><td>Choose the transmission. One report, even with two transmissions on the same day.</td></tr>
-    <tr><td>Street, postcode, city, country</td><td>Required, for the listener map. Do <strong>not</strong> enter a locator or coordinates here.</td></tr>
-    <tr><td>Call sign</td><td>Optional. It is printed on your e-QSL.</td></tr>
-    <tr><td>Reception quality</td><td>Free text: for example RST 579, or "Unheard".</td></tr>
-    <tr><td>Equipment</td><td>Choose one: Radio receiver &amp; local antenna, SDR- or Kiwi-SDR &amp; local antenna, or Web- or Kiwi-SDR &amp; remote antenna. A PC sound card with software counts as SDR, so with a loop choose "SDR- or Kiwi-SDR &amp; local antenna".</td></tr>
-    <tr><td>Equipment details, additional info</td><td>Optional: loop, sound card, software, locator, links to your recording or screenshot.</td></tr>
-  </tbody>
-</table>
+
+<h3>Do I need a ferrite or a choke?</h3>
 <div class="saq-box saq-mean">
-  <p class="saq-box-label">RST in one line</p>
-  <p>R = readability (1 to 5), S = strength (1 to 9), T = tone (1 to 9). 599 means perfectly readable, very strong, pure tone. Be honest; a 449 with a real recording says more than a 599 out of habit.</p>
+  <p class="saq-box-label">Not at first</p>
+  <p>A normal clip-on ferrite for HF does almost nothing at 17 kHz. A real choke for this frequency is a coil: about 8 to 10 loose turns of the coax through a large nanocrystalline or mix 75/77 ring core, with only a modest effect. The transformer in the copper tube already breaks the DC path between the coax shield and the PC, which is probably why Eddy used one.</p>
+  <p>The bigger noise source is usually the adapter. A switch mode adapter pollutes 17 to 23 kHz, so use a linear adapter or a battery, and keep it away from the loop. Add a choke only if the noise in Spectrum Lab changes when you touch or move the cable, or when the laptop is on the mains. Put one choke at the shack end, close to the blue box, and compare the spectrum with and without it.</p>
 </div>
 
-<h2 id="en-when">15. When can you listen?</h2>
-<ul>
-  <li><strong>Christmas Eve, 24 December:</strong> the traditional morning transmission. In 2025 the pattern was: livestream 07:20 UTC, start up 07:30 UTC, message <strong>08:00 UTC</strong> (09:00 Belgian time). Test transmissions took place a few days before, in the afternoon.</li>
-  <li><strong>Alexanderson Day:</strong> a Sunday around 2 July, usually with a morning and an afternoon transmission.</li>
-  <li><strong>Special days:</strong> for example UN Day (24 October 2026) and anniversaries such as 1 December 2024.</li>
-</ul>
-<div class="saq-box saq-warn">
-  <p class="saq-box-label">Status at the time of writing (15 November 2026)</p>
-  <p>The Christmas Eve 2026 transmission (Thursday 24 December) has <strong>not been officially announced yet</strong>. If it follows tradition, the message will be at 08:00 UTC. Alexanderson Day 2027 would then fall on Sunday 4 July, but that is my own calculation, not an announcement. Always check alexander.n.se: transmissions can be changed or cancelled at short notice. This is living heritage.</p>
-</div>
-<p>During many transmissions the amateur station <strong>SK6SAQ</strong> is also active on the HF bands in CW and SSB, with its own QSL.</p>
+<h2 id="en-tune">C. Tuning at home and aiming on the day</h2>
+<p>On the day itself there is little time and no test transmission to tune on. So the work is done in advance: tune at home, aim once, mark everything, and on the day only switch on.</p>
 
-<h2 id="en-checklist">16. Checklist for transmission day</h2>
+<h3>Tune at home with white noise</h3>
+<p>Noise makes the response of the loop show up as a hump in the spectrum, and the top of the hump is the resonance. A single tone would only show louder or softer, not which way to go.</p>
+<ol class="steps">
+<li><b>Make the noise.</b> In Audacity choose Generate, Noise, White, one minute, low volume, and play it in a loop.</li>
+<li><b>Couple it to the loop.</b> Lay an earphone or a small loudspeaker flat against the windings. Its voice coil makes a magnetic field that excites the loop. If that is too weak, use a loop of five turns of wire with a 100 ohm to 1 kohm resistor in series with the headphone output.</li>
+<li><b>Use the whole chain.</b> Final 20 m coax, amplifier powered, sound card at 48 kHz, Spectrum Lab running.</li>
+<li><b>Read the hump.</b> Look at the spectrum around 17 kHz. The top of the hump is your resonant frequency.</li>
+<li><b>Adjust.</b> Peak above 17.2 kHz: add capacitance. Peak below: remove capacitance. As a rule of thumb 1 nF moves the peak by about 140 Hz, and 2 nF by about 300 Hz.</li>
+<li><b>Write it down.</b> Note which capacitors give the peak at 17.2 kHz, tape them in place and photograph the box.</li>
+</ol>
+
+<h3>Aim: the plane of the loop along 35 and 215 degrees</h3>
+<p>A loop hears best along its own plane and worst from the front or back, where the null sits. So the <strong>edge</strong> of the frame must point along the line 35 degrees to 215 degrees. The face of the frame then looks towards 125 or 305 degrees. If the face looks at 35 degrees, SAQ sits in the null and you hear the least. Both ends of the line are maxima, so the opposite direction does no harm.</p>
+<ol>
+<li>Lay your phone with a compass app flat against the top edge of the frame.</li>
+<li>Turn the loop until the edge reads 35 degrees true north. A magnetic compass reads about 32 degrees, because the declination at Hoboken is about 2.6 degrees east.</li>
+<li>Mark that position with tape on the mast, so you can set it again in seconds.</li>
+</ol>
+<p>Do not fuss over a few degrees: 20 degrees off costs only about 6% of the signal. Fine tune on the null as described in chapter 9.</p>
+
+<h3>The day itself, in order</h3>
 <div class="saq-box saq-check">
-  <p class="saq-box-label">The day before</p>
-  <ul>
-    <li>Loop up, aimed at 35 degrees, connections dry.</li>
-    <li>PC: sound card at 48 kHz, enhancements off, software started, noise visible on the waterfall.</li>
-    <li>Test on another VLF station or on the SAQ test transmission if there is one.</li>
-    <li>Clock set to UTC. Paper and pencil ready.</li>
-  </ul>
-  <p class="saq-box-label">During the transmission</p>
-  <ul>
-    <li>Start recording well before the start up.</li>
-    <li>During VVV DE SAQ: fine tune the frequency and the null, then turn back 90 degrees.</li>
-    <li>Note the UTC times, an RST, the conditions and the letters you read yourself.</li>
-    <li>Take a screenshot of the waterfall.</li>
-  </ul>
-  <p class="saq-box-label">Afterwards</p>
-  <ul>
-    <li>Compare your notes with a decoder or the published text.</li>
-    <li>Fill in the official form, once.</li>
-    <li>Wait for your e-QSL, and tell someone else how it went. That is how knowledge gets passed on.</li>
-  </ul>
+  <p class="saq-box-label">Two minutes of work, if you prepared</p>
+  <ol>
+    <li>Loop on the mast, edge on the tape mark (35 and 215 degrees).</li>
+    <li>Coax connected and taped, adapter in the mains last.</li>
+    <li>Laptop on its battery if possible, sound card at 48 kHz, Spectrum Lab running with the settings of chapter 11.</li>
+    <li>Look for the noise hump around 17.2 kHz in the waterfall. If it is there, you are ready.</li>
+  </ol>
+  <p>Practise the whole routine a few days earlier on DHO38 at 23.4 kHz. That needs 96 kHz sampling, as explained in chapter 9.</p>
 </div>
-
-<!-- QUOTE SLOT: a short quote from Eddy ON5JK on why he passes this on. -->
-<p>Thank you, Eddy, for the antenna, the article and the push. I hope to hear the VVV coming through the noise on Christmas Eve, and to report back here.</p>
-<p class="saq-sign">73 de ON3VZ</p>
-
-<h2 id="en-sources">17. Sources and image credits</h2>
-<h3>Sources</h3>
-<ul class="saq-sources">
-  <li>Alexander Grimeton Friendship Association: <a href="https://alexander.n.se/en/">alexander.n.se</a> (transmitter, reception, transmissions, forum, report form).</li>
-  <li>Livestreams of the association: Alexanderson Day 2024, Christmas Eve 2024, Alexanderson Day 2025, UN Day 2026 (<a href="https://www.youtube.com/channel/UC-83S-l9JKD1iuhsXx3XQ3g">YouTube channel</a>).</li>
-  <li>Grimeton Radio Station, World Heritage: <a href="https://grimeton.org/">grimeton.org</a>.</li>
-  <li>Robert Petersson, "Generating 200 kW of CW in the 1920s", CWRF 2026, Lund.</li>
-  <li>FHT, "History of antennas in Sweden".</li>
-  <li>Eddy ON5JK, "SAQ, De wondere wereld van weleer", CQ-QSO 05/06-2010, pages 22 to 23, in the <a href="https://www.uba.be/nl/onthaal/e-cq-qso/cq-qso">UBA CQ-QSO archive</a> (UBA members only).</li>
-  <li>ON5EX, "Logging SAQ", CQ-QSO 3-4/2008.</li>
-  <li>DL4YHF, "Using a PC with soundcard as a VLF receiver" and Spectrum Lab: <a href="https://www.qsl.net/dl4yhf/spectra1.html">qsl.net/dl4yhf</a>.</li>
-  <li>SM6LKM, SAQrx VLF receiver: <a href="https://sites.google.com/site/sm6lkm/saqrx-vlf-receiver">sites.google.com/site/sm6lkm</a>.</li>
-  <li>University of Twente WebSDR: <a href="http://websdr.ewi.utwente.nl:8901/">websdr.ewi.utwente.nl</a>.</li>
-  <li>UBA news (ON4CAS) on the 100 year and Christmas 2025 transmissions; VERON news, 19 December 2022.</li>
-  <li>Wikipedia: Grimeton Radio Station; Alexanderson alternator.</li>
-</ul>
-<h3>Image credits</h3>
-<ul class="saq-sources">
-  <li>Fig. 1, 2, 3, 9a to 9c, 10 and the build plan: drawings by ON3VZ for this article, after the design of Eddy ON5JK.</li>
-  <li>Fig. 4 to 9 and 11: Eddy ON5JK, from CQ-QSO 05/06-2010.</li>
-  <li>Photos of Grimeton: Hans Lindqvist (CC BY-SA 3.0), Gunther Tschuch (CC BY 2.5), Grimetonmasterna.jpg (CC BY-SA 3.0) and the main building photo, all via Wikimedia Commons.</li>
-</ul>
-<p class="saq-small">Bearing and distance calculated from the centre of locator JO21EE. All figures about the machine come from the association and its operators; where sources disagreed, I used the operators' own numbers or kept the wording deliberately approximate.</p>
+</div>
 
 </section>
 <section class="saq-lang" data-lang="nl" lang="nl" hidden>
@@ -672,7 +797,6 @@ topics: ['Club, CW & Heritage']
     <li><a href="#nl-ritual">Een zender van 100 jaar opstarten</a></li>
     <li><a href="#nl-loop">Waarom een klein raam 17,2 kHz kan horen</a></li>
     <li><a href="#nl-build">Raamantenne van ON5JK: zo is ze gebouwd</a></li>
-    <li><a href="#nl-buildplan">Bouwplan: de technische tekeningen</a></li>
     <li><a href="#nl-aim">Het raam plaatsen en richten vanuit JO21EE</a></li>
     <li><a href="#nl-pc">Van antenne naar pc</a></li>
     <li><a href="#nl-software">Software: Spectrum Lab, SAQrx, Audacity, WebSDR</a></li>
@@ -682,6 +806,7 @@ topics: ['Club, CW & Heritage']
     <li><a href="#nl-checklist">Checklist voor de uitzenddag</a></li>
     <li><a href="#nl-sources">Bronnen en beeldvermelding</a></li>
   </ol>
+  <p class="saq-toc-add"><strong>Addendum:</strong> <a href="#nl-addendum">Technisch dossier met het bouwplan, de aansluiting van mijn ontvangstketen, afstemmen en richten</a></p>
 </nav>
 
 <h2 id="nl-what">1. Wat is SAQ, in één minuut</h2>
@@ -895,14 +1020,206 @@ topics: ['Club, CW & Heritage']
 </figure>
 
 <h3>De optionele versterker</h3>
-<p>Later voegde Eddy een FET-versterker toe, gebaseerd op de Miniwhip van PA0RDT, zonder het kleine antenneplaatje. Het raam is via 56 nF aan de versterker gekoppeld, zodat het raam zelf (ongeveer 2 kOhm uitgangsimpedantie) niet meer belast wordt. De versterker krijgt 9 à 12 V gelijkspanning via de coax; met een regelbare adapter kan je de gevoeligheid een beetje regelen. Eddy benadrukt dat goede ontvangst ook zonder kan.</p>
+<p>Later voegde Eddy een FET-versterker toe, gebaseerd op de Miniwhip van PA0RDT, zonder het kleine antenneplaatje. Het raam is via 56 nF aan de versterker gekoppeld, zodat het raam zelf (ongeveer 2 kOhm uitgangsimpedantie) niet meer belast wordt. De versterker krijgt 9 à 12 V gelijkspanning via de coax; met een regelbare adapter kan je de gevoeligheid een beetje regelen. Eddy benadrukt dat goede ontvangst ook zonder kan. Hoe ik de hele ontvangstketen aansluit, met een schema en foto's van de echte onderdelen, staat in <a href="#nl-chain">Addendum B</a>.</p>
 
 <figure class="saq-fig saq-narrow">
   <img src="/assets/images/saq/saq-eddy-fig7-finished-loop.jpg" alt="Eddy's afgewerkte ruitvormige raamantenne voor een garagepoort" loading="lazy">
   <figcaption><span class="saq-figno">Fig. 9</span> Het afgewerkte raam, als ruit gemonteerd. Het frame meet 107 cm van punt tot punt; Eddy's tweede raam meet 127 cm. Foto: Eddy ON5JK, CQ-QSO 05/06-2010.</figcaption>
 </figure>
 
-<h2 id="nl-buildplan">9. Bouwplan: de technische tekeningen</h2>
+<h2 id="nl-aim">9. Het raam plaatsen en richten vanuit JO21EE</h2>
+<div class="saq-box saq-steps">
+  <p class="saq-box-label">Richting vanuit Hoboken (JO21EE)</p>
+  <p>Grimeton ligt op ongeveer <strong>35 graden</strong> (noordoost), op ongeveer <strong>840 km</strong> (grootcirkel, berekend vanuit het midden van JO21EE). Het vlak van het raam moet naar 35 graden wijzen, wat hetzelfde is als 215 graden.</p>
+</div>
+<h3>Waar zet je het</h3>
+<ul>
+  <li><strong>Hoog en buiten</strong> is het best. Eddy klemde de draagbuis aan de balustrade van zijn tuintrap, op ongeveer 6 m.</li>
+  <li><strong>Weg van storingsbronnen:</strong> hoogspanningslijnen, omvormers van zonnepanelen, LED-voedingen, laders en de pc zelf.</li>
+  <li><strong>Draaibaar:</strong> het raam zit op een aluminium buis van 50 cm die in of over de mast schuift, zodat je het kan draaien. Dat is essentieel.</li>
+</ul>
+<h3>Zo richt je het, stap voor stap</h3>
+<ol>
+  <li><strong>Grof richten met een kompas.</strong> Open een kompas-app op je gsm, ga achter het raam staan en kijk naar 35 graden. Draai het raam tot je het van de zijkant ziet. De magnetische declinatie in Hoboken is ongeveer 2,6 graden oost, dus 35 graden ware noord is ongeveer 32 graden op een magnetisch kompas. Dat is klein genoeg om hier te negeren.</li>
+  <li><strong>Of gebruik een kaart.</strong> Trek op een online kaart een lijn van je huis naar Grimeton, kies een herkenningspunt op die lijn (een kerktoren, een kraan) en richt de zijkant van het raam erop.</li>
+  <li><strong>Fijnregelen op het nulpunt.</strong> Nulpunten zijn veel scherper dan maxima. Draai tijdens de VVV-periode het raam langzaam tot SAQ bijna verdwijnt uit de waterval. Onthoud die stand en draai het raam precies 90 graden. Nu zit je op het maximum.</li>
+  <li><strong>Test voor de grote dag.</strong> Andere VLF-zenders zenden continu uit. Het Duitse marinestation DHO38 op 23,4 kHz ligt op ongeveer 45 graden vanuit Hoboken, op zo'n 300 km. Het zendt data, dus je ziet het als een brede band in de waterval, niet als morse. Het zit aan de bovengrens van een geluidskaart op 48 kHz, dus misschien heb je 96 kHz nodig om het te zien. De nulpuntmethode erop oefenen is een goede generale repetitie.</li>
+</ol>
+
+<p>Thuis afstemmen en een gemakkelijke manier om de richting eenmalig in te stellen en te markeren staan in <a href="#nl-tune">Addendum C</a>.</p>
+
+<h2 id="nl-pc">10. Van antenne naar pc</h2>
+<figure class="saq-fig">
+  <img src="/assets/images/saq/saq-receive-chain-nl.svg" alt="Ontvangstketen van afgestemd raam via coax en transformator naar geluidskaart, software en je oren" loading="lazy">
+  <figcaption><span class="saq-figno">Fig. 10</span> De ontvangstketen. Geen radio nodig: de geluidskaart van de pc is de ontvanger. Tekening: ON3VZ.</figcaption>
+</figure>
+<p>Mijn eigen aansluiting, met een schema en foto's van de echte onderdelen, staat in <a href="#nl-chain">Addendum B</a>.</p>
+<p>Geen gewone ontvanger gaat tot 17,2 kHz. Een geluidskaart wel: op een samplefrequentie van 48 kHz verwerkt ze frequenties tot ongeveer 24 kHz. Met de juiste software wordt de geluidskaart dus je ontvanger.</p>
+<ul>
+  <li><strong>Coax:</strong> RG-58 van het raam naar de shack. De eigen capaciteit van de coax telt mee in de afstemming, maar volgens Eddy maakt dat weinig uit.</li>
+  <li><strong>Transformator:</strong> tussen coax en geluidskaart gebruikte Eddy een oude microfoontransformator van 600 / 10.000 ohm. Die transformeert de spanning op en scheidt de antenne galvanisch van de pc, wat de geluidskaart beschermt.</li>
+  <li><strong>Eenvoudige alternatieve bescherming:</strong> twee kleine diodes antiparallel over de ingang (een tip van de Duitse DARC).</li>
+  <li><strong>Microfoon- of lijningang?</strong> De bronnen zijn het niet eens. De vereniging en DL4YHF raden de microfooningang aan met de versterking op maximum; anderen verkiezen line-in. Probeer beide. Sommige ingebouwde ingangen filteren alles boven ongeveer 16 tot 20 kHz weg. Zie je helemaal geen ruis rond 17 kHz, probeer dan de andere ingang of een USB-geluidskaart.</li>
+</ul>
+<div class="saq-box saq-steps">
+  <p class="saq-box-label">Instellingen van de geluidskaart in Windows, stap voor stap</p>
+  <ol>
+    <li>Steek de antennekabel in de ingang van de geluidskaart.</li>
+    <li>Open Instellingen, Systeem, Geluid. Kies onder Invoer de ingang die je gebruikt en open de eigenschappen. (In oudere Windows: rechtsklik op het luidsprekericoon, Geluiden, tabblad Opnemen, kies de ingang, Eigenschappen.)</li>
+    <li>Zet de indeling op <strong>48.000 Hz</strong> (of 96.000 Hz als dat kan). In het klassieke venster staat dat onder het tabblad Geavanceerd, Standaardindeling.</li>
+    <li>Schakel alle <strong>geluidsverbeteringen</strong>, ruisonderdrukking en automatische versterking uit. Die kunnen net het signaal wegfilteren dat je zoekt.</li>
+    <li>Zet het invoervolume hoog. Spectrum Lab kan de Windows-mixer zelf niet regelen, dus dat gebeurt hier.</li>
+  </ol>
+  <p>Menunamen verschillen een beetje tussen Windows-versies.</p>
+</div>
+
+<h2 id="nl-software">11. Software: Spectrum Lab, SAQrx, Audacity, WebSDR</h2>
+<h3>Spectrum Lab (DL4YHF), wat Eddy gebruikt</h3>
+<p>Gratis, van Wolfgang Buescher, DL4YHF. Het toont het spectrum als een <strong>waterval</strong>, waarop je de morse letterlijk ziet verschijnen als korte en lange streepjes.</p>
+<ol>
+  <li>Download het van de website van DL4YHF en installeer het.</li>
+  <li>Laad het kant-en-klare SAQ-profiel <strong>SaqRcvr1.usr</strong>, meegeleverd sinds versie 1.65. In de beschrijving van DL4YHF zelf (uit 2001) staat dat onder het menu Quick Settings, User defined menus, Import. In de huidige versie kunnen de menunamen anders zijn.</li>
+  <li>Het profiel mengt 17,2 kHz omlaag naar een hoorbare <strong>toon van 650 Hz</strong> (lokale oscillator op 16.550 Hz) en filtert met een bandbreedte van 100 Hz.</li>
+  <li>Zoek de lijn op 17,2 kHz in de waterval. Fijnafstemmen doe je door de rode markering op de frequentieschaal te verslepen.</li>
+  <li>Rode blokken in het circuitvenster betekenen dat de pc te traag is of dat de geluidskaart niet ondersteund wordt.</li>
+</ol>
+<figure class="saq-fig saq-narrow">
+  <img src="/assets/images/saq/saq-eddy-fig8-waterfall-2009.jpg" alt="Waterval in Spectrum Lab van SAQ op kerstavond 2009 met zichtbare punten en strepen" loading="lazy">
+  <figcaption><span class="saq-figno">Fig. 11</span> SAQ in Spectrum Lab op kerstavond 2009, door Eddy ontvangen met dit raam: morse 25 tot 30 dB boven de ruis. Je kan de punten en strepen op het scherm lezen. Schermafdruk: Eddy ON5JK, CQ-QSO 05/06-2010.</figcaption>
+</figure>
+
+<h3>SAQrx (SM6LKM), de eenvoudigste</h3>
+<p>Geschreven door Johan, SM6LKM, voor de kerstuitzending van 2006. Eén bestand, geen installatie, er wordt niets in het register geschreven. Een geluidskaartontvanger van 0 tot 22 kHz in USB, met filters van 300, 1000 of 2400 Hz. Stem af op 17,2 kHz en je hoort de morse als een toon. Er is ook een uitgebreide versie van SWL Roland, met hogere samplefrequenties en opname naar een .wav-bestand.</p>
+
+<h3>Audacity, als je alleen wil opnemen</h3>
+<ol>
+  <li>Neem op met 48.000 samples per seconde (minstens 44.100).</li>
+  <li>Gebruik Analyseren, Spectrum tekenen: zoek een piek op 17.200 Hz.</li>
+  <li>Filter rond die piek en verschuif de toonhoogte van 17.200 Hz naar ongeveer 750 Hz.</li>
+  <li>Luister, of lees de streepjes visueel.</li>
+</ol>
+
+<h3>Geen antenne? Gebruik een WebSDR</h3>
+<p>De WebSDR van de Universiteit Twente (Nederland) gaat tot in VLF. Tik 17.2 in als frequentie, kies CW smal en zet het contrast van de waterval hoog. Het officiële rapportformulier laat dat uitdrukkelijk toe, zolang je "Web- or Kiwi-SDR &amp; remote antenna" aanduidt. En je kan de machine altijd aan het werk zien op de YouTube-livestream van de vereniging.</p>
+
+<h2 id="nl-cw">12. Geen morse nodig om te starten, maar de kunst is je oor</h2>
+<p><strong>Je hoeft geen morse te kennen om naar SAQ te luisteren.</strong> Je kan de uitzending opnemen, naar de waterval kijken en een rapport sturen. Je rapport is welkom, ook als je niets hoorde.</p>
+<p>Maar hier mag ik eerlijk zijn: de echte ervaring is het zelf lezen. De boodschap wordt met de hand geseind door een telegrafist, aan ongeveer 15 woorden per minuut, met een menselijk ritme. Dat is dezelfde morse die in 1924 de Atlantische Oceaan overstak. Ze horen en in je eigen hoofd omzetten in letters verbindt je met honderd jaar operators.</p>
+<div class="saq-box saq-steps">
+  <p class="saq-box-label">Zo bereid je je voor, ook als beginner</p>
+  <ol>
+    <li><strong>Leer eerst de opening.</strong> Elke uitzending begint met VVV DE SAQ. Dat zijn maar vijf tekens:
+      <span class="saq-morse">V <code>...-</code> &nbsp; D <code>-..</code> &nbsp; E <code>.</code> &nbsp; S <code>...</code> &nbsp; A <code>.-</code> &nbsp; Q <code>--.-</code></span>
+      Leer ze als klanken (di di di dah), niet als punten en strepen op papier.</li>
+    <li><strong>Oefen met een Koch-trainer</strong> in de weken ervoor. Zie mijn artikel over <a href="/2026/03/24/learning-cw/">CW leren</a> (in het Engels).</li>
+    <li><strong>Schrijf op de dag zelf op wat je hoort,</strong> letter per letter, met een open plek waar je er een mist. Stop niet als je iets mist; ga gewoon verder.</li>
+    <li><strong>Neem alles op</strong> (Spectrum Lab, SAQrx of Audacity), zodat je opnieuw kan luisteren.</li>
+    <li><strong>Pas achteraf</strong> vergelijk je met een decoder (fldigi of een CW-decoder-app) of met de gepubliceerde tekst. De decoder is je controle, niet je oren.</li>
+  </ol>
+</div>
+<p>Decoders hebben het vaak moeilijk met handgeseind ritme en statische ruis. Je hersenen zijn daar verrassend goed in. Elke letter die je zelf opvangt, is meer waard dan een perfecte afdruk.</p>
+
+<h2 id="nl-report">13. Een luisterrapport sturen en de e-QSL krijgen</h2>
+<p>De vereniging vraagt na elke uitzending luisterrapporten, ook "niet gehoord". Daarmee maken ze een lijst en een wereldkaart van luisteraars. Voor de uitzending van 16 november 2022 kregen ze 396 rapporten, waarvan 357 SAQ hoorden. Onder de vaste luisteraars is Hugo Matten uit Veurne, met een Beverage-antenne van 385 m.</p>
+<ul>
+  <li>Gebruik het <strong>officiële online formulier</strong>. De actuele link staat op alexander.n.se, bij de aankondiging van de uitzending. Alleen rapporten via het formulier krijgen gegarandeerd een e-QSL; e-mail of post niet.</li>
+  <li><strong>Eén rapport</strong> per uitzenddag, ook als er twee uitzendingen waren.</li>
+  <li>Het formulier blijft enkele weken open na de uitzending.</li>
+</ul>
+<table>
+  <thead><tr><th>Veld</th><th>Wat vul je in</th></tr></thead>
+  <tbody>
+    <tr><td>E-mail, naam</td><td>Verplicht. Je krijgt een kopie van je antwoorden.</td></tr>
+    <tr><td>Uitzending</td><td>Kies de uitzending. Eén rapport, ook bij twee uitzendingen op dezelfde dag.</td></tr>
+    <tr><td>Straat, postcode, stad, land</td><td>Verplicht, voor de luisteraarskaart. Vul hier <strong>geen</strong> locator of coördinaten in.</td></tr>
+    <tr><td>Roepnaam</td><td>Optioneel. Die wordt op je e-QSL gedrukt.</td></tr>
+    <tr><td>Ontvangstkwaliteit</td><td>Vrije tekst: bijvoorbeeld RST 579, of "Unheard".</td></tr>
+    <tr><td>Uitrusting</td><td>Kies één: Radio receiver &amp; local antenna, SDR- or Kiwi-SDR &amp; local antenna, of Web- or Kiwi-SDR &amp; remote antenna. Een geluidskaart met software telt als SDR, dus met een raam kies je "SDR- or Kiwi-SDR &amp; local antenna".</td></tr>
+    <tr><td>Details uitrusting, bijkomende info</td><td>Optioneel: raam, geluidskaart, software, locator, links naar je opname of schermafdruk.</td></tr>
+  </tbody>
+</table>
+<div class="saq-box saq-mean">
+  <p class="saq-box-label">RST in één regel</p>
+  <p>R = leesbaarheid (1 tot 5), S = sterkte (1 tot 9), T = toon (1 tot 9). 599 betekent perfect leesbaar, zeer sterk, zuivere toon. Wees eerlijk; een 449 met een echte opname zegt meer dan een 599 uit gewoonte.</p>
+</div>
+
+<h2 id="nl-when">14. Wanneer kan je luisteren?</h2>
+<ul>
+  <li><strong>Kerstavond, 24 december:</strong> de traditionele ochtenduitzending. In 2025 was het patroon: livestream 07:20 UTC, opstart 07:30 UTC, boodschap <strong>08:00 UTC</strong> (09:00 Belgische tijd). Enkele dagen vooraf waren er testuitzendingen, in de namiddag.</li>
+  <li><strong>Alexanderson Day:</strong> een zondag rond 2 juli, meestal met een uitzending in de voor- en in de namiddag.</li>
+  <li><strong>Speciale dagen:</strong> bijvoorbeeld VN-dag (24 oktober 2026) en verjaardagen zoals 1 december 2024.</li>
+</ul>
+<div class="saq-box saq-warn">
+  <p class="saq-box-label">Stand van zaken bij het schrijven (15 november 2026)</p>
+  <p>De kerstuitzending 2026 (donderdag 24 december) is <strong>nog niet officieel aangekondigd</strong>. Als de traditie gevolgd wordt, komt de boodschap om 08:00 UTC. Alexanderson Day 2027 zou dan op zondag 4 juli vallen, maar dat is mijn eigen berekening, geen aankondiging. Kijk altijd op alexander.n.se: uitzendingen kunnen kort vooraf gewijzigd of afgelast worden. Dit is levend erfgoed.</p>
+</div>
+<p>Tijdens veel uitzendingen is ook het amateurstation <strong>SK6SAQ</strong> actief op de HF-banden in CW en SSB, met een eigen QSL.</p>
+
+<h2 id="nl-checklist">15. Checklist voor de uitzenddag</h2>
+<div class="saq-box saq-check">
+  <p class="saq-box-label">De dag ervoor</p>
+  <ul>
+    <li>Raam opgehangen, gericht op 35 graden, aansluitingen droog.</li>
+    <li>Pc: geluidskaart op 48 kHz, verbeteringen uit, software gestart, ruis zichtbaar in de waterval.</li>
+    <li>Testen op een andere VLF-zender of op de testuitzending van SAQ als die er is.</li>
+    <li>Klok op UTC. Papier en potlood klaar.</li>
+  </ul>
+  <p class="saq-box-label">Tijdens de uitzending</p>
+  <ul>
+    <li>Start de opname ruim voor het opstarten.</li>
+    <li>Tijdens VVV DE SAQ: frequentie en nulpunt fijnregelen, dan 90 graden terugdraaien.</li>
+    <li>Noteer de tijden in UTC, een RST, de omstandigheden en de letters die je zelf las.</li>
+    <li>Maak een schermafdruk van de waterval.</li>
+  </ul>
+  <p class="saq-box-label">Achteraf</p>
+  <ul>
+    <li>Vergelijk je notities met een decoder of de gepubliceerde tekst.</li>
+    <li>Vul het officiële formulier in, één keer.</li>
+    <li>Wacht op je e-QSL, en vertel iemand anders hoe het ging. Zo wordt kennis doorgegeven.</li>
+  </ul>
+</div>
+
+<p>Dank je, Eddy, voor de antenne, het artikel en het duwtje. Ik hoop op kerstavond de VVV door de ruis te horen komen, en hier verslag uit te brengen.</p>
+<p class="saq-sign">73 de ON3VZ</p>
+
+<h2 id="nl-sources">16. Bronnen en beeldvermelding</h2>
+<h3>Bronnen</h3>
+<ul class="saq-sources">
+  <li>Alexander Grimeton Friendship Association: <a href="https://alexander.n.se/en/">alexander.n.se</a> (zender, ontvangst, uitzendingen, forum, rapportformulier).</li>
+  <li>Livestreams van de vereniging: Alexanderson Day 2024, kerstavond 2024, Alexanderson Day 2025, VN-dag 2026 (<a href="https://www.youtube.com/channel/UC-83S-l9JKD1iuhsXx3XQ3g">YouTube-kanaal</a>).</li>
+  <li>Grimeton Radio Station, Werelderfgoed: <a href="https://grimeton.org/">grimeton.org</a>.</li>
+  <li>Robert Petersson, "Generating 200 kW of CW in the 1920s", CWRF 2026, Lund.</li>
+  <li>FHT, "History of antennas in Sweden".</li>
+  <li>Eddy ON5JK, "SAQ, De wondere wereld van weleer", CQ-QSO 05/06-2010, pagina 22 en 23, in het <a href="https://www.uba.be/nl/onthaal/e-cq-qso/cq-qso">CQ-QSO-archief van de UBA</a> (enkel voor UBA-leden).</li>
+  <li>ON5EX, "Logging SAQ", CQ-QSO 3-4/2008.</li>
+  <li>DL4YHF, "Using a PC with soundcard as a VLF receiver" en Spectrum Lab: <a href="https://www.qsl.net/dl4yhf/spectra1.html">qsl.net/dl4yhf</a>.</li>
+  <li>SM6LKM, SAQrx VLF receiver: <a href="https://sites.google.com/site/sm6lkm/saqrx-vlf-receiver">sites.google.com/site/sm6lkm</a>.</li>
+  <li>WebSDR Universiteit Twente: <a href="http://websdr.ewi.utwente.nl:8901/">websdr.ewi.utwente.nl</a>.</li>
+  <li>UBA-nieuws (ON4CAS) over de uitzendingen voor 100 jaar en kerst 2025; VERON-nieuws, 19 december 2022.</li>
+  <li>Wikipedia: Grimeton Radio Station; Alexanderson alternator.</li>
+</ul>
+<h3>Beeldvermelding</h3>
+<ul class="saq-sources">
+  <li>Fig. 1, 2, 3, 10, A1 tot A4 en het bouwplan: tekeningen van ON3VZ voor dit artikel, naar het ontwerp van Eddy ON5JK.</li>
+  <li>Fig. A5 en A6: foto's van ON3VZ.</li>
+  <li>Fig. 4 tot 9 en 11: Eddy ON5JK, uit CQ-QSO 05/06-2010.</li>
+  <li>Foto's van Grimeton: Hans Lindqvist (CC BY-SA 3.0), Gunther Tschuch (CC BY 2.5), Grimetonmasterna.jpg (CC BY-SA 3.0) en de foto van het hoofdgebouw, allemaal via Wikimedia Commons.</li>
+</ul>
+<p class="saq-small">Richting en afstand berekend vanuit het midden van locator JO21EE. Alle cijfers over de machine komen van de vereniging en haar operators; waar bronnen elkaar tegenspraken, gebruikte ik de cijfers van de operators zelf of hield ik de formulering bewust benaderend.</p>
+
+<div class="saq-addendum" id="nl-addendum">
+<div class="saq-addendum-head">
+  <p class="saq-addendum-label">Addendum</p>
+  <h2 id="nl-addendum-title">Technisch dossier</h2>
+  <p>Alles hierboven is het verhaal. Dit is de werkplaats. Het is voor wie het raam wil bouwen, aansluiten en afstemmen. Je hebt er niets van nodig om van het artikel te genieten.</p>
+  <ul class="saq-addendum-toc">
+    <li><a href="#nl-buildplan">A. Bouwplan: de technische tekeningen</a></li>
+    <li><a href="#nl-chain">B. Mijn ontvangstketen, stap voor stap aangesloten, met foto's</a></li>
+    <li><a href="#nl-tune">C. Thuis afstemmen en richten op de dag zelf</a></li>
+  </ul>
+</div>
+<!--BP-START-->
+<h2 id="nl-buildplan">A. Bouwplan: de technische tekeningen</h2>
 <p>Voor wie dit raam wil nabouwen, werkte ik Eddy's artikel uit tot een technisch bouwplan, zoals een ingenieur dat zou doen: een overzichtstekening met alle maten, detailtekeningen, een stuklijst met positienummers, het elektrisch schema, de ontwerpberekening, bouwstappen met een controle na elke stap, een afregelprocedure, foutzoeken en een eindcontrole.</p>
 <div class="saq-langbar">
   <a href="/assets/files/ON3VZ-SAQ-Loop-Build-Plan-NL.pdf" download>Download bouwplan (Nederlands, pdf)</a>
@@ -910,15 +1227,15 @@ topics: ['Club, CW & Heritage']
 </div>
 <figure class="saq-fig">
   <img src="/assets/images/saq/saq-loop-sheet1-nl.svg" alt="Overzichtstekening van de SAQ-raamantenne met vooraanzicht, zijaanzicht en stuklijst" loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 9a</span> Overzichtstekening, blad 1 van 3. Tekening: ON3VZ, naar het ontwerp van Eddy ON5JK.</figcaption>
+  <figcaption><span class="saq-figno">Fig. A1</span> Overzichtstekening, blad 1 van 3. Tekening: ON3VZ, naar het ontwerp van Eddy ON5JK.</figcaption>
 </figure>
 <figure class="saq-fig">
   <img src="/assets/images/saq/saq-loop-sheet2-nl.svg" alt="Blad 2 van 3: details A kernblok, B draadgeleider, C mastklem, D afstemdoos." loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 9b</span> Blad 2 van 3: details A kernblok, B draadgeleider, C mastklem, D afstemdoos. Tekening: ON3VZ, naar het ontwerp van Eddy ON5JK.</figcaption>
+  <figcaption><span class="saq-figno">Fig. A2</span> Blad 2 van 3: details A kernblok, B draadgeleider, C mastklem, D afstemdoos. Tekening: ON3VZ, naar het ontwerp van Eddy ON5JK.</figcaption>
 </figure>
 <figure class="saq-fig">
   <img src="/assets/images/saq/saq-loop-sheet3-nl.svg" alt="Blad 3 van 3: elektrisch schema, meetopstelling en ontwerpgegevens." loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 9c</span> Blad 3 van 3: elektrisch schema, meetopstelling en ontwerpgegevens. Tekening: ON3VZ, naar het ontwerp van Eddy ON5JK.</figcaption>
+  <figcaption><span class="saq-figno">Fig. A3</span> Blad 3 van 3: elektrisch schema, meetopstelling en ontwerpgegevens. Tekening: ON3VZ, naar het ontwerp van Eddy ON5JK.</figcaption>
 </figure>
 <div class="saq-box saq-mean">
   <p class="saq-box-label">Drie dingen die de tekening blootlegde</p>
@@ -1053,184 +1370,107 @@ topics: ['Club, CW & Heritage']
 
 <h3>12. Bronnen en revisie</h3>
 <p>Eddy ON5JK (sectie WLD), "SAQ, De wondere wereld van weleer", CQ-QSO 05/06-2010, p. 22-23 (UBA-leden: CQ-QSO-archief op uba.be). Inductantieformule: F. W. Grover, Inductance Calculations, vierkante meerlaagspoel (formule volgens Rosa/Grover). Miniwhip: PA0RDT. Revisie A, 16 november 2026: eerste uitgave. Volledig artikel en uitleg over SAQ: on3vz.github.io, blog "SAQ Grimeton".</p>
+<!--BP-END-->
 
-
-
-<h2 id="nl-aim">10. Het raam plaatsen en richten vanuit JO21EE</h2>
-<div class="saq-box saq-steps">
-  <p class="saq-box-label">Richting vanuit Hoboken (JO21EE)</p>
-  <p>Grimeton ligt op ongeveer <strong>35 graden</strong> (noordoost), op ongeveer <strong>840 km</strong> (grootcirkel, berekend vanuit het midden van JO21EE). Het vlak van het raam moet naar 35 graden wijzen, wat hetzelfde is als 215 graden.</p>
-</div>
-<h3>Waar zet je het</h3>
-<ul>
-  <li><strong>Hoog en buiten</strong> is het best. Eddy klemde de draagbuis aan de balustrade van zijn tuintrap, op ongeveer 6 m.</li>
-  <li><strong>Weg van storingsbronnen:</strong> hoogspanningslijnen, omvormers van zonnepanelen, LED-voedingen, laders en de pc zelf.</li>
-  <li><strong>Draaibaar:</strong> het raam zit op een aluminium buis van 50 cm die in of over de mast schuift, zodat je het kan draaien. Dat is essentieel.</li>
-</ul>
-<h3>Zo richt je het, stap voor stap</h3>
-<ol>
-  <li><strong>Grof richten met een kompas.</strong> Open een kompas-app op je gsm, ga achter het raam staan en kijk naar 35 graden. Draai het raam tot je het van de zijkant ziet. De magnetische declinatie in België is maar ongeveer 2 graden, klein genoeg om hier te negeren.</li>
-  <li><strong>Of gebruik een kaart.</strong> Trek op een online kaart een lijn van je huis naar Grimeton, kies een herkenningspunt op die lijn (een kerktoren, een kraan) en richt de zijkant van het raam erop.</li>
-  <li><strong>Fijnregelen op het nulpunt.</strong> Nulpunten zijn veel scherper dan maxima. Draai tijdens de VVV-periode het raam langzaam tot SAQ bijna verdwijnt uit de waterval. Onthoud die stand en draai het raam precies 90 graden. Nu zit je op het maximum.</li>
-  <li><strong>Test voor de grote dag.</strong> Andere VLF-zenders zenden continu uit. Het Duitse marinestation DHO38 op 23,4 kHz ligt op ongeveer 45 graden vanuit Hoboken, op zo'n 300 km. Het zendt data, dus je ziet het als een brede band in de waterval, niet als morse. Het zit aan de bovengrens van een geluidskaart op 48 kHz, dus misschien heb je 96 kHz nodig om het te zien. De nulpuntmethode erop oefenen is een goede generale repetitie.</li>
-</ol>
-
-<h2 id="nl-pc">11. Van antenne naar pc</h2>
+<h2 id="nl-chain">B. Mijn ontvangstketen, stap voor stap aangesloten</h2>
+<p>Bij het raam zat een handvol losse onderdelen: een blauw doosje, een koperen buis, een splitter, een grijze kabel en een stekkervoeding. Zo sluit ik ze aan, van de antenne tot de laptop. Fig. A4 toont de keten en de foto's tonen de echte onderdelen. Een vraagteken betekent dat het mijn lezing van een onderdeel is. Die bevestig ik door te meten voor ik de antenne aansluit, zie de controles hieronder.</p>
 <figure class="saq-fig">
-  <img src="/assets/images/saq/saq-receive-chain-nl.svg" alt="Ontvangstketen van afgestemd raam via coax en transformator naar geluidskaart, software en je oren" loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 10</span> De ontvangstketen. Geen radio nodig: de geluidskaart van de pc is de ontvanger. Tekening: ON3VZ.</figcaption>
+  <img src="/assets/images/saq/saq-chain-nl.svg" alt="Schema van de ontvangstketen: raamantenne, versterkerdoos, coax van 20 m, blauwe bias-T-doos, koperen buis, grijze kabel, USB-geluidskaart en laptop, met de adapter die gelijkspanning via de coax naar boven voedt" loading="lazy">
+  <figcaption><span class="saq-figno">Fig. A4</span> De ontvangstketen zoals aangesloten bij ON3VZ. Volle groene lijn: signaal. Gestippeld oranje: gelijkspanning voor de versterker, die via dezelfde coax naar boven gaat. Tekening: ON3VZ.</figcaption>
 </figure>
-<p>Geen gewone ontvanger gaat tot 17,2 kHz. Een geluidskaart wel: op een samplefrequentie van 48 kHz verwerkt ze frequenties tot ongeveer 24 kHz. Met de juiste software wordt de geluidskaart dus je ontvanger.</p>
-<ul>
-  <li><strong>Coax:</strong> RG-58 van het raam naar de shack. De eigen capaciteit van de coax telt mee in de afstemming, maar volgens Eddy maakt dat weinig uit.</li>
-  <li><strong>Transformator:</strong> tussen coax en geluidskaart gebruikte Eddy een oude microfoontransformator van 600 / 10.000 ohm. Die transformeert de spanning op en scheidt de antenne galvanisch van de pc, wat de geluidskaart beschermt.</li>
-  <li><strong>Eenvoudige alternatieve bescherming:</strong> twee kleine diodes antiparallel over de ingang (een tip van de Duitse DARC).</li>
-  <li><strong>Microfoon- of lijningang?</strong> De bronnen zijn het niet eens. De vereniging en DL4YHF raden de microfooningang aan met de versterking op maximum; anderen verkiezen line-in. Probeer beide. Sommige ingebouwde ingangen filteren alles boven ongeveer 16 tot 20 kHz weg. Zie je helemaal geen ruis rond 17 kHz, probeer dan de andere ingang of een USB-geluidskaart.</li>
-</ul>
-<div class="saq-box saq-steps">
-  <p class="saq-box-label">Instellingen van de geluidskaart in Windows, stap voor stap</p>
-  <ol>
-    <li>Steek de antennekabel in de ingang van de geluidskaart.</li>
-    <li>Open Instellingen, Systeem, Geluid. Kies onder Invoer de ingang die je gebruikt en open de eigenschappen. (In oudere Windows: rechtsklik op het luidsprekericoon, Geluiden, tabblad Opnemen, kies de ingang, Eigenschappen.)</li>
-    <li>Zet de indeling op <strong>48.000 Hz</strong> (of 96.000 Hz als dat kan). In het klassieke venster staat dat onder het tabblad Geavanceerd, Standaardindeling.</li>
-    <li>Schakel alle <strong>geluidsverbeteringen</strong>, ruisonderdrukking en automatische versterking uit. Die kunnen net het signaal wegfilteren dat je zoekt.</li>
-    <li>Zet het invoervolume hoog. Spectrum Lab kan de Windows-mixer zelf niet regelen, dus dat gebeurt hier.</li>
-  </ol>
-  <p>Menunamen verschillen een beetje tussen Windows-versies.</p>
-</div>
-
-<h2 id="nl-software">12. Software: Spectrum Lab, SAQrx, Audacity, WebSDR</h2>
-<h3>Spectrum Lab (DL4YHF), wat Eddy gebruikt</h3>
-<p>Gratis, van Wolfgang Buescher, DL4YHF. Het toont het spectrum als een <strong>waterval</strong>, waarop je de morse letterlijk ziet verschijnen als korte en lange streepjes.</p>
-<ol>
-  <li>Download het van de website van DL4YHF en installeer het.</li>
-  <li>Laad het kant-en-klare SAQ-profiel <strong>SaqRcvr1.usr</strong>, meegeleverd sinds versie 1.65. In de beschrijving van DL4YHF zelf (uit 2001) staat dat onder het menu Quick Settings, User defined menus, Import. In de huidige versie kunnen de menunamen anders zijn.</li>
-  <li>Het profiel mengt 17,2 kHz omlaag naar een hoorbare <strong>toon van 650 Hz</strong> (lokale oscillator op 16.550 Hz) en filtert met een bandbreedte van 100 Hz.</li>
-  <li>Zoek de lijn op 17,2 kHz in de waterval. Fijnafstemmen doe je door de rode markering op de frequentieschaal te verslepen.</li>
-  <li>Rode blokken in het circuitvenster betekenen dat de pc te traag is of dat de geluidskaart niet ondersteund wordt.</li>
-</ol>
-<figure class="saq-fig saq-narrow">
-  <img src="/assets/images/saq/saq-eddy-fig8-waterfall-2009.jpg" alt="Waterval in Spectrum Lab van SAQ op kerstavond 2009 met zichtbare punten en strepen" loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 11</span> SAQ in Spectrum Lab op kerstavond 2009, door Eddy ontvangen met dit raam: morse 25 tot 30 dB boven de ruis. Je kan de punten en strepen op het scherm lezen. Schermafdruk: Eddy ON5JK, CQ-QSO 05/06-2010.</figcaption>
+<figure class="saq-fig">
+  <img src="/assets/images/saq/saq-chain-floor.jpg" alt="De onderdelen van de ontvangstketen op een betegelde vloer: blauw doosje, koperen buis met splitter, grijze kabel en coax" loading="lazy">
+  <figcaption><span class="saq-figno">Fig. A5</span> De onderdelen uitgelegd in de volgorde waarin ze aangesloten worden. Foto: ON3VZ.</figcaption>
+</figure>
+<figure class="saq-fig">
+  <div class="saq-gallery">
+  <div><img src="/assets/images/saq/saq-chain-photo-1-mast.jpg" alt="Twee dozen op de steunlat van het raam, een grijze bovenaan en een aluminium eronder" loading="lazy"><p class="saq-cellcap"><b>a</b> Twee dozen op de steunlat van het raam. De BNC-bus zit aan de onderkant van de aluminium doos.</p></div>
+  <div><img src="/assets/images/saq/saq-chain-photo-2-blue-bnc.jpg" alt="Blauw doosje gezien vanaf de BNC-kant" loading="lazy"><p class="saq-cellcap"><b>b</b> Blauw doosje, BNC-kant. Hier komt de coax van 20 m van de antenne.</p></div>
+  <div><img src="/assets/images/saq/saq-chain-photo-3-blue-dc.jpg" alt="Blauw doosje van de andere kant met een DC-bus en een zwarte kabel" loading="lazy"><p class="saq-cellcap"><b>c</b> Blauw doosje, andere kant: DC-bus voor de adapter en de vaste zwarte kabel naar de koperen buis.</p></div>
+  <div><img src="/assets/images/saq/saq-chain-photo-4-tube.jpg" alt="Koperen buis met onderaan een BNC-stekker en bovenaan een RCA-splitter" loading="lazy"><p class="saq-cellcap"><b>d</b> Koperen buis: onderaan BNC, bovenaan de RCA-splitter.</p></div>
+  <div><img src="/assets/images/saq/saq-chain-photo-5-cable.jpg" alt="Grijze kabel met twee RCA-pluggen en een 3,5 mm plug" loading="lazy"><p class="saq-cellcap"><b>e</b> Grijze kabel: aan de ene kant twee RCA-pluggen, aan de andere kant een 3,5 mm plug.</p></div>
+  <div><img src="/assets/images/saq/saq-chain-photo-6-adapter.jpg" alt="Blauw doosje met zwarte kabel, de coax en een stekkervoeding op een tafel" loading="lazy"><p class="saq-cellcap"><b>f</b> Het blauwe doosje met zijn zwarte kabel, de coax en de stekkervoeding, zoals ontvangen.</p></div>
+  </div>
+  <figcaption><span class="saq-figno">Fig. A6</span> De echte onderdelen. Foto's: ON3VZ.</figcaption>
 </figure>
 
-<h3>SAQrx (SM6LKM), de eenvoudigste</h3>
-<p>Geschreven door Johan, SM6LKM, voor de kerstuitzending van 2006. Eén bestand, geen installatie, er wordt niets in het register geschreven. Een geluidskaartontvanger van 0 tot 22 kHz in USB, met filters van 300, 1000 of 2400 Hz. Stem af op 17,2 kHz en je hoort de morse als een toon. Er is ook een uitgebreide versie van SWL Roland, met hogere samplefrequenties en opname naar een .wav-bestand.</p>
+<h3>Wat elk onderdeel doet</h3>
+<div class="saq-tablewrap"><table><tr><th>Onderdeel</th><th>Wat het doet</th><th>Aansluitingen</th></tr>
+<tr><td>Raam en versterkerdoos</td><td>Het raam vangt het magnetische veld op en wordt afgestemd met 60 nF. De FET-trap erna buffert het signaal. De gelijkspanning komt via de coax binnen.</td><td>BNC-bus (female) onder de aluminium doos</td></tr>
+<tr><td>Coax RG-58, 20 m</td><td>Het signaal gaat naar beneden, de gelijkspanning naar boven.</td><td>BNC-stekker aan beide kanten. Past zonder tussenstukken op de versterkerdoos en op het blauwe doosje.</td></tr>
+<tr><td>Blauw doosje</td><td>Waarschijnlijk een bias-T: zet de gelijkspanning van de adapter op de coax en houdt ze weg van de uitgang.</td><td>BNC-bus in, DC-bus, vaste zwarte kabel uit</td></tr>
+<tr><td>Koperen buis</td><td>Waarschijnlijk Eddy's transformator van 600 / 10.000 ohm: transformeert de spanning op en scheidt het raam galvanisch van de pc.</td><td>BNC-stekker in, RCA-splitter uit</td></tr>
+<tr><td>Grijze kabel</td><td>Twee RCA-pluggen naar een 3,5 mm plug.</td><td>Splitter op de buis, geluidskaart</td></tr>
+<tr><td>USB-geluidskaart</td><td>Digitaliseert het signaal. Mijn laptop heeft enkel een gecombineerde headset-aansluiting, geen propere microfooningang, dus voeg ik een USB-kaart met micingang toe.</td><td>3,5 mm plug in, USB naar de laptop</td></tr>
+<tr><td>Adapter</td><td>9 tot 12 V gelijkspanning voor de versterker.</td><td>DC-bus van het blauwe doosje</td></tr></table></div>
 
-<h3>Audacity, als je alleen wil opnemen</h3>
-<ol>
-  <li>Neem op met 48.000 samples per seconde (minstens 44.100).</li>
-  <li>Gebruik Analyseren, Spectrum tekenen: zoek een piek op 17.200 Hz.</li>
-  <li>Filter rond die piek en verschuif de toonhoogte van 17.200 Hz naar ongeveer 750 Hz.</li>
-  <li>Luister, of lees de streepjes visueel.</li>
-</ol>
-
-<h3>Geen antenne? Gebruik een WebSDR</h3>
-<p>De WebSDR van de Universiteit Twente (Nederland) gaat tot in VLF. Tik 17.2 in als frequentie, kies CW smal en zet het contrast van de waterval hoog. Het officiële rapportformulier laat dat uitdrukkelijk toe, zolang je "Web- or Kiwi-SDR &amp; remote antenna" aanduidt. En je kan de machine altijd aan het werk zien op de YouTube-livestream van de vereniging.</p>
-
-<h2 id="nl-cw">13. Geen morse nodig om te starten, maar de kunst is je oor</h2>
-<p><strong>Je hoeft geen morse te kennen om naar SAQ te luisteren.</strong> Je kan de uitzending opnemen, naar de waterval kijken en een rapport sturen. Je rapport is welkom, ook als je niets hoorde.</p>
-<p>Maar hier mag ik eerlijk zijn: de echte ervaring is het zelf lezen. De boodschap wordt met de hand geseind door een telegrafist, aan ongeveer 15 woorden per minuut, met een menselijk ritme. Dat is dezelfde morse die in 1924 de Atlantische Oceaan overstak. Ze horen en in je eigen hoofd omzetten in letters verbindt je met honderd jaar operators.</p>
+<h3>Controleer voor je de antenne aansluit</h3>
 <div class="saq-box saq-steps">
-  <p class="saq-box-label">Zo bereid je je voor, ook als beginner</p>
+  <p class="saq-box-label">Vier controles, vijf minuten</p>
   <ol>
-    <li><strong>Leer eerst de opening.</strong> Elke uitzending begint met VVV DE SAQ. Dat zijn maar vijf tekens:
-      <span class="saq-morse">V <code>...-</code> &nbsp; D <code>-..</code> &nbsp; E <code>.</code> &nbsp; S <code>...</code> &nbsp; A <code>.-</code> &nbsp; Q <code>--.-</code></span>
-      Leer ze als klanken (di di di dah), niet als punten en strepen op papier.</li>
-    <li><strong>Oefen met een Koch-trainer</strong> in de weken ervoor. Zie mijn artikel over <a href="/2026/03/24/learning-cw/">CW leren</a> (in het Engels).</li>
-    <li><strong>Schrijf op de dag zelf op wat je hoort,</strong> letter per letter, met een open plek waar je er een mist. Stop niet als je iets mist; ga gewoon verder.</li>
-    <li><strong>Neem alles op</strong> (Spectrum Lab, SAQrx of Audacity), zodat je opnieuw kan luisteren.</li>
-    <li><strong>Pas achteraf</strong> vergelijk je met een decoder (fldigi of een CW-decoder-app) of met de gepubliceerde tekst. De decoder is je controle, niet je oren.</li>
+    <li><strong>Lees het label van de adapter.</strong> Je hebt 9 tot 12 V gelijkspanning (DC) nodig: een rechte streep met een stippellijn eronder, geen golfje. Het polariteitssymbool moet plus aan de middenpin tonen. De plug is meestal 5,5 mm buiten en 2,1 mm binnen. Forceer niets als hij niet past.</li>
+    <li><strong>Meet de gelijkspanning aan het blauwe doosje.</strong> Laat de coax naar de antenne losgekoppeld. Steek de adapter in de DC-bus en in het stopcontact. Zet de multimeter op gelijkspanning (DC, bereik 20 V). Rode meetpen op de middenpin van de BNC-bus, zwarte meetpen op de metalen rand. Verwacht 9 tot 12 V. Meet daarna op dezelfde manier op de BNC aan het einde van de zwarte kabel: daar verwacht je ongeveer 0 V. Is het omgekeerd, dan zit het doosje omgekeerd. Stop dan en vraag het aan Eddy.</li>
+    <li><strong>Meet de koperen buis.</strong> Multimeter op ohm, adapter losgekoppeld. Tussen de middenpin van de BNC en de buitenring toont een transformatorwikkeling enkele tientallen ohm. Tussen de middenpin van de RCA-bus en de buitenring verwacht je honderden ohm tot enkele kilo-ohm. Helemaal niets meten wijst op een condensator of DC-blokker, en 0 ohm op een rechte doorverbinding.</li>
+    <li><strong>Gebruik maar een RCA-plug.</strong> De microfooningang van een geluidskaart is mono. Op een 3,5 mm plug is de tip het linkerkanaal en de ring het rechterkanaal, en op veel kaarten voert de ring de microfoonvoeding (bias). Steek enkel de witte (linker) RCA-plug in de splitter, zodat het signaal alleen de tip bereikt. Zie je geen enkele ruis in Spectrum Lab, probeer dan de rode.</li>
   </ol>
 </div>
-<p>Decoders hebben het vaak moeilijk met handgeseind ritme en statische ruis. Je hersenen zijn daar verrassend goed in. Elke letter die je zelf opvangt, is meer waard dan een perfecte afdruk.</p>
 
-<h2 id="nl-report">14. Een luisterrapport sturen en de e-QSL krijgen</h2>
-<p>De vereniging vraagt na elke uitzending luisterrapporten, ook "niet gehoord". Daarmee maken ze een lijst en een wereldkaart van luisteraars. Voor de uitzending van 16 november 2022 kregen ze 396 rapporten, waarvan 357 SAQ hoorden. Onder de vaste luisteraars is Hugo Matten uit Veurne, met een Beverage-antenne van 385 m.</p>
+<h3>Sluit aan in deze volgorde</h3>
+<ol>
+  <li>Doe eerst alles mechanisch, met de adapter uit het stopcontact.</li>
+  <li>Steek de 3,5 mm plug in de microfooningang (roze) van de USB-geluidskaart en de kaart in de laptop. Stel ze in op 48 kHz, zoals in hoofdstuk 10.</li>
+  <li>Sluit de coax van 20 m aan op de versterkerdoos en op de BNC-bus van het blauwe doosje.</li>
+  <li>Zet de adapter als laatste in de DC-bus en in het stopcontact. Om los te koppelen ga je omgekeerd te werk: haal eerst de adapter uit het stopcontact.</li>
+</ol>
+
+<h3>Buiten: bescherm de connector en plan de lengte</h3>
 <ul>
-  <li>Gebruik het <strong>officiële online formulier</strong>. De actuele link staat op alexander.n.se, bij de aankondiging van de uitzending. Alleen rapporten via het formulier krijgen gegarandeerd een e-QSL; e-mail of post niet.</li>
-  <li><strong>Eén rapport</strong> per uitzenddag, ook als er twee uitzendingen waren.</li>
-  <li>Het formulier blijft enkele weken open na de uitzending.</li>
+  <li>De BNC zit aan de onderkant van de doos, en dat is goed, want het water loopt eraf. Wikkel zelfklevend vulcaniserend tape om de verbinding en PVC-tape erover. Laat de kabel een druppellus maken voor hij naar de connector omhoog gaat, en zet hem vast zodat het gewicht van de kabel niet aan de BNC hangt.</li>
+  <li>Mijn traject is ongeveer 8 m naar beneden, enkele meters over het dak en ongeveer 5 m binnen, dus ruwweg 16 m plus speling voor de druppellus. Een kabel van 20 m dekt dat zonder verbinding. Meet je eigen traject met een touw en tel er 2 m bij.</li>
 </ul>
-<table>
-  <thead><tr><th>Veld</th><th>Wat vul je in</th></tr></thead>
-  <tbody>
-    <tr><td>E-mail, naam</td><td>Verplicht. Je krijgt een kopie van je antwoorden.</td></tr>
-    <tr><td>Uitzending</td><td>Kies de uitzending. Eén rapport, ook bij twee uitzendingen op dezelfde dag.</td></tr>
-    <tr><td>Straat, postcode, stad, land</td><td>Verplicht, voor de luisteraarskaart. Vul hier <strong>geen</strong> locator of coördinaten in.</td></tr>
-    <tr><td>Roepnaam</td><td>Optioneel. Die wordt op je e-QSL gedrukt.</td></tr>
-    <tr><td>Ontvangstkwaliteit</td><td>Vrije tekst: bijvoorbeeld RST 579, of "Unheard".</td></tr>
-    <tr><td>Uitrusting</td><td>Kies één: Radio receiver &amp; local antenna, SDR- or Kiwi-SDR &amp; local antenna, of Web- or Kiwi-SDR &amp; remote antenna. Een geluidskaart met software telt als SDR, dus met een raam kies je "SDR- or Kiwi-SDR &amp; local antenna".</td></tr>
-    <tr><td>Details uitrusting, bijkomende info</td><td>Optioneel: raam, geluidskaart, software, locator, links naar je opname of schermafdruk.</td></tr>
-  </tbody>
-</table>
+
+<h3>Heb ik een ferriet of een choke nodig?</h3>
 <div class="saq-box saq-mean">
-  <p class="saq-box-label">RST in één regel</p>
-  <p>R = leesbaarheid (1 tot 5), S = sterkte (1 tot 9), T = toon (1 tot 9). 599 betekent perfect leesbaar, zeer sterk, zuivere toon. Wees eerlijk; een 449 met een echte opname zegt meer dan een 599 uit gewoonte.</p>
+  <p class="saq-box-label">In het begin niet</p>
+  <p>Een gewone clip-on ferriet voor HF doet bij 17 kHz bijna niets. Een echte choke voor deze frequentie is een spoel: ongeveer 8 tot 10 losse windingen van de coax door een grote ring van nanokristallijn materiaal of mix 75/77, met maar een bescheiden effect. De transformator in de koperen buis onderbreekt al het gelijkstroompad tussen coaxmantel en pc, en dat is waarschijnlijk waarom Eddy er een gebruikte.</p>
+  <p>De grotere stoorbron is meestal de adapter. Een schakelende voeding vervuilt 17 tot 23 kHz, dus gebruik een lineaire adapter of een batterij en houd ze uit de buurt van het raam. Voeg enkel een choke toe als de ruis in Spectrum Lab verandert wanneer je de kabel aanraakt of beweegt, of wanneer de laptop aan het stopcontact hangt. Zet er dan een aan het shack-uiteinde, vlak bij het blauwe doosje, en vergelijk het spectrum met en zonder.</p>
 </div>
 
-<h2 id="nl-when">15. Wanneer kan je luisteren?</h2>
-<ul>
-  <li><strong>Kerstavond, 24 december:</strong> de traditionele ochtenduitzending. In 2025 was het patroon: livestream 07:20 UTC, opstart 07:30 UTC, boodschap <strong>08:00 UTC</strong> (09:00 Belgische tijd). Enkele dagen vooraf waren er testuitzendingen, in de namiddag.</li>
-  <li><strong>Alexanderson Day:</strong> een zondag rond 2 juli, meestal met een uitzending in de voor- en in de namiddag.</li>
-  <li><strong>Speciale dagen:</strong> bijvoorbeeld VN-dag (24 oktober 2026) en verjaardagen zoals 1 december 2024.</li>
-</ul>
-<div class="saq-box saq-warn">
-  <p class="saq-box-label">Stand van zaken bij het schrijven (15 november 2026)</p>
-  <p>De kerstuitzending 2026 (donderdag 24 december) is <strong>nog niet officieel aangekondigd</strong>. Als de traditie gevolgd wordt, komt de boodschap om 08:00 UTC. Alexanderson Day 2027 zou dan op zondag 4 juli vallen, maar dat is mijn eigen berekening, geen aankondiging. Kijk altijd op alexander.n.se: uitzendingen kunnen kort vooraf gewijzigd of afgelast worden. Dit is levend erfgoed.</p>
-</div>
-<p>Tijdens veel uitzendingen is ook het amateurstation <strong>SK6SAQ</strong> actief op de HF-banden in CW en SSB, met een eigen QSL.</p>
+<h2 id="nl-tune">C. Thuis afstemmen en richten op de dag zelf</h2>
+<p>Op de dag zelf is er weinig tijd en is er geen proefuitzending om op af te stemmen. Het werk gebeurt dus vooraf: thuis afstemmen, eenmalig richten, alles markeren, en op de dag zelf enkel nog inschakelen.</p>
 
-<h2 id="nl-checklist">16. Checklist voor de uitzenddag</h2>
+<h3>Thuis afstemmen met witte ruis</h3>
+<p>Met ruis verschijnt de respons van het raam als een bult in het spectrum, en de top van de bult is de resonantie. Een enkele toon zou enkel luider of zachter tonen, niet in welke richting je moet bijsturen.</p>
+<ol class="steps">
+<li><b>Maak de ruis.</b> Kies in Audacity Genereren, Ruis, Wit, een minuut, laag volume, en speel ze in een lus af.</li>
+<li><b>Koppel ze aan het raam.</b> Leg een oortelefoon of een klein luidsprekertje plat tegen de windingen. De spreekspoel maakt een magnetisch veld dat het raam aanstoot. Is dat te zwak, gebruik dan een lus van vijf windingen draad met een weerstand van 100 ohm tot 1 kohm in serie met de koptelefoonuitgang.</li>
+<li><b>Gebruik de hele keten.</b> Definitieve coax van 20 m, versterker gevoed, geluidskaart op 48 kHz, Spectrum Lab draaiend.</li>
+<li><b>Lees de bult.</b> Bekijk het spectrum rond 17 kHz. De top van de bult is je resonantiefrequentie.</li>
+<li><b>Stel bij.</b> Top boven 17,2 kHz: capaciteit toevoegen. Top eronder: capaciteit wegnemen. Als vuistregel verschuift 1 nF de top met ongeveer 140 Hz, en 2 nF met ongeveer 300 Hz.</li>
+<li><b>Schrijf het op.</b> Noteer welke condensatoren de top op 17,2 kHz geven, plak ze vast met tape en fotografeer de doos.</li>
+</ol>
+
+<h3>Richten: het vlak van het raam langs 35 en 215 graden</h3>
+<p>Een raam hoort het best langs zijn eigen vlak en het slechtst van voor of achter, waar de nul zit. De <strong>rand</strong> van het frame moet dus langs de lijn 35 graden naar 215 graden wijzen. De voorkant van het frame kijkt dan naar 125 of 305 graden. Kijkt de voorkant naar 35 graden, dan zit SAQ in de nul en hoor je het minst. Beide uiteinden van de lijn zijn maxima, dus de tegenovergestelde richting schaadt niet.</p>
+<ol>
+<li>Leg je gsm met een kompas-app plat tegen de bovenrand van het frame.</li>
+<li>Draai het raam tot de rand 35 graden ware noord aangeeft. Een magnetisch kompas toont ongeveer 32 graden, omdat de declinatie in Hoboken ongeveer 2,6 graden oost is.</li>
+<li>Markeer die stand met tape op de mast, zodat je hem in seconden opnieuw kunt instellen.</li>
+</ol>
+<p>Maak je niet druk om enkele graden: 20 graden ernaast kost maar ongeveer 6% van het signaal. Stel fijn af op de nul zoals beschreven in hoofdstuk 9.</p>
+
+<h3>De dag zelf, in volgorde</h3>
 <div class="saq-box saq-check">
-  <p class="saq-box-label">De dag ervoor</p>
-  <ul>
-    <li>Raam opgehangen, gericht op 35 graden, aansluitingen droog.</li>
-    <li>Pc: geluidskaart op 48 kHz, verbeteringen uit, software gestart, ruis zichtbaar in de waterval.</li>
-    <li>Testen op een andere VLF-zender of op de testuitzending van SAQ als die er is.</li>
-    <li>Klok op UTC. Papier en potlood klaar.</li>
-  </ul>
-  <p class="saq-box-label">Tijdens de uitzending</p>
-  <ul>
-    <li>Start de opname ruim voor het opstarten.</li>
-    <li>Tijdens VVV DE SAQ: frequentie en nulpunt fijnregelen, dan 90 graden terugdraaien.</li>
-    <li>Noteer de tijden in UTC, een RST, de omstandigheden en de letters die je zelf las.</li>
-    <li>Maak een schermafdruk van de waterval.</li>
-  </ul>
-  <p class="saq-box-label">Achteraf</p>
-  <ul>
-    <li>Vergelijk je notities met een decoder of de gepubliceerde tekst.</li>
-    <li>Vul het officiële formulier in, één keer.</li>
-    <li>Wacht op je e-QSL, en vertel iemand anders hoe het ging. Zo wordt kennis doorgegeven.</li>
-  </ul>
+  <p class="saq-box-label">Twee minuten werk, als je voorbereid bent</p>
+  <ol>
+    <li>Raam op de mast, rand op de tapemarkering (35 en 215 graden).</li>
+    <li>Coax aangesloten en getaped, adapter als laatste in het stopcontact.</li>
+    <li>Laptop zo mogelijk op batterij, geluidskaart op 48 kHz, Spectrum Lab draaiend met de instellingen van hoofdstuk 11.</li>
+    <li>Zoek de ruisbult rond 17,2 kHz in de waterval. Is ze er, dan ben je klaar.</li>
+  </ol>
+  <p>Oefen de hele routine enkele dagen eerder op DHO38 op 23,4 kHz. Daarvoor is bemonstering op 96 kHz nodig, zoals uitgelegd in hoofdstuk 9.</p>
 </div>
-
-<p>Dank je, Eddy, voor de antenne, het artikel en het duwtje. Ik hoop op kerstavond de VVV door de ruis te horen komen, en hier verslag uit te brengen.</p>
-<p class="saq-sign">73 de ON3VZ</p>
-
-<h2 id="nl-sources">17. Bronnen en beeldvermelding</h2>
-<h3>Bronnen</h3>
-<ul class="saq-sources">
-  <li>Alexander Grimeton Friendship Association: <a href="https://alexander.n.se/en/">alexander.n.se</a> (zender, ontvangst, uitzendingen, forum, rapportformulier).</li>
-  <li>Livestreams van de vereniging: Alexanderson Day 2024, kerstavond 2024, Alexanderson Day 2025, VN-dag 2026 (<a href="https://www.youtube.com/channel/UC-83S-l9JKD1iuhsXx3XQ3g">YouTube-kanaal</a>).</li>
-  <li>Grimeton Radio Station, Werelderfgoed: <a href="https://grimeton.org/">grimeton.org</a>.</li>
-  <li>Robert Petersson, "Generating 200 kW of CW in the 1920s", CWRF 2026, Lund.</li>
-  <li>FHT, "History of antennas in Sweden".</li>
-  <li>Eddy ON5JK, "SAQ, De wondere wereld van weleer", CQ-QSO 05/06-2010, pagina 22 en 23, in het <a href="https://www.uba.be/nl/onthaal/e-cq-qso/cq-qso">CQ-QSO-archief van de UBA</a> (enkel voor UBA-leden).</li>
-  <li>ON5EX, "Logging SAQ", CQ-QSO 3-4/2008.</li>
-  <li>DL4YHF, "Using a PC with soundcard as a VLF receiver" en Spectrum Lab: <a href="https://www.qsl.net/dl4yhf/spectra1.html">qsl.net/dl4yhf</a>.</li>
-  <li>SM6LKM, SAQrx VLF receiver: <a href="https://sites.google.com/site/sm6lkm/saqrx-vlf-receiver">sites.google.com/site/sm6lkm</a>.</li>
-  <li>WebSDR Universiteit Twente: <a href="http://websdr.ewi.utwente.nl:8901/">websdr.ewi.utwente.nl</a>.</li>
-  <li>UBA-nieuws (ON4CAS) over de uitzendingen voor 100 jaar en kerst 2025; VERON-nieuws, 19 december 2022.</li>
-  <li>Wikipedia: Grimeton Radio Station; Alexanderson alternator.</li>
-</ul>
-<h3>Beeldvermelding</h3>
-<ul class="saq-sources">
-  <li>Fig. 1, 2, 3, 9a tot 9c, 10 en het bouwplan: tekeningen van ON3VZ voor dit artikel, naar het ontwerp van Eddy ON5JK.</li>
-  <li>Fig. 4 tot 9 en 11: Eddy ON5JK, uit CQ-QSO 05/06-2010.</li>
-  <li>Foto's van Grimeton: Hans Lindqvist (CC BY-SA 3.0), Gunther Tschuch (CC BY 2.5), Grimetonmasterna.jpg (CC BY-SA 3.0) en de foto van het hoofdgebouw, allemaal via Wikimedia Commons.</li>
-</ul>
-<p class="saq-small">Richting en afstand berekend vanuit het midden van locator JO21EE. Alle cijfers over de machine komen van de vereniging en haar operators; waar bronnen elkaar tegenspraken, gebruikte ik de cijfers van de operators zelf of hield ik de formulering bewust benaderend.</p>
+</div>
 
 </section>
 </div>
