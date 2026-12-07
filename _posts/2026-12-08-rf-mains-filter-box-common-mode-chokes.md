@@ -44,7 +44,6 @@ So I built a small filter box between the wall outlet and that power strip. Insi
 4. [The build, step by step](#the-build-step-by-step)
 5. [Testing it safely](#step-11-test-before-and-after-power)
 6. [Safety summary](#safety-summary)
-7. [Bonus: snap-on ferrites on headset and microphone](#bonus-snap-on-ferrites-on-headset-and-microphone)
 
 The full build plan is also available as a PDF (in Dutch) at the [end of this article](#download).
 
@@ -578,18 +577,6 @@ Print it on self-adhesive polyester or vinyl label paper, or on plain paper that
 <div class="fx-warn" markdown="1">
 **Mains voltage can kill.** Only build this if you are comfortable working with mains wiring, and only ever work on it unplugged. If you have any doubt about something electrical, have the box checked by an electrician or an experienced club member with an installation tester before you use it.
 </div>
-
-## Bonus: snap-on ferrites on headset and microphone
-
-While ordering the rings I also ordered four 13 mm snap-on ferrites of mix 31 for the headset cord and the microphone cord. They do not go in the box. The idea is the same: the whole cable through the ferrite, a few turns.
-
-1. Fit them as close to the radio as possible, about 5 to 10 cm from the plug.
-2. Lay the cord in the open clamp, go around the outside and lay it in again: each pass through the hole is one turn. Make 3 to 4.
-3. Snap the clamp shut. If the cord gets pinched, use one turn less.
-4. Fit a second clamp 5 to 10 cm further along the same cord.
-5. Secure them with a 100 mm cable tie so they do not slide along the cord.
-
-On a coiled cord, put the clamps on the straight part close to the radio.
 
 ## Download
 
