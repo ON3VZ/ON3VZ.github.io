@@ -4,6 +4,8 @@ title: "An RF Mains Filter with Mix 31 Ferrite: Keeping Switching Power Supply N
 tags: ['EMC', 'RFI', 'Common Mode', 'Chokes', 'Ferrite', 'FT240-31', 'Mix 31', 'Mains Filter', 'Noise Floor', 'Shack', 'Build', 'Beginners']
 excerpt: "Laptop, three screens, HamClock, a hotspot and a charger all share one power strip in my shack, and every one of them has a switching power supply. This is how I built a small box with two common-mode chokes on FT240-31 rings to keep their noise off the mains cord: the reason, the theory, the full parts list, a step-by-step build with drawings and photos, and how to test it safely."
 topics: ['Station & Equipment', 'Antennas & Measurement']
+description: "How to build an RF mains filter with mix 31 ferrite (FT240-31) common-mode chokes to keep switching power supply noise from laptops, screens and chargers out of the ham radio shack. Theory, parts list, step-by-step build and safe testing."
+keywords: "RF mains filter, common mode choke, mix 31 ferrite, FT240-31, switching power supply noise, SMPS interference, RFI, EMC, ham radio shack, noise floor, HF noise, power strip filter, W1JR crossover, ferrite toroid, amateur radio, DIY mains filter"
 ---
 <!-- MAINS-FILTER 2026-12-08: new post. Revert by deleting this file, assets/images/mains-filter/ and assets/files/ON3VZ-mains-filter-box-build-plan-NL.pdf -->
 <style>
@@ -32,11 +34,13 @@ topics: ['Station & Equipment', 'Antennas & Measurement']
 </style>
 <div class="fx-article" markdown="1">
 
-My shack has one power strip that feeds everything around the radio that is not the radio itself: the laptop, three screens, the [HamClock](/shack/), a hotspot and the charger of the portable station. Every one of those devices has a switching power supply. Switching power supplies are small, efficient and cheap, and they all make HF noise.
+Few things are as annoying as modern equipment built to a low standard. LED lamps, switching power supplies, plug-in adapters: they do what they are supposed to do, but unfortunately also more than that. They radiate.
 
-That noise does not stay inside the device. It leaks out along the mains cord, the house wiring behind the wall acts as an antenna, and the receiver hears it as a higher noise floor. Typically you notice it most on 80 and 40 m in the evening, exactly when you want to listen.
+A switching power supply chops the mains at a high frequency, typically somewhere between tens and hundreds of kHz. Those switching edges are very steep, and steep edges produce harmonics that reach far into the HF bands and often beyond. So the noise lands exactly on the frequencies a radio amateur wants to keep clean. It does not stay inside the device either: it leaks out along the mains cord, the house wiring acts as an antenna, and the receiver hears it as a higher noise floor, typically most on 80 and 40 m in the evening.
 
-So I built a small filter box between the wall outlet and that power strip. Inside are two common-mode chokes, wound with the mains cores themselves on large ferrite rings. No capacitors and no circuit board. This article describes the whole project, so that anyone can build the same box:
+In my shack I already put a lot of effort into keeping unwanted signals out. There are chokes on the coax, so no common-mode current comes in along the antenna cable (see [When Theory Meets Practice: How a Layered Setup Keeps My 25 W Clean](/2026/10/07/when-theory-meets-practice-clean-25w/)). The mains supply is filtered, and the shack sits on its own filtered circuit. What remained were the switching power supplies inside the shack itself: the laptop, three screens, the [HamClock](/shack/), a hotspot and the charger of the portable station, all on one power strip.
+
+With this small build project I wanted to neutralise their impact as much as possible. I built a filter box between the wall outlet and that power strip. Inside are two common-mode chokes, wound with the mains cores themselves on large ferrite rings of mix 31. No capacitors and no circuit board. This article shows what I built, how I built it, and why it works, so that anyone can build the same box:
 
 1. [Why a filter box](#why-a-filter-box)
 2. [The theory: what happens in the ferrite](#the-theory-what-happens-in-the-ferrite)

@@ -4,6 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | default: site.title }}</title>
+  <!-- SEO-META 2026-12-08: description and keywords only for pages that set them in front matter. Revert: remove this block. -->
+  {%- if page.description %}
+  <meta name="description" content="{{ page.description | strip_html | escape }}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | strip_html | escape }}">
+  <meta property="og:type" content="article">
+  {%- endif %}
+  {%- if page.keywords %}
+  <meta name="keywords" content="{{ page.keywords | escape }}">
+  {%- endif %}
+  <!-- /SEO-META -->
   <!-- FRESH THEME (start): hidden switch + light/dark mode, remove to revert -->
   <script>
     window.ON3VZ_FRESH = {
