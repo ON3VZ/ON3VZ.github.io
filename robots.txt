@@ -1,0 +1,8 @@
+---
+layout: null
+---
+# SEO-SITEMAP 2026-12-08. Revert: delete this file and sitemap.xml
+User-agent: *
+Allow: /
+
+Sitemap: https://on3vz.github.io/sitemap.xml

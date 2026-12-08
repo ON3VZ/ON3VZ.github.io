@@ -1,0 +1,18 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SEO-SITEMAP 2026-12-08: sitemap for search engines. Revert: delete this file and robots.txt -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- assign skip = "inner.html,cw.html" | split: "," %}
+{%- for p in site.html_pages %}
+{%- assign fname = p.path | split: "/" | last %}
+{%- unless skip contains fname or p.sitemap == false %}
+  <url><loc>https://on3vz.github.io{{ p.url | replace: "index.html", "" }}</loc></url>
+{%- endunless %}
+{%- endfor %}
+{%- for post in site.posts %}
+  <url><loc>https://on3vz.github.io{{ post.url }}</loc><lastmod>{{ post.date | date_to_xmlschema }}</lastmod></url>
+{%- endfor %}
+</urlset>
