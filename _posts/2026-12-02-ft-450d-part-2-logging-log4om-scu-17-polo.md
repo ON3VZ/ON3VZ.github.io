@@ -7,6 +7,8 @@ topics: ['Station & Equipment', 'Tools & Software']
 series: 'FT-450D'
 series_part: 2
 series_total: 6
+description: "Yaesu FT-450D part 2: logging in the field with Log4OM and the SCU-17 over CAT and OmniRig, or PoLo on an iPad, without breaking your home setup."
+keywords: "Yaesu FT-450D, SCU-17, Log4OM, OmniRig, CAT control, COM port, PoLo, portable logging, WWFF, beginners"
 ---
 <!-- FT450D-PART2 2026-12-02: new post. Revert by deleting this file -->
 <style>

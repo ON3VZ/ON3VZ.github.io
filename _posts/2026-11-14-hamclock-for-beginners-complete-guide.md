@@ -4,6 +4,8 @@ title: "HamClock for Beginners: What It Is, How to Read It, and How to Keep It R
 tags: ['HamClock', 'Elwood Downey', 'WB0OEW', 'Propagation', 'Space Weather', 'DX Cluster', 'VOACAP', 'Raspberry Pi', 'Open HamClock Backend', 'OpenHamClock', 'Shack', 'Beginners']
 excerpt: "A complete beginner's guide to HamClock in 2026: why it matters, what it shows, what is inside the box and how it connects, how to connect it, how to read every pane and the space weather numbers, the setup page by page, real-life scenarios, how to move an old clock to a new backend after the death of its creator Elwood Downey, WB0OEW, how to build one yourself, troubleshooting, and the alternatives."
 topics: ['Station & Equipment', 'Tools & Software']
+description: "A complete beginner's guide to HamClock in 2026: what it shows, how to read every pane and the space weather data, setup, and how to keep it running."
+keywords: "HamClock, WB0OEW, Elwood Downey, OpenHamClock, propagation, space weather, DX cluster, VOACAP, Raspberry Pi, shack, beginners"
 ---
 <!-- HAMCLOCK 2026-11-14: new post. Revert by deleting this file and the folder assets/images/hamclock/ -->
 <style>

@@ -3,6 +3,8 @@ layout: post
 title: "From a Paper Grid to a Live Scoreboard: Building the N1MM Field Day Tracker"
 tags: ['Projects', 'Field Day', 'N1MM', 'Software', 'WLD']
 topics: ['Tools & Software', 'Club, CW & Heritage']
+description: "Building the N1MM Field Day Tracker: a live scoreboard that follows N1MM Logger+ over UDP, with ADIF import and manual overrides, for the WLD field day."
+keywords: "N1MM Logger+, field day, contest scoreboard, UDP, ADIF, live tracker, WLD, radio club, software, ham radio"
 ---
 
 <!-- HERO PANEL. Manual removal block: delete everything between the

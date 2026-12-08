@@ -7,6 +7,8 @@ topics: ['VHF/UHF & Digital Voice']
 series: 'FT-65'
 series_part: 3
 series_total: 3
+description: "Yaesu FT-65E part 3: daily use, which bank when, testing a repeater, scanning for activity, SvxLink, EchoLink and the 1750 Hz tone burst."
+keywords: "Yaesu FT-65E, FT-65, daily use, memory banks, scanning, repeaters, SvxLink, EchoLink, 1750 Hz, handheld, beginners"
 ---
 <!-- FT65-PART3 2026-11-30: new post. Revert by deleting this file -->
 <style>

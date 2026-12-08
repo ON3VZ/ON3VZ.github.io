@@ -3,6 +3,8 @@ layout: post
 title: "My Yaesu FT-65 Under the Microscope: A Deep Spectrum Analysis on 2 Metres"
 tags: [VHF, Measurement, Equipment, Beginners, FT-65, Spectrum Analyser]
 topics: ['Antennas & Measurement']
+description: "A deep spectrum analysis of the Yaesu FT-65 handheld on 2 m with a Siglent SSA3021X: dB, dBm and dBc explained, harmonics, attenuation and the results."
+keywords: "Yaesu FT-65, spectrum analyser, Siglent SSA3021X, harmonics, spurious emissions, dBm, dBc, 2 metres, VHF, measurement, ham radio"
 ---
 
 Yesterday the WLD club organised a workshop on spectrum analysers. I brought along my **Yaesu FT-65** handheld radio and connected it, for the first time in my life, to a real spectrum analyser. What appeared on the screen was frankly fascinating, and deeply educational.

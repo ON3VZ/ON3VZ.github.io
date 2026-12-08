@@ -7,6 +7,8 @@ topics: ['VHF/UHF & Digital Voice']
 series: 'Digital Voice'
 series_part: 1
 series_total: 4
+description: "Setting up a Baofeng DM-1801 Pro for FM and DMR in Belgium: DMR ID, BrandMeister, the CPS software, a 210 channel codeplug in 32 zones and a Pi-Star hotspot."
+keywords: "Baofeng DM-1801 Pro, DMR, codeplug, BrandMeister, DMR ID, CPS, zones, Pi-Star, hotspot, FM, Belgium, beginners"
 ---
 <!-- DM1801PRO-PART1 2026-10-29: new post. Revert by deleting this file, assets/images/dm1801pro/ and assets/files/dm1801pro-codeplug-csv-2026-10.zip -->
 <style>

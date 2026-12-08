@@ -3,6 +3,8 @@ layout: post
 title: "Building ON3VZ/P: a QRP Portable Station for Flora & Fauna"
 tags: ['Portable', 'QRP', 'WWFF', 'ONFF', 'POTA', 'Log4OM', 'WSJT-X', 'QMX', 'Beginners']
 topics: ['Portable & WWFF']
+description: "Building ON3VZ/P, a QRP portable station for WWFF and ONFF flora and fauna activations: the station, accounts, Log4OM, WSJT-X, PoLo and spotting."
+keywords: "ON3VZ/P, QRP portable, WWFF, ONFF, flora and fauna, POTA, QMX, Log4OM, WSJT-X, PoLo, spotting, ham radio"
 ---
 
 <style>

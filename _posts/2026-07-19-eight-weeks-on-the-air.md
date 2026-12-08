@@ -3,6 +3,8 @@ layout: post
 title: "Eight Weeks On The Air: What 247 QSOs Taught a Class C Beginner"
 tags: [Logbook, Analysis, Propagation, Grey Line, SSB, FT8, Beginners, IC-7300, DXCC]
 topics: ['Getting Started', 'HF & DX']
+description: "What 247 QSOs taught a Class C beginner in eight weeks: logbook analysis by band, mode and time, the grey line, when long distance SSB works, and FT8."
+keywords: "logbook analysis, QSO statistics, grey line, SSB, FT8, DXCC, propagation, IC-7300, Class C, ham radio, beginners"
 ---
 
 <!--

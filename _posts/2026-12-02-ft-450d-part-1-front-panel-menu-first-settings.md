@@ -7,6 +7,8 @@ topics: ['Station & Equipment', 'Portable & WWFF']
 series: 'FT-450D'
 series_part: 1
 series_total: 6
+description: "Yaesu FT-450D for portable HF part 1: every front panel button, how the 62 item menu works, tuning and VFOs, the internal tuner and the first settings."
+keywords: "Yaesu FT-450D, portable HF, front panel, menu settings, VFO, antenna tuner, WWFF, transceiver, beginners"
 ---
 <!-- FT450D-PART1 2026-12-02: new post. Revert by deleting this file and assets/images/ft450d/ -->
 <style>

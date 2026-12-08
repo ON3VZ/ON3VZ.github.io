@@ -3,6 +3,8 @@ layout: post
 title: "dB & dBm: From Zero to Confident in One Course"
 tags: ['HF', 'Learning', 'Tools']
 topics: ['Getting Started', 'Antennas & Measurement']
+description: "A free course on dB and dBm for radio amateurs: from zero to confident with decibels, power ratios, gain and loss, plus a handy cheat sheet in three languages."
+keywords: "decibel, dB, dBm, dBW, power ratio, gain, loss, cheat sheet, course, radio amateur, ham radio, beginners"
 ---
 
 <div style="background:linear-gradient(135deg,rgba(0,255,136,0.07) 0%,rgba(0,212,255,0.05) 100%);border:1px solid rgba(0,255,136,0.2);border-radius:12px;padding:1.8rem 2rem;margin:0 0 2.5rem;text-align:center;">

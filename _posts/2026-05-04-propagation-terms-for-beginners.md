@@ -3,6 +3,8 @@ layout: post
 title: "Decoding Propagation News: A Beginner's Guide to Radio Weather"
 tags: [Propagation, HF, Beginners]
 topics: ['Getting Started', 'HF & DX']
+description: "A beginner's guide to HF propagation news: solar flux, sunspots, K and A index, the ionosphere, MUF, sporadic E, grey line and what it means for your bands."
+keywords: "propagation, space weather, solar flux, SFI, K index, A index, MUF, ionosphere, sporadic E, grey line, HF, ham radio, beginners"
 ---
 
 As a newly licensed Class C radio amateur, the theory exam covers a lot of ground: regulations, antennas, electronics, operating procedures. But one thing that quickly becomes clear once you start exploring the hobby is that there is a whole extra language out there. I'm talking about the weekly **propagation news**.

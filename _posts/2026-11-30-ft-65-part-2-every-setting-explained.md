@@ -7,6 +7,8 @@ topics: ['VHF/UHF & Digital Voice']
 series: 'FT-65'
 series_part: 2
 series_total: 3
+description: "Yaesu FT-65E part 2: every Function Setup field explained, the four P keys, VFO and Home, scan limits, and DTMF memories for one-key EchoLink."
+keywords: "Yaesu FT-65E, FT-65, settings, Function Setup, P keys, VFO, PMS scan limits, DTMF, EchoLink, handheld, beginners"
 ---
 <!-- FT65-PART2 2026-11-30: new post. Revert by deleting this file and the images ft65-function-setup.png, ft65-dtmf.png, ft65-pms.png in assets/images/ft65/ -->
 <style>

@@ -3,6 +3,8 @@ layout: post
 title: "DOT & DASH: Teaching My Kids Morse Code With a Browser Game"
 tags: ['CW', 'Education', 'Projects']
 topics: ['Club, CW & Heritage', 'Tools & Software']
+description: "DOT & DASH, a free browser game that teaches kids Morse code by sound with the Koch method at 20 WPM: 130 levels, five game modes and progress profiles."
+keywords: "Morse code for kids, CW game, Koch method, learn Morse, browser game, education, ham radio, DOT and DASH"
 ---
 
 My kids have shown some interest in Morse code ever since they saw me practising on LCWO. There's something genuinely fascinating about it to a child, a secret language, a spy code, a way to send messages that nobody around you understands. That curiosity is a rare and precious thing, and I didn't want to waste it by handing them a dry chart of dots and dashes.

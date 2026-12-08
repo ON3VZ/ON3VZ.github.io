@@ -4,6 +4,8 @@ title: "Half a Year In: Cleaning Up the Shack VHF/UHF Radio, an Old Maas AMT-920
 tags: ['Maas', 'AMT-920-UV', 'Wouxun', 'KG-UV920P', 'FM', 'Repeaters', 'CTCSS', 'SvxLink', 'VHF', 'UHF', 'Shack', 'Beginners']
 excerpt: "After the FT-65 handheld and the FTM-510DE in the car, the last radio on the list: the dual-band set in the shack. What I found after half a year, the rules I used, which repeaters I can really reach from Hoboken with an X50 at 9 m, the settings worth changing, and why this old box still earns its place."
 topics: ['VHF/UHF & Digital Voice', 'Station & Equipment']
+description: "Cleaning up the Maas AMT-920-UV, a Wouxun KG-UV920P, in the shack: repeaters reachable from Hoboken with an X50, a new channel list, scan groups and settings."
+keywords: "Maas AMT-920-UV, Wouxun KG-UV920P, dual band, VHF, UHF, FM repeaters, CTCSS, SvxLink, X50 antenna, channel list, scan groups"
 ---
 <!-- AMT920UV 2026-12-02: new post. Revert by deleting this file, assets/images/amt920uv/ and assets/files/amt920uv-on3vz-2026-12.kg -->
 <style>

@@ -7,6 +7,8 @@ topics: ['VHF/UHF & Digital Voice']
 series: 'FTM-510DE'
 series_part: 5
 series_total: 5
+description: "Yaesu FTM-510DE part 5: Group Monitor, the mobile installation, microphone keys, Super DX and ASP noise reduction, recording, navigation and cloning."
+keywords: "Yaesu FTM-510DE, Group Monitor, GM, mobile installation, microphone keys, Super DX, ASP, noise reduction, recording, beginners"
 ---
 <!-- FTM510D-PART5 2026-11-23: new post. Revert by deleting this file -->
 <style>

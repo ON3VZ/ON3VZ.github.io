@@ -3,6 +3,8 @@ layout: post
 title: "Hunt the Fox: A Virtual ARDF Game Born from Club Passion"
 tags: ['ARDF']
 topics: ['Club, CW & Heritage', 'Tools & Software']
+description: "Hunt the Fox: an online ARDF game from the WLD radio club to practise amateur radio direction finding online, with the game rules and why it matters for the club."
+keywords: "ARDF, fox hunting, amateur radio direction finding, online game, WLD, radio club, ham radio, Belgium, beginners"
 ---
 
 <p style="font-size:0.85rem;color:var(--c-text-3);text-align:center;margin-bottom:0.5rem;">⚠️ The game is currently only available in Dutch.</p>

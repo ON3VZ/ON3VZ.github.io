@@ -3,6 +3,8 @@ layout: post
 title: "My First ARDF Experience: Fox Hunting with the WLD NextGen System"
 tags: ['ARDF']
 topics: ['Club, CW & Heritage']
+description: "A first ARDF fox hunting day with the WLD NextGen system: what amateur radio direction finding is, how the electronic foxes work, and tuning the antennas."
+keywords: "ARDF, fox hunting, radio direction finding, WLD NextGen, ARDF antenna, radio club, Belgium, ham radio, beginners"
 ---
 
 On March 28, 2026, my club [ON6WL](https://on6wl.be) organises an ARDF training and test day, a perfect opportunity to discover a discipline I had never tried before. The day revolves around an extensive field test of the **WLD ARDF NextGen system**, which will make me leave with a head full of new knowledge and a real appetite for more.

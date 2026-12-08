@@ -7,6 +7,8 @@ topics: ['VHF/UHF & Digital Voice']
 series: 'Digital Voice'
 series_part: 3
 series_total: 4
+description: "DMR on an Android phone with DroidStar on BrandMeister: which app to install, every setting explained, the echo test as a private call, and talkgroups."
+keywords: "DroidStar, DMR, BrandMeister, Android, smartphone, talkgroups, echo test, hotspot, digital voice, beginners"
 ---
 <!-- DROIDSTAR-PART3 2026-11-03: new post. Revert by deleting this file and the folder assets/images/droidstar/ -->
 <style>

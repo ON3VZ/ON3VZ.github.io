@@ -7,6 +7,8 @@ topics: ['FT8 & Digital Modes', 'Portable & WWFF']
 series: 'FT-450D'
 series_part: 3
 series_total: 6
+description: "FT8 with the Yaesu FT-450D, the SCU-17 and WSJT-X: DATA mode, the sound card, every WSJT-X setting, audio levels, the clock and logging to Log4OM."
+keywords: "Yaesu FT-450D, FT8, WSJT-X, SCU-17, DATA mode, sound card, audio levels, time sync, Log4OM, digital modes, portable"
 ---
 <!-- FT450D-PART3 2026-12-02: new post. Revert by deleting this file -->
 <style>

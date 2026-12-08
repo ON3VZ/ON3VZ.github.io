@@ -3,6 +3,8 @@ layout: post
 title: "Starting My CW Journey: Finding My Way into Morse Code"
 tags: ['CW']
 topics: ['Club, CW & Heritage']
+description: "How a new Belgian radio amateur started learning Morse code: learning to listen, the Koch method, useful reading, CW keys and paddles, and progress so far."
+keywords: "CW, Morse code, learning CW, Koch method, Morse key, paddle, ham radio, amateur radio, beginners, ON3VZ"
 ---
 
 The ARDF training day with [ON6WL](https://on6wl.be) did something unexpected to me. Somewhere between tracking fox transmitters and tuning antennas, the conversation kept coming back to CW, Morse code. Experienced operators talking about it with a kind of quiet enthusiasm that is hard to ignore. I drove home thinking: *I want to learn that*.

@@ -3,6 +3,8 @@ layout: post
 title: "QSL via the Bureau: A Newcomer's Guide to Real Cards on the UBA QSL Service"
 tags: [QSL, UBA, Bureau, Beginners, HF, DX]
 topics: ['Getting Started']
+description: "A newcomer's guide to paper QSL cards via the UBA bureau in Belgium: who may use it, how to fill out a card, what QSL via means, and sorting step by step."
+keywords: "QSL card, UBA, QSL bureau, QSL via, sorting QSL cards, DX, paper QSL, Belgium, radio amateur, beginners"
 ---
 
 *By ON3VZ / Kristof, Hoboken (Antwerp), Grid JO21EE*

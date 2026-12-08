@@ -4,6 +4,8 @@ title: "Two Antennas, Two Jobs: What My IronWave Vertical and HyEndFed Sloper Ca
 tags: ['Antennas', 'IronWave', 'HyEndFed', 'NanoVNA', 'SWR', 'NVIS', 'DX', 'Measurements', 'Beginners']
 excerpt: "A vertical for DX and a sloping end-fed wire for the low bands: what a 1 to 30 MHz NanoVNA sweep of both antennas shows, which band each one is good for, and where NVIS ends and DX begins."
 topics: ['Antennas & Measurement']
+description: "A NanoVNA sweep from 1 to 30 MHz of an IronWave vertical and a HyEndFed sloper: which band each antenna suits, and where NVIS ends and DX begins."
+keywords: "IronWave, HyEndFed, vertical antenna, end-fed sloper, NanoVNA, SWR sweep, NVIS, DX, antenna comparison, ham radio"
 ---
 <!-- ANTENNA-SWEEPS 2026-10-29: new post. Revert by deleting this file and the folder assets/images/antenna-sweeps/ -->
 <style>

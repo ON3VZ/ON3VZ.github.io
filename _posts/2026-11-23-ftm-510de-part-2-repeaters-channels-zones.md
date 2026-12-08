@@ -7,6 +7,8 @@ topics: ['VHF/UHF & Digital Voice']
 series: 'FTM-510DE'
 series_part: 2
 series_total: 5
+description: "Yaesu FTM-510DE part 2: how repeaters work, TN versus TSQ, narrow or wide, a clean channel list in ADMS-18, and zones on the microSD card."
+keywords: "Yaesu FTM-510DE, repeaters, CTCSS, tone squelch, channel list, zones, ADMS-18, microSD, SvxLink, EchoLink, FM, beginners"
 ---
 <!-- FTM510D-PART2 2026-11-23: new post. Revert by deleting this file, the Part 2 images in assets/images/ftm510d/ (adms-memories-*.jpg, radio-on0wal.jpg, radio-on0bel.jpg, repeater-shift-ctcss.svg) and assets/files/ftm510de-zones-csv-2026-11.zip -->
 <style>

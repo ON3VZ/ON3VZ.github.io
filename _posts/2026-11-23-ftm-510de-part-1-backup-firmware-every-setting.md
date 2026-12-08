@@ -7,6 +7,8 @@ topics: ['VHF/UHF & Digital Voice']
 series: 'FTM-510DE'
 series_part: 1
 series_total: 5
+description: "Yaesu FTM-510DE ASP part 1: the microSD card, a safe backup, the firmware update, programming with ADMS-18, and every Set Mode setting explained."
+keywords: "Yaesu FTM-510DE, FTM-510DE ASP, firmware update, ADMS-18, microSD backup, Set Mode, settings, mobile radio, C4FM, beginners"
 ---
 <!-- FTM510D-PART1 2026-11-23: new post. Revert by deleting this file and the folder assets/images/ftm510d/ -->
 <style>

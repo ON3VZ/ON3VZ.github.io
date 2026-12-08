@@ -3,6 +3,8 @@ layout: post
 title: "From First QSO to First QSL Card: The Complete Logging and QSL Guide for the Belgian Radio Amateur"
 tags: [Logging, QSL, FT8, POTA, Awards, Beginners, HF, Software]
 topics: ['Getting Started']
+description: "The complete logging and QSL guide for Belgian radio amateurs: QSO basics, UTC, ADIF, Log4OM, LoTW, Club Log, eQSL, QRZ.com, POTA and the UBA bureau."
+keywords: "logging, QSL, Log4OM, ADIF, LoTW, Club Log, eQSL, QRZ.com, POTA, UBA, QSL bureau, FT8, Belgian radio amateur, beginners"
 ---
 
 *By ON3VZ / Kristof, Hoboken (Antwerp), Grid: JO21EE*

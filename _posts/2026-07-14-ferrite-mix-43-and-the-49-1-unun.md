@@ -3,6 +3,8 @@ layout: post
 title: "Ferrite Mix 43 and the 49:1 UNUN: Why a Beautiful SWR Curve Is Not the Whole Story"
 tags: [Ferrite, UNUN, EFHW, Antennas, VNA, Measurements, Beginners]
 topics: ['Antennas & Measurement']
+description: "Why a beautiful SWR curve is not the whole story: building and measuring a 49:1 UNUN for an end-fed half wave, and how ferrite mix 43 behaves at real power."
+keywords: "49:1 UNUN, ferrite mix 43, EFHW, end-fed half wave, toroid, NanoVNA, SWR, ferrite losses, antenna measurement, ham radio"
 ---
 
 ## It started in the club chat

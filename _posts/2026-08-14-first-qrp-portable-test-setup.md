@@ -3,6 +3,8 @@ layout: post
 title: "First QRP Portable Test Setup: 5 Watts, a QMX and a Band Hopper IV in a Field"
 tags: ['Portable', 'QRP', 'QMX', 'Antennas', 'Power', 'Beginners']
 topics: ['Portable & WWFF']
+description: "A first QRP portable test in a field: a QRP Labs QMX at 5 watts, a SOTAbeams Band Hopper IV antenna, Powerpole wiring and staying under 12 volts."
+keywords: "QRP, portable, QRP Labs QMX, SOTAbeams Band Hopper IV, 5 watts, Powerpole, LiFePO4, field setup, ham radio, beginners"
 ---
 
 <style>

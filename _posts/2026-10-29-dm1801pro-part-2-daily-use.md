@@ -7,6 +7,8 @@ topics: ['VHF/UHF & Digital Voice']
 series: 'Digital Voice'
 series_part: 2
 series_total: 4
+description: "Using a Baofeng DM-1801 Pro day to day: keys and screen, dual watch, zones, scanning, FM and DMR calls, talkgroups, roaming, EchoLink DTMF and the hotspot."
+keywords: "Baofeng DM-1801 Pro, DMR, talkgroups, BrandMeister, zones, scanning, roaming, EchoLink, DTMF, hotspot, FM, beginners"
 ---
 <!-- DM1801PRO-PART2 2026-10-29: new post. Revert by deleting this file (images are shared with part 1 in assets/images/dm1801pro/) -->
 <style>

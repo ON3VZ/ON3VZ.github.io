@@ -3,6 +3,8 @@ layout: post
 title: "QSObridge: Any Log In, the Right Format Out"
 tags: ['Tools', 'Logging', 'Contest']
 topics: ['Tools & Software']
+description: "QSObridge, a free web tool to convert, edit and validate amateur radio logs: ADIF, Cabrillo, CSV and more, with eighteen contest profiles and an export wizard."
+keywords: "log converter, ADIF, Cabrillo, contest log, QSObridge, log editor, validation, web tool, ham radio, logging"
 ---
 
 <style>

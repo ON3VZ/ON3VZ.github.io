@@ -5,6 +5,8 @@ tags: [Radar, Signal Processing, FMCW, FFT, CTF, DSP, Beginners]
 extra_css:
   - /css/lunar-ctf.css
 topics: ['Tools & Software']
+description: "The Lunar Descent CTF explained: how an FMCW radar altimeter with chirps and FFTs measures altitude, and how a lunar lander can (almost) crash. For beginners."
+keywords: "CTF, capture the flag, FMCW radar, chirp, FFT, signal processing, DSP, radar altimeter, Chandrayaan-3, lunar lander"
 ---
 
 A little while ago, [ON4AOL](https://www.qrz.com/db/ON4AOL) (Luc) forwarded me a link to an article by Daniel Estévez (EA4GPZ/M0HXM), *ORI's lunar descent CTF*, with the simple question of whether this might be something for me.

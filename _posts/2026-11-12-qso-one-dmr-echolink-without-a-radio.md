@@ -7,6 +7,8 @@ topics: ['VHF/UHF & Digital Voice']
 series: 'Digital Voice'
 series_part: 4
 series_total: 4
+description: "No radio yet? A step plan for DMR and EchoLink on your phone or PC with QSO One: RadioID, BrandMeister and EchoLink accounts, talkgroups and nets."
+keywords: "QSO One, DMR, EchoLink, BrandMeister, RadioID, talkgroups, Android, Windows, digital voice, no radio, beginners"
 ---
 <!-- QSO-ONE-PART4 2026-11-12: new post. Revert by deleting this file and the folder assets/images/qso-one/ -->
 <style>

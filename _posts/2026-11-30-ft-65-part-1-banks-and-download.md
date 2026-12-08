@@ -7,6 +7,8 @@ topics: ['VHF/UHF & Digital Voice']
 series: 'FT-65'
 series_part: 1
 series_total: 3
+description: "Yaesu FT-65E from scratch part 1: 67 pure FM repeater channels in 10 banks by region and route, the design rules, and a memory file to download."
+keywords: "Yaesu FT-65E, FT-65, handheld, memory banks, FM repeaters, CTCSS, SvxLink, channel list, download, VHF, UHF, beginners"
 ---
 <!-- FT65-PART1 2026-11-30: new post. Revert by deleting this file, assets/images/ft65/ and assets/files/ft65e-on3vz-channels-2026-11.zip -->
 <style>

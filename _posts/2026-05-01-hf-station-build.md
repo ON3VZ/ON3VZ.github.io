@@ -3,6 +3,8 @@ layout: post
 title: "Starting from Zero: Building a Capable HF Station on 25 Watts"
 tags: [HF, Antennas, Station Build, Class C, Equipment]
 topics: ['Station & Equipment', 'Getting Started']
+description: "Building a capable HF station from zero on 25 watts as a Class C licensee: choosing the transceiver, a multiband vertical, an NVIS wire, noise and grounding."
+keywords: "HF station, 25 watts, Class C, IC-7300, multiband vertical, NVIS antenna, station build, noise, grounding, ham radio, beginners"
 ---
 
 Getting a Class C amateur radio licence feels like finally having the key to a door you have been staring at for months. You pass the exam, you receive your callsign, and then reality sets in: **now what?**

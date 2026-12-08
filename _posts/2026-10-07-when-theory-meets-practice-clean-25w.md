@@ -4,6 +4,8 @@ title: "When Theory Meets Practice: How a Layered Setup Keeps My 25 W Clean"
 tags: ['Station', 'Antennas', 'EMC', 'Common Mode', 'Chokes', 'Grounding', 'IronWave', 'EFHW', 'IC-7300', 'Beginners']
 excerpt: "Why stations keep telling me I sound clean and loud, from a city garden on 25 W. An integrated, multidisciplinary look at antennas, return paths, chokes, ferrites, mains and DC filtering, audio and matching, with the theory, formulas and my own calculations behind every choice."
 topics: ['Station & Equipment', 'Antennas & Measurement']
+description: "Why stations say I sound clean and loud on 25 W from a city garden: antennas, return paths, chokes, ferrites, mains and DC filtering, audio and matching."
+keywords: "clean signal, common mode, chokes, ferrite, EMC, RFI, mains filter, grounding, IronWave, EFHW, IC-7300, 25 watts, ham radio"
 ---
 <!-- CLEAN-SIGNAL 2026-10-07: new post. Revert by deleting this file and assets/images/clean-signal/... -->
 <style>

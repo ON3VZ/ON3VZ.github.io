@@ -7,6 +7,8 @@ topics: ['Station & Equipment', 'Portable & WWFF']
 series: 'FT-450D'
 series_part: 5
 series_total: 6
+description: "What the Yaesu FT-450D does that the IC-7300 does not: the C.S key, the CONTOUR filter, CW memories in the beacon menu, a talking radio and a CW trainer."
+keywords: "Yaesu FT-450D, C.S key, CONTOUR filter, CW memories, beacon, CW trainer, voice announce, tips, portable, WWFF"
 ---
 <!-- FT450D-PART5 2026-12-02: new post. Revert by deleting this file -->
 <style>

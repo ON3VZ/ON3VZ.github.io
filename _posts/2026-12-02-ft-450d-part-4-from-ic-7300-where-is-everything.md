@@ -7,6 +7,8 @@ topics: ['Station & Equipment', 'HF & DX']
 series: 'FT-450D'
 series_part: 4
 series_total: 6
+description: "From IC-7300 to Yaesu FT-450D: a translation table for notch, noise reduction, filters, compression, RF gain, AGC, preamp, RIT, split, VOX and CW."
+keywords: "Yaesu FT-450D, Icom IC-7300, comparison, DSP, notch, noise reduction, filters, AGC, RIT, split, VOX, beginners"
 ---
 <!-- FT450D-PART4 2026-12-02: new post. Revert by deleting this file -->
 <style>

@@ -3,6 +3,8 @@ layout: post
 title: "New Radio, First Antenna, and the Puzzle of HF Bands"
 tags: [HF, Propagation, IC-7300, Beginners, Band Reference]
 topics: ['Getting Started', 'HF & DX']
+description: "New radio, first antenna: which HF band opens when, a band by band reference, the IARU Region 1 band plan, IC-7300 MkII settings, grey line and Class C limits."
+keywords: "HF bands, band plan, IARU Region 1, IC-7300 MkII, propagation, grey line, Class C, band reference, ham radio, beginners"
 ---
 
 The box arrived. Inside: an **Icom IC-7300 MkII**. A few days later, the antenna went up, a vertical in the garden, first contact with the outside world. And then the real question appeared: *now what?*

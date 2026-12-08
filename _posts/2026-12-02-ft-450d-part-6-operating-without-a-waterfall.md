@@ -7,6 +7,8 @@ topics: ['Portable & WWFF', 'HF & DX']
 series: 'FT-450D'
 series_part: 6
 series_total: 6
+description: "Operating the Yaesu FT-450D without a waterfall: finding an open band with FT8, a free frequency by ear, spotting, the DX cluster, scanning and a field checklist."
+keywords: "Yaesu FT-450D, no waterfall, band conditions, FT8, spotting, DX cluster, scanning, portable, WWFF, field checklist"
 ---
 <!-- FT450D-PART6 2026-12-02: new post. Revert by deleting this file and assets/images/ft450d/ft450d-field-flow.png -->
 <style>

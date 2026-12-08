@@ -7,6 +7,8 @@ topics: ['VHF/UHF & Digital Voice']
 series: 'FTM-510DE'
 series_part: 3
 series_total: 5
+description: "Yaesu FTM-510DE part 3: what C4FM is, DN, VW, DW and AMS on the screen, why DG-ID 00 is usually right, and how WIRES-X links repeaters worldwide."
+keywords: "Yaesu FTM-510DE, C4FM, System Fusion, WIRES-X, DG-ID, AMS, YSF, digital voice, mobile radio, beginners"
 ---
 <!-- FTM510D-PART3 2026-11-23: new post. Revert by deleting this file and assets/images/ftm510d/c4fm-modes-ams.svg -->
 <style>

@@ -7,6 +7,8 @@ topics: ['VHF/UHF & Digital Voice']
 series: 'FTM-510DE'
 series_part: 4
 series_total: 5
+description: "APRS from zero on the Yaesu FTM-510DE: what a beacon is, who receives it, SmartBeaconing, the station list, messages and what you do with APRS in the car."
+keywords: "APRS, Yaesu FTM-510DE, beacon, SmartBeaconing, GPS, aprs.fi, APRS messages, station list, mobile radio, beginners"
 ---
 <!-- FTM510D-PART4 2026-11-23: new post. Revert by deleting this file and assets/images/ftm510d/aprs-path.svg -->
 <style>

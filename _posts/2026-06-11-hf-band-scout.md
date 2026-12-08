@@ -3,6 +3,8 @@ layout: post
 title: "HF Band Scout: When Can I Reach Where, and How Should I Set Up My Radio?"
 tags: ['HF', 'Propagation', 'Tools', 'Projects']
 topics: ['Tools & Software', 'HF & DX']
+description: "HF Band Scout, a free tool that shows which HF band reaches where right now and how to set up your radio, using ionosphere data, sporadic E and WSPR spots."
+keywords: "HF Band Scout, propagation tool, band conditions, WSPR, sporadic E, ionosphere, MUF, HF, web app, ham radio"
 ---
 
 <div style="background:linear-gradient(135deg,rgba(0,255,136,0.07) 0%,rgba(0,212,255,0.05) 100%);border:1px solid rgba(0,255,136,0.2);border-radius:12px;padding:1.8rem 2rem;margin:0 0 2.5rem;text-align:center;">
