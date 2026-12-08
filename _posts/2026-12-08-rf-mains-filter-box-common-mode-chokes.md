@@ -36,7 +36,7 @@ My shack has one power strip that feeds everything around the radio that is not 
 
 That noise does not stay inside the device. It leaks out along the mains cord, the house wiring behind the wall acts as an antenna, and the receiver hears it as a higher noise floor. Typically you notice it most on 80 and 40 m in the evening, exactly when you want to listen.
 
-So I built a small filter box between the wall outlet and that power strip. Inside are two common-mode chokes, wound with the mains cores themselves on large ferrite rings. No capacitors, no circuit board, no drilling and no soldering. This article describes the whole project, so that anyone can build the same box:
+So I built a small filter box between the wall outlet and that power strip. Inside are two common-mode chokes, wound with the mains cores themselves on large ferrite rings. No capacitors and no circuit board. This article describes the whole project, so that anyone can build the same box:
 
 1. [Why a filter box](#why-a-filter-box)
 2. [The theory: what happens in the ferrite](#the-theory-what-happens-in-the-ferrite)
