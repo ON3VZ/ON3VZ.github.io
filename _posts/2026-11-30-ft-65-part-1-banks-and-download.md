@@ -134,6 +134,14 @@ A **route bank** is for when you are moving: in the train or as a passenger in t
 
 The **SvxLink bank** is the "who is on the network" bank. Scan it and you hear the linked network from wherever you have coverage.
 
+<!-- REPEATER-MAP 2026-12-08: bank map. Revert: remove this block up to the end marker -->
+### The banks on a map
+
+Choose a bank and the map shows every repeater in it, with a circle that **estimates** how far you reach it with the FT-65E and its standard antenna. The other repeaters of the radio stay grey. Click anywhere on the map, or press **Where am I?** on your phone, to see which repeaters of that bank should work from that spot. That is the quickest way to pick the right bank before a trip.
+
+{% include repeater-map.html device="ft65" %}
+<!-- REPEATER-MAP end -->
+
 ## The core channels I checked one by one
 
 For the channels I use most, I compared three things: the old handheld, the FTM-510DE that works, and current online sources.

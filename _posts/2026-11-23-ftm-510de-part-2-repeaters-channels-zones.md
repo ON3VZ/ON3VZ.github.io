@@ -10,7 +10,7 @@ series_total: 5
 description: "Yaesu FTM-510DE part 2: how repeaters work, TN versus TSQ, narrow or wide, a clean channel list in ADMS-18, and zones on the microSD card."
 keywords: "Yaesu FTM-510DE, repeaters, CTCSS, tone squelch, channel list, zones, ADMS-18, microSD, SvxLink, EchoLink, FM, beginners"
 ---
-<!-- FTM510D-PART2 2026-11-23: new post. Revert by deleting this file, the Part 2 images in assets/images/ftm510d/ (adms-memories-*.jpg, radio-on0wal.jpg, radio-on0bel.jpg, repeater-shift-ctcss.svg) and assets/files/ftm510de-zones-csv-2026-11.zip -->
+<!-- FTM510D-PART2 2026-11-23: new post. Revert by deleting this file, the Part 2 images in assets/images/ftm510d/ (adms-memories-*.jpg, radio-on0wal.jpg, radio-on0bel.jpg, repeater-shift-ctcss.svg) and assets/files/ftm510de-zones-csv-2026-11.zip (replaced 2026-12-08 by ftm510de-zones-csv-2026-12.zip) -->
 <style>
 /* FTM510D post styles, scoped to .fx-article; follows the fresh light/dark tokens */
 .fx-article figure { margin: 1.8rem 0 2rem; }
@@ -176,7 +176,7 @@ The rule for choosing: a zone does not contain the repeaters that **stand** in a
 
 | File | Zone | In M-GRP |
 |---|---|---|
-| Z01ANTWERPEN | Home, Antwerp | 14 channels: WLD, CALL 2m, ON0AND, ON0ANR, ON0BEL, ON0DP, ON0WAL, ON0LIR, ON0HRT, ON0KVG, ON0WL, ON0DEN, ON0ORA, ON0BXL |
+| Z01ANTWERPEN | Home, Antwerp | 16 channels: WLD, CALL 2m, ON0AND, ON0ANR, ON0BEL, ON0DP, ON0WAL, ON0LIR, ON0HRT, ON0KVG, ON0WL, ON0DEN, ON0ORA, ON0BXL, ON0UBA (2 m and 70 cm) |
 | Z02SINAAI | Waasland | 15: Antwerp core, ON0WL, ON0DEN (2 m and 70 cm), ON0APS, Gent, ON0BXL |
 | Z03LEUVEN | Leuven | 19: Vlaams-Brabant and Brussels, ON0AND, ON0BEL |
 | Z04HASSELT | Hasselt | 14: Limburg, ON0ZK, ON0TLO, ON0KVG, ON0BXL |
@@ -188,6 +188,14 @@ The rule for choosing: a zone does not contain the repeaters that **stand** in a
 | Z10ROUTEZUID | Antwerp to Brussels, Namur and Marche | 28 |
 
 </div>
+
+<!-- REPEATER-MAP 2026-12-08: zone map. Revert: remove this block up to the end marker -->
+### The zones on a map
+
+Which zone do I load where? The map below shows it. Choose a zone: every repeater in its M-GRP gets a circle with an **estimate** of how far a mobile radio in the car reaches it. Repeaters of the radio that are not in that zone stay grey. Click anywhere on the map, or press **Where am I?** on your phone, and you get the list of repeaters of that zone that should reach that spot. Each simulcast site of ON0BEL gets its own circle.
+
+{% include repeater-map.html device="ftm" %}
+<!-- REPEATER-MAP end -->
 
 <div class="fx-how" markdown="1">
 <p class="fx-how-label">How to: put the zones on the card (ADMS-18)</p>
@@ -210,7 +218,7 @@ The rule for choosing: a zone does not contain the repeaters that **stand** in a
 
 **The one rule:** never change a channel on the radio itself. When you load another zone, the change is gone. Change it in the master list, regenerate the ten files, and put them on the card again. I build the files with a small script from one master list, so a new repeater is one line and a few minutes of work.
 
-You can download my eleven files (the basic list and the ten zones) as an example: [ftm510de-zones-csv-2026-11.zip](/assets/files/ftm510de-zones-csv-2026-11.zip). They are made for my radio and my area. Check every repeater against current sources before you use them.
+You can download my eleven files (the basic list and the ten zones) as an example: [ftm510de-zones-csv-2026-12.zip](/assets/files/ftm510de-zones-csv-2026-12.zip). Updated in December 2026: ON0UBA in Brussels (2 m and 70 cm) is now in the base list and in Z01, because I reach it well from home. They are made for my radio and my area. Check every repeater against current sources before you use them.
 
 <figure>
 <img src="/assets/images/ftm510d/radio-on0wal.jpg" alt="FTM-510DE screen with M-GRP channel 104 ON0WAL Mechelen 439.075 TN 131.8" loading="lazy">

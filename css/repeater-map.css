@@ -1,0 +1,24 @@
+/* REPEATER-MAP 2026-12-08: styles for _includes/repeater-map.html */
+.rmap { margin: 1.5rem 0; border: 1px solid var(--c-border, #d0d7de); border-radius: 10px; padding: .75rem; background: var(--c-surface, #fff); }
+.rmap-bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; justify-content: space-between; margin-bottom: .6rem; }
+.rmap-label { font-weight: 600; display: flex; gap: .5rem; align-items: center; flex: 1 1 260px; }
+.rmap-select { flex: 1; min-width: 0; padding: .35rem .5rem; border-radius: 6px; border: 1px solid var(--c-border, #d0d7de); background: var(--c-surface, #fff); color: var(--c-text, #1f2328); font: inherit; }
+.rmap-locate { padding: .35rem .8rem; border-radius: 6px; border: 1px solid var(--c-border, #d0d7de); background: var(--c-surface-2, #f6f8fa); color: var(--c-text, #1f2328); font: inherit; cursor: pointer; }
+.rmap-canvas { height: 520px; border-radius: 8px; z-index: 0; }
+@media (max-width: 600px) { .rmap-canvas { height: 420px; } }
+.rmap-legend { display: flex; flex-wrap: wrap; gap: .4rem 1rem; font-size: .85rem; margin-top: .5rem; color: var(--c-text-2, #59636e); }
+.rmap-dot { display: inline-block; width: .75rem; height: .75rem; border-radius: 50%; margin-right: .3rem; vertical-align: -1px; }
+.rmap-2m { background: #e8590c; }
+.rmap-70 { background: #1c7ed6; }
+.rmap-dmr { background: #7048e8; }
+.rmap-off { background: #adb5bd; }
+.rmap-here { font-size: .9rem; margin: .5rem 0 0; }
+.rmap-note { font-size: .8rem; color: var(--c-text-2, #59636e); margin: .4rem 0 0; }
+.rmap .leaflet-container { font: inherit; }
+.rmap-city { background: none; border: none; box-shadow: none; font-size: 11px; font-weight: 600; color: #222; text-shadow: 0 0 3px #fff, 0 0 3px #fff; padding: 0; }
+.rmap-city::before { display: none; }
+.rmap-tag { background: rgba(255,255,255,.85); border: 1px solid #999; font-size: 10px; padding: 0 3px; box-shadow: none; }
+.rmap-tag::before { display: none; }
+.rmap-pop b { display: block; margin-bottom: .2rem; }
+.rmap-pop ul { margin: .2rem 0 0; padding-left: 1rem; }
+.rmap-zlow .rmap-tag { display: none; }

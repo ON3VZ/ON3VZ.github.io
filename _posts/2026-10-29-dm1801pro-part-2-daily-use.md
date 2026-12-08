@@ -273,6 +273,12 @@ A and B can each be in their own zone: for example A in "Ant-Kust" (FM along the
 | Direct, no repeater | Simplex: WLD, 145.500, 433.500 | Simplex: DMR S 433.450 |
 | Just listening to PMR446 | Alleen ontvangen (transmit blocked) | |
 
+<!-- REPEATER-MAP 2026-12-08: zone map. Revert: remove this block up to the end marker -->
+**The zones on a map.** Choose a zone and the map shows its repeaters: orange for 2 m FM, blue for 70 cm FM, purple with a dashed circle for DMR. The circle is an **estimate** of how far a handheld reaches the repeater. Click anywhere on the map, or press **Where am I?** on your phone, to see which repeaters of that zone should work from that spot. The hotspot, simplex and PMR446 zones have no fixed repeaters, so they are not on the map.
+
+{% include repeater-map.html device="dmr" %}
+<!-- REPEATER-MAP end -->
+
 <div class="dm-box dm-steps" markdown="1">
 <p class="dm-box-label">Step plan: before a trip</p>
 
