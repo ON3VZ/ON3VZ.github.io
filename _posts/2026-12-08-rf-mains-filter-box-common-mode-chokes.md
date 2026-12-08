@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Building an RF Mains Filter Box for the Shack Power Strip: Two Common-Mode Chokes, No Drilling, No Soldering"
+title: "An RF Mains Filter with Mix 31 Ferrite: Keeping Switching Power Supply Noise out of the Shack"
 tags: ['EMC', 'RFI', 'Common Mode', 'Chokes', 'Ferrite', 'FT240-31', 'Mix 31', 'Mains Filter', 'Noise Floor', 'Shack', 'Build', 'Beginners']
 excerpt: "Laptop, three screens, HamClock, a hotspot and a charger all share one power strip in my shack, and every one of them has a switching power supply. This is how I built a small box with two common-mode chokes on FT240-31 rings to keep their noise off the mains cord: the reason, the theory, the full parts list, a step-by-step build with drawings and photos, and how to test it safely."
 topics: ['Station & Equipment', 'Antennas & Measurement']
