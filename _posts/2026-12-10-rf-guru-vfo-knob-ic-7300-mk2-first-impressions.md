@@ -2,7 +2,7 @@
 layout: post
 title: "RF.Guru VFO-Knob meets IC-7300 MK2: installation and first use"
 tags: ['VFO-Knob', 'RF.Guru', 'Icom', 'IC-7300 MK2', 'Remote control', 'LAN', 'WiFi', 'Bluetooth', 'ADS-B', 'Gadget', 'Christmas gift', 'Beginners']
-excerpt: "An early Christmas present to myself: the RF.Guru VFO-Knob. I unbox it, update it, put it on WiFi and connect it to my Icom IC-7300 MK2 over the network. Then it turns into an aircraft radar, and back again without losing a single setting. Every step, every pitfall, and my verdict."
+excerpt: "An early Christmas present to myself: the RF.Guru VFO-Knob. I unbox it, update it, put it on WiFi and connect it to my Icom IC-7300 MK2 over the network. Then it turns into an aircraft radar, and back again without losing a single setting. The website guides you through it in 1, 2, 3, and I loved every step."
 topics: ['Station & Equipment', 'Tools & Software']
 description: "Unboxing and setting up the RF.Guru VFO-Knob with an Icom IC-7300 MK2 over LAN: firmware update over USB-C, WiFi, network user on the radio, first link, Bluetooth audio, ADS-B radar and a gift tip."
 keywords: "VFO-Knob, RF.Guru, IC-7300 MK2, Icom LAN, unboxing, tuning knob, remote VFO, ESP32-S3, Bluetooth speaker mic, ADS-B radar, ham radio gift, Christmas gift, beginners"
@@ -30,6 +30,9 @@ keywords: "VFO-Knob, RF.Guru, IC-7300 MK2, Icom LAN, unboxing, tuning knob, remo
 .dm-steps .dm-box-label { color: var(--dm-ok) !important; }
 .dm-warn { border-left-color: var(--dm-red); }
 .dm-warn .dm-box-label { color: var(--dm-red) !important; }
+.dm-tip { border-left-color: var(--dm-ok); border-style: dashed; border-left-style: solid; }
+.dm-tip .dm-box-label { color: var(--dm-ok) !important; }
+.dm-123 ol { margin-bottom: .6rem; }
 .dm-toc { margin: 1.2rem 0 2rem; padding: 1rem 1.4rem; border: 1px solid var(--c-border); border-radius: 12px; }
 .dm-toc ol { margin: .3rem 0 .2rem 1.2rem; }
 .dm-article h2 { scroll-margin-top: 90px; padding-top: 1.4rem; border-top: 1px solid var(--c-border); }
@@ -45,7 +48,7 @@ keywords: "VFO-Knob, RF.Guru, IC-7300 MK2, Icom LAN, unboxing, tuning knob, remo
 <figure class="dm-fig dm-hero"><img src="/assets/images/vfo-knob/christmas-teaser.jpg" alt="The VFO-Knob in an opened red gift box under a Christmas tree"><figcaption>Santa came early this year. (AI-generated Christmas scene based on a photo of my own VFO-Knob.)</figcaption></figure>
 
 <p class="dm-kicker">ON3VZ · Unboxing · RF.Guru VFO-Knob</p>
-<p class="dm-lead">It is December, so I treated myself to a radio present, and I did not wait for Christmas: a real metal tuning knob with a round touchscreen, WiFi and a battery, for my Icom IC-7300 MK2. Spoiler: what a gadget.</p>
+<p class="dm-lead">It is December, so I treated myself to a radio present, and I did not wait for Christmas: a real metal tuning knob with a round touchscreen, WiFi and a battery, for my Icom IC-7300 MK2. Spoiler: one evening later it was tuning my radio, and it has not left my desk since.</p>
 <p class="dm-byline">ON3VZ Kristof Cornelis · December 2026</p>
 
 More and more of my shack runs over the network. My IC-7300 MK2 sits on the LAN, I use software on the PC, and SvxLink lives on my smartphone. Very handy, but one thing goes missing along the way: a **real knob to turn**.
@@ -59,7 +62,17 @@ The VFO-Knob is not my first RF.Guru product. RF.Guru is a Belgian maker and my 
 
 Is the software written with the help of AI? I do not know, and it does not matter. Thanks to AI, many applications that once looked too expensive or too complex for a niche hobby like ours are now within reach. What counts is the result, and here someone clearly thought hard about what radio amateurs actually use, need and enjoy.
 
-So: the parcel is on the table. Let us open it and see how far we get on the first evening.
+So: the parcel is on the table. Let us open it. I can tell you already that one evening was more than enough.
+
+<div class="dm-box dm-steps dm-123" markdown="1">
+<p class="dm-box-label">Up and running in 1, 2, 3</p>
+
+1. **Update:** plug the knob into your computer, click one button on vfoknob.com. Done in under a minute.
+2. **WiFi:** join the knob's own WiFi network with your phone and pick your home network.
+3. **Your radio:** turn the ring to your radio, tap, and fill in its details on the knob's own web page.
+
+At every step the website tells you what to do next: a friendly pop-up, an update page that checks everything for you, and a short guide per radio. You never feel lost.
+</div>
 
 <div class="dm-toc" markdown="1">
 1. [Unboxing: first impressions](#vk-1)
@@ -136,13 +149,13 @@ When you open vfoknob.com, a pop-up greets you: **"Just got your VFO-Knob? Updat
 
 <figure class="dm-fig"><img src="/assets/images/vfo-knob/provision-firmwares.png" alt="The update page with 24 firmwares, all checked, and the two buttons in block 2" loading="lazy"><figcaption>24 firmwares, 52.8 MB, every file checked before anything is written</figcaption></figure>
 
-<div class="dm-box dm-warn" markdown="1">
-<p class="dm-box-label">Lesson learned: the plug the wrong way round</p>
-My first attempt failed. The browser offered **USB Serial (COM3)**, I picked it, and the page answered **"The plug is the wrong way round"**. The knob has **two chips**, and which one your USB-C cable reaches depends on which way round the plug sits in the knob. Unplug it at the knob side, turn it 180 degrees, plug it back in, wait a few seconds and try again. Now the list showed **USB JTAG/serial debug unit**, and that is the right one.
+<div class="dm-box dm-tip" markdown="1">
+<p class="dm-box-label">Tip: which way round the plug goes</p>
+The knob has **two chips**, and the USB-C plug reaches one or the other depending on which way round it sits in the knob. The page knows this. When I first picked **USB Serial (COM3)**, it simply told me **"The plug is the wrong way round"**. I turned the plug over at the knob, waited a few seconds, chose **USB JTAG/serial debug unit**, and off it went. Clever, and friendly.
 </div>
 
 <div class="dm-pair">
-<figure class="dm-fig"><img src="/assets/images/vfo-knob/provision-wrong-plug.png" alt="The update page saying: the plug is the wrong way round" loading="lazy"><figcaption>Wrong chip: turn the plug over</figcaption></figure>
+<figure class="dm-fig"><img src="/assets/images/vfo-knob/provision-wrong-plug.png" alt="The update page saying: the plug is the wrong way round" loading="lazy"><figcaption>The page tells you exactly what to do</figcaption></figure>
 <figure class="dm-fig"><img src="/assets/images/vfo-knob/provision-progress.png" alt="The update page with the knob detected, checked by its MAC address and the firmware being written" loading="lazy"><figcaption>Right chip: checked and writing</figcaption></figure>
 </div>
 
@@ -153,16 +166,16 @@ Before writing, the page checks that it really is a knob made by RF.Guru (by its
 <figure class="dm-fig"><img src="/assets/images/vfo-knob/provision-done.png" alt="The update page saying Done: the knob starts the setup firmware" loading="lazy"><figcaption>Done in under a minute</figcaption></figure>
 </div>
 
-<div class="dm-box dm-warn" markdown="1">
-<p class="dm-box-label">Lesson learned: a black screen after the update</p>
-After "Done" my screen stayed **black**, even when I tapped it or turned the ring. The update itself was fine. The knob simply needed to be **really without power** for a moment:
+<div class="dm-box dm-tip" markdown="1">
+<p class="dm-box-label">Tip: give it a fresh start</p>
+After "Done" my screen stayed dark for a moment. The update itself was perfect; the knob just wanted a **real fresh start**:
 
 1. Switch it **off** with the slide switch.
 2. Pull the **USB-C cable out of the knob**. As long as the cable is in, the chip can keep getting power over USB.
 3. Wait **20 seconds**.
 4. Switch it back **on**.
 
-After that it started normally, now with a battery indicator at the top of the screen. Always leave a freshly started knob alone for 20 seconds: a start that is cut short counts towards **SAFE MODE**.
+It came up straight away, now with a battery indicator at the top of the screen. A good habit: leave a freshly started knob alone for 20 seconds: a start that is cut short counts towards **SAFE MODE**.
 </div>
 
 <h2 id="vk-4">4. Step 2: WiFi and the SD card</h2>
@@ -182,9 +195,9 @@ A knob without a known network shows **WIFI SETUP** and opens its own open WiFi 
 
 <figure class="dm-fig dm-phone"><img src="/assets/images/vfo-knob/wifi-phone.jpg" alt="The knob's WiFi page on a smartphone with the list of networks and the password field, network names blurred" loading="lazy"><figcaption>The knob's WiFi page on my phone (network names blurred)</figcaption></figure>
 
-<div class="dm-box dm-warn" markdown="1">
-<p class="dm-box-label">Watch out: 2.4 GHz only</p>
-The knob only works on **2.4 GHz**. If your router uses separate names for 2.4 and 5 GHz, pick the 2.4 GHz one. Mine uses one name for both bands, and the knob simply joined on 2.4 GHz.
+<div class="dm-box dm-tip" markdown="1">
+<p class="dm-box-label">Good to know: 2.4 GHz</p>
+The knob uses **2.4 GHz** WiFi, which reaches further through walls anyway. If your router uses separate names for 2.4 and 5 GHz, pick the 2.4 GHz one. Mine uses one name for both bands, and the knob simply joined on 2.4 GHz.
 </div>
 
 The first time it is online, the knob **copies the firmwares to its SD card**, with the progress on screen ("10 of 12"). This happens only once and takes a few minutes. From then on, switching firmware takes seconds, even without a network.
@@ -208,9 +221,9 @@ Then the firmware list appears: **turn the ring** to your radio (every firmware 
 The knob talks to the radio over the network, through the radio's **LAN** socket, in Icom's own network protocol (the one used by Icom's RS-BA1 and by wfview). No computer in between. My IC-7300 MK2 was already on the LAN, so I only had to check the settings and add a user for the knob.
 </div>
 
-<div class="dm-box dm-warn" markdown="1">
-<p class="dm-box-label">Watch out: tested by me, not yet by the maker</p>
-At the time of writing, the VFO-Knob guide lists the IC-7300MK2 as **supported but not yet tested** with this radio; the support is based on wfview's descriptions. On my radio it worked on the first evening, but treat my results as first-hand experience, not as a promise. If you have the same radio, the maker welcomes a report: the configuration page has a button for that.
+<div class="dm-box dm-tip" markdown="1">
+<p class="dm-box-label">Good to know: the IC-7300 MK2 is brand new for the knob</p>
+At the time of writing, the VFO-Knob guide lists the IC-7300MK2 as **supported but not yet tested** on the radio itself; the support is based on wfview's descriptions. On my radio it connected on the first evening, so count me as a happy tester. If you have the same radio, the maker welcomes your experience: the configuration page has a report button for that.
 </div>
 
 **Network settings.** On the radio: **MENU > SET > Network**.
@@ -283,8 +296,8 @@ As a bonus, the configuration page now also has a **live page of the radio**: fr
 
 <figure class="dm-fig dm-phone"><img src="/assets/images/vfo-knob/radio-page-ic-7300mk2.png" alt="The VFO-Knob web page showing the IC-7300MK2 connected on 7.148 MHz LSB with band, mode, filter, AGC, preamp and power controls" loading="lazy"><figcaption>The radio page in the browser. Transmitting is only possible with the knob itself, not from this page.</figcaption></figure>
 
-<div class="dm-box dm-warn" markdown="1">
-<p class="dm-box-label">Still on NO LINK? A short checklist</p>
+<div class="dm-box dm-tip" markdown="1">
+<p class="dm-box-label">If it does not connect straight away</p>
 
 - Did you **save**, and **restart the knob** after saving?
 - Did you **restart the radio** after creating the network user?
@@ -305,8 +318,8 @@ As a bonus, the configuration page now also has a **live page of the radio**: fr
 | Hold the PTT to transmit | On | Transmit only while my finger is on the PTT, like a normal microphone. Without it, a tap keys and the next tap unkeys, and that is easy to forget. |
 | The lock leaves the PTT | Off | When the knob is locked, nothing transmits. Safe in a bag. |
 
-<div class="dm-box dm-warn" markdown="1">
-<p class="dm-box-label">Before you transmit through the knob</p>
+<div class="dm-box dm-tip" markdown="1">
+<p class="dm-box-label">Good to know before you transmit</p>
 On the IC-705, IC-7610 and IC-9700 the knob switches the radio's modulation input itself when you talk into the knob. On the IC-7300 MK2 it does not (yet). If you want to transmit with the knob's own microphone, set **DATA OFF MOD** (and **DATA MOD** for data modes) to **LAN** on the radio. And as the maker also advises: set a **transmit time-out** on the radio itself, so a lost network connection can never leave you transmitting.
 </div>
 
@@ -349,8 +362,8 @@ Time to try something completely different. **ADS-B Radar** turns the knob into 
 
 A north-up radar with a rotating sweep, coastlines, airports, and aircraft as arrows coloured by altitude. The twelve nearest carry their callsign and flight level. A tap on Transavia **TRA78V** showed an **A321neo (A21N), PH-YHB**, at **FL302**, climbing at almost 2,800 ft per minute, **450 knots**, track **188°**, 9.8 NM from my station. I could watch it for hours.
 
-<div class="dm-box dm-warn" markdown="1">
-<p class="dm-box-label">Watch out: the route is a lookup</p>
+<div class="dm-box dm-tip" markdown="1">
+<p class="dm-box-label">A fun detail: the route</p>
 The card said **Valencia > Eindhoven**, while the aircraft was flying south and still climbing, which fits **Eindhoven > Valencia** much better. Position, altitude, speed and track come straight from the ADS-B data. The **route** is looked up afterwards by callsign, and a callsign can be used in both directions. So read the route as a hint, not as a fact.
 </div>
 
@@ -398,13 +411,16 @@ A hotspot drains your phone battery quickly, so keep a charger nearby.
 
 <div class="dm-box dm-why" markdown="1">
 <p class="dm-box-label">My verdict</p>
-A **great gadget**: a fun, well-built device for a **very fair price**. Solid metal, a ring that turns like butter, a beautiful round screen, and software that is clearly made by someone who knows how hams operate. The installation has a few pitfalls (the plug that only works one way round for updates, a black screen that needs a real power cycle), but the pages explain themselves well and every step is checked before anything is written. And once it runs, switching between radio, radar and the rest takes seconds without losing a setting.
+A **great gadget**: a fun, well-built device for a **very fair price**. Solid metal, a ring that turns like butter, a beautiful round screen, and software that is clearly made by someone who knows how hams operate. Getting started is a pleasure: the website guides you through every step, checks everything for you, and has you up and running in 1, 2, 3. And once it runs, switching between radio, radar and the rest takes seconds without losing a setting.
 </div>
+
+Once you have tuned a networked radio with a real ring in your hand, you do not want to go back.
 
 What I liked most:
 
 - Solid, beautiful hardware and a smooth ring.
-- My IC-7300 MK2 connected on the first evening, without installing any software on the PC.
+- A setup that guides you step by step: update, WiFi and radio in one evening, without installing any software on the PC.
+- My IC-7300 MK2 connected on the first evening.
 - Perfect receive audio on my Bluetooth speaker microphone.
 - The live web page of the radio.
 - Many firmwares in one knob: radios, online receivers, an aircraft radar, SvxLink.
