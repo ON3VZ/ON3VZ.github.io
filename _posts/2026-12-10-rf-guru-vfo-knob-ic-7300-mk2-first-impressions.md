@@ -45,7 +45,7 @@ keywords: "VFO-Knob, RF.Guru, IC-7300 MK2, Icom LAN, unboxing, tuning knob, remo
 <figure class="dm-fig dm-hero"><img src="/assets/images/vfo-knob/christmas-teaser.jpg" alt="The VFO-Knob in an opened red gift box under a Christmas tree"><figcaption>Santa came early this year. (AI-generated Christmas scene based on a photo of my own VFO-Knob.)</figcaption></figure>
 
 <p class="dm-kicker">ON3VZ · Unboxing · RF.Guru VFO-Knob</p>
-<p class="dm-lead">Every December I allow myself one small radio present. This year I did not wait for Christmas: a real metal tuning knob with a round touchscreen, WiFi and a battery, for my Icom IC-7300 MK2. Spoiler: what a gadget.</p>
+<p class="dm-lead">It is December, so I treated myself to a radio present, and I did not wait for Christmas: a real metal tuning knob with a round touchscreen, WiFi and a battery, for my Icom IC-7300 MK2. Spoiler: what a gadget.</p>
 <p class="dm-byline">ON3VZ Kristof Cornelis · December 2026</p>
 
 More and more of my shack runs over the network. My IC-7300 MK2 sits on the LAN, I use software on the PC, and SvxLink lives on my smartphone. Very handy, but one thing goes missing along the way: a **real knob to turn**.
