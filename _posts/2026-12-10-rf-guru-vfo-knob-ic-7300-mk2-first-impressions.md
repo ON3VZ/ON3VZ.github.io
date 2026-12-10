@@ -52,6 +52,11 @@ More and more of my shack runs over the network. My IC-7300 MK2 sits on the LAN,
 
 That is exactly the gap the [**VFO-Knob from RF.Guru**](https://shop.rf.guru/products/vfo-knob) fills. A small, heavy metal puck with a tuning ring and a round colour touchscreen. It talks to your radio over WiFi, runs on its own battery, and can load a different firmware for each job: an Icom, a Flex, an online receiver, a SvxLink node, even an aircraft radar.
 
+<div class="dm-box dm-why" markdown="1">
+<p class="dm-box-label">RF.Guru: my favourite antenna supplier</p>
+The VFO-Knob is not my first RF.Guru product. RF.Guru is a Belgian maker and my go-to supplier for antennas, filtering and cabling. My **IronWave 6** vertical with its 4:1 unun, the common-mode chokes and line isolator between antenna and radio, and the DC filter behind my power supply all come from them, together with a lot of good advice. You can read how that station came together in [When Theory Meets Practice: How a Layered Setup Keeps My 25 W Clean]({% post_url 2026-10-07-when-theory-meets-practice-clean-25w %}) and [Two Antennas, Two Jobs: What My IronWave Vertical and HyEndFed Sloper Can Do]({% post_url 2026-10-29-ironwave-vs-hyendfed-what-each-antenna-does %}). So when RF.Guru brought out a tuning knob, I was curious.
+</div>
+
 Is the software written with the help of AI? I do not know, and it does not matter. Thanks to AI, many applications that once looked too expensive or too complex for a niche hobby like ours are now within reach. What counts is the result, and here someone clearly thought hard about what radio amateurs actually use, need and enjoy.
 
 So: the parcel is on the table. Let us open it and see how far we get on the first evening.
