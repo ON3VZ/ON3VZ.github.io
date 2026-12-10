@@ -148,6 +148,11 @@ My first attempt failed. The browser offered **USB Serial (COM3)**, I picked it,
 
 Before writing, the page checks that it really is a knob made by RF.Guru (by its MAC address). The log at the end shows **"Hash of data verified"** twice: what was written is identical to the file from GitHub. That is a reassuring way to update a device.
 
+<div class="dm-pair">
+<figure class="dm-fig"><img src="/assets/images/vfo-knob/serial-port-jtag.png" alt="Browser dialog: vfoknob.com wants to connect to a serial port, with USB JTAG/serial debug unit in the list" loading="lazy"><figcaption>The right choice in the browser: USB JTAG/serial debug unit</figcaption></figure>
+<figure class="dm-fig"><img src="/assets/images/vfo-knob/provision-done.png" alt="The update page saying Done: the knob starts the setup firmware" loading="lazy"><figcaption>Done in under a minute</figcaption></figure>
+</div>
+
 <div class="dm-box dm-warn" markdown="1">
 <p class="dm-box-label">Lesson learned: a black screen after the update</p>
 After "Done" my screen stayed **black**, even when I tapped it or turned the ring. The update itself was fine. The knob simply needed to be **really without power** for a moment:
@@ -175,6 +180,8 @@ A knob without a known network shows **WIFI SETUP** and opens its own open WiFi 
 4. The knob shows **Joining**, then **Connected**, and your phone returns to your normal WiFi.
 </div>
 
+<figure class="dm-fig dm-phone"><img src="/assets/images/vfo-knob/wifi-phone.jpg" alt="The knob's WiFi page on a smartphone with the list of networks and the password field, network names blurred" loading="lazy"><figcaption>The knob's WiFi page on my phone (network names blurred)</figcaption></figure>
+
 <div class="dm-box dm-warn" markdown="1">
 <p class="dm-box-label">Watch out: 2.4 GHz only</p>
 The knob only works on **2.4 GHz**. If your router uses separate names for 2.4 and 5 GHz, pick the 2.4 GHz one. Mine uses one name for both bands, and the knob simply joined on 2.4 GHz.
@@ -188,6 +195,11 @@ The first time it is online, the knob **copies the firmwares to its SD card**, w
 </div>
 
 Then the firmware list appears: **turn the ring** to your radio (every firmware is one click), **tap** to install. I chose **Icom** (not "Icom Bluetooth", which is for the IC-705). The knob shows **UPDATING** with a progress ring and **Do not unplug**, restarts, and greets you with **NO LINK**. That is normal: it does not know your radio yet. It does show the address of its own configuration page, which you need in a moment.
+
+<div class="dm-pair">
+<figure class="dm-fig"><img src="/assets/images/vfo-knob/updating.jpg" alt="The knob installing a firmware: UPDATING 67 percent, Do not unplug" loading="lazy"><figcaption>Installing the Icom firmware</figcaption></figure>
+<figure class="dm-fig"><img src="/assets/images/vfo-knob/no-link.jpg" alt="The knob on the Icom firmware showing NO LINK, with its addresses blurred" loading="lazy"><figcaption>NO LINK: the knob does not know the radio yet (addresses blurred)</figcaption></figure>
+</div>
 
 <h2 id="vk-5">5. Step 3: preparing the IC-7300 MK2</h2>
 
@@ -327,6 +339,8 @@ Time to try something completely different. **ADS-B Radar** turns the knob into 
 3. On the configuration page, under **Radar**: the centre point (your station or an airport code such as EBAW or EBBR), the feed (keep **adsb.fi**), units, filter and update interval. **Save**.
 4. On the knob: the ring sets the range, a tap on an aircraft opens its card.
 </div>
+
+<figure class="dm-fig dm-narrow"><img src="/assets/images/vfo-knob/adsb-install.jpg" alt="The firmware picker on the knob showing INSTALL ADS-B Radar 1.34.0" loading="lazy"><figcaption>From radio to radar: one turn of the ring and a tap</figcaption></figure>
 
 <div class="dm-pair">
 <figure class="dm-fig"><img src="/assets/images/vfo-knob/adsb-radar.jpg" alt="ADS-B radar on the knob at 50 NM with 36 aircraft, coastlines and callsigns" loading="lazy"><figcaption>50 NM around my station: 36 aircraft from adsb.fi</figcaption></figure>
