@@ -104,7 +104,7 @@ Nothing to set up. The radio, the network user, my password and even the Bluetoo
 
 ## Verdict: why you will want one
 
-A fun, solid, well-built device for a very fair price. The hardware feels premium, the ring is a pleasure, and the software is clearly made by people who know how radio amateurs work. Whether AI helped to write it, I do not know and I do not mind; it is the result that counts. And the setup is a small masterpiece of guidance: the website leads you through every step, checks everything for you, and has you on the air in a couple of hours.
+A fun, solid, well-built device for a very fair price. The hardware feels premium, the ring is a pleasure, and the software is clearly made by people who know how radio amateurs work. Did AI help to write it? I can only guess, and it does not matter: it is the result that counts. And the setup is a small masterpiece of guidance: the website leads you through every step, checks everything for you, and has you on the air in a couple of hours.
 
 Once you have tuned a networked radio with a real ring in your hand, you do not want to go back. If there is a radio amateur on your Christmas list, this is an easy choice. And if that radio amateur is you, nobody says you have to wait for Christmas.
 
