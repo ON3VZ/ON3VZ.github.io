@@ -45,7 +45,7 @@ keywords: "VFO-Knob, RF.Guru, IC-7300 MK2, Icom LAN, unboxing, tuning knob, remo
 
 <div class="dm-article" markdown="1">
 
-<figure class="dm-fig dm-hero"><img src="/assets/images/vfo-knob/christmas-teaser.jpg" alt="The VFO-Knob in an opened red gift box under a Christmas tree"><figcaption>Santa came early this year. (AI-generated Christmas scene based on a photo of my own VFO-Knob.)</figcaption></figure>
+<figure class="dm-fig dm-hero"><img src="/assets/images/vfo-knob/christmas-teaser.jpg" alt="The VFO-Knob in an opened red gift box under a Christmas tree"><figcaption>Santa came early this year.</figcaption></figure>
 
 <p class="dm-kicker">ON3VZ · Unboxing · RF.Guru VFO-Knob</p>
 <p class="dm-lead">It is December, so I treated myself to a radio present, and I did not wait for Christmas: a real metal tuning knob with a round touchscreen, WiFi and a battery, for my Icom IC-7300 MK2. Spoiler: one evening later it was tuning my radio, and it has not left my desk since.</p>
