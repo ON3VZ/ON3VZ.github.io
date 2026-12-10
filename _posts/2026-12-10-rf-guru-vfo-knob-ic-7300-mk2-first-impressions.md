@@ -21,7 +21,7 @@ keywords: "VFO-Knob, RF.Guru, IC-7300 MK2, Icom LAN, unboxing, tuning knob, remo
 html[data-mode="dark"] .vk-article figure { box-shadow: 0 8px 28px rgba(0,0,0,.45); }
 .vk-article .vk-lead { font-size: 1.22rem; line-height: 1.55; font-weight: 300; color: var(--c-text) !important; max-width: 760px; }
 .vk-article .vk-byline { font-family: var(--f-mono); font-size: .8rem; color: var(--c-text-3) !important; margin: 0 0 1.4rem !important; }
-.vk-article .vk-spoiler { font-size: 1.2rem; font-weight: 600; line-height: 1.45; color: var(--c-text) !important; margin: 1.2rem 0 2rem !important; padding: .9rem 1.1rem; border-left: 4px solid var(--c-amber, #B8791A); background: var(--c-surface-2); border-radius: 0 10px 10px 0; max-width: 760px; }
+.vk-article .vk-spoiler { font-size: 1.12rem; line-height: 1.5; color: var(--c-text) !important; margin: .4rem 0 1.8rem !important; max-width: 760px; }
 .vk-article .vk-box { margin: 1.6rem 0 1.8rem; padding: 1rem 1.3rem .4rem; border: 1px solid var(--c-border); border-radius: 12px; background: var(--c-surface-2); }
 .vk-article .vk-button { display: inline-block; margin: .4rem 0 1.2rem; padding: .65rem 1.2rem; border-radius: 8px; background: var(--c-amber, #B8791A); color: #FFFFFF !important; font-weight: 600; text-decoration: none !important; }
 .vk-article h2 { margin-top: 2.6rem; }
@@ -37,7 +37,7 @@ html[data-mode="dark"] .vk-article figure { box-shadow: 0 8px 28px rgba(0,0,0,.4
 <p class="vk-lead">It is December, so I treated myself to a radio present, and I did not wait for Christmas. A heavy little metal knob with a round touchscreen, made to tune my Icom IC-7300 MK2 over the network.</p>
 <p class="vk-byline">ON3VZ Kristof Cornelis · December 2026</p>
 
-<p class="vk-spoiler">Spoiler: an hour later it was tuning my radio, and it has not left my desk since. A great gadget, and a perfect gift.</p>
+<p class="vk-spoiler"><strong>Spoiler:</strong> an hour later it was tuning my radio, and it has not left my desk since.</p>
 
 ## Out of the box: heavy metal
 
