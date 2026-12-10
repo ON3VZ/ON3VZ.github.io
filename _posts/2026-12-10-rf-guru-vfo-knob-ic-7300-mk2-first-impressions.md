@@ -13,6 +13,8 @@ keywords: "VFO-Knob, RF.Guru, IC-7300 MK2, Icom LAN, unboxing, tuning knob, remo
 .dm-article { --dm-accent: var(--c-cyan, #1E6BA8); --dm-warm: var(--c-amber, #B8791A); --dm-ok: var(--c-primary, #0E8A50); --dm-red: #B3412E; }
 .dm-kicker { font-family: var(--f-mono); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--dm-warm) !important; margin: 0 0 .4rem !important; }
 .dm-lead { font-size: 1.28rem; line-height: 1.5; color: var(--c-text) !important; font-weight: 300; margin: 0 0 .7rem !important; max-width: 760px; }
+.dm-spoiler { font-size: 1.15rem; font-weight: 600; line-height: 1.45; color: var(--c-text) !important; margin: .2rem 0 1rem !important; padding: .7rem 1rem; border-left: 4px solid var(--dm-warm); background: var(--c-surface-2); border-radius: 0 10px 10px 0; max-width: 760px; }
+.dm-spoiler span { font-family: var(--f-mono); font-size: .76rem; letter-spacing: .14em; text-transform: uppercase; color: var(--dm-warm); margin-right: .5rem; }
 .dm-byline { font-family: var(--f-mono); font-size: .8rem; color: var(--c-text-3) !important; margin: 0 0 1.6rem !important; }
 .dm-fig { margin: 1.6rem 0 2rem; }
 .dm-fig img { display: block; width: 100%; height: auto; border: 1px solid var(--c-border); border-radius: 8px; }
@@ -48,7 +50,8 @@ keywords: "VFO-Knob, RF.Guru, IC-7300 MK2, Icom LAN, unboxing, tuning knob, remo
 <figure class="dm-fig dm-hero"><img src="/assets/images/vfo-knob/christmas-teaser.jpg" alt="The VFO-Knob in an opened red gift box under a Christmas tree"><figcaption>Santa came early this year.</figcaption></figure>
 
 <p class="dm-kicker">ON3VZ · Unboxing · RF.Guru VFO-Knob</p>
-<p class="dm-lead">It is December, so I treated myself to a radio present, and I did not wait for Christmas: a real metal tuning knob with a round touchscreen, WiFi and a battery, for my Icom IC-7300 MK2. Spoiler: one evening later it was tuning my radio, and it has not left my desk since.</p>
+<p class="dm-lead">It is December, so I treated myself to a radio present, and I did not wait for Christmas: a real metal tuning knob with a round touchscreen, WiFi and a battery, for my Icom IC-7300 MK2.</p>
+<p class="dm-spoiler"><span>Spoiler</span> One evening later it was tuning my radio, and it has not left my desk since. A great gadget, and a perfect gift.</p>
 <p class="dm-byline">ON3VZ Kristof Cornelis · December 2026</p>
 
 More and more of my shack runs over the network. My IC-7300 MK2 sits on the LAN, I use software on the PC, and SvxLink lives on my smartphone. Very handy, but one thing goes missing along the way: a **real knob to turn**.
