@@ -10,15 +10,15 @@ keywords: "VFO-Knob, RF.Guru, IC-7300 MK2, Icom LAN, unboxing, tuning knob, remo
 <!-- VFO-KNOB 2026-12-10 (story-first rewrite): same URL as the first version (06042b9). Revert with: git revert <this commit>. Delete this file and assets/images/vfo-knob/ to remove the post completely. -->
 <style>
 /* VFO-Knob post styles, scoped to .vk-article; follows the fresh light/dark tokens */
-.vk-article figure { margin: 1.8rem 0 2.2rem; }
-.vk-article figure img { display: block; width: 100%; max-width: 820px; height: auto; margin: 0 auto; border-radius: 10px; border: 1px solid var(--c-border); }
-.vk-article figure.vk-hero { margin-top: 0; }
-.vk-article figure.vk-hero img { max-width: 100%; }
-.vk-article figure.vk-small img { max-width: 520px; }
-.vk-article figure.vk-tall img { max-width: 400px; }
-.vk-article figcaption { font-size: .9rem; line-height: 1.5; color: var(--c-text-3); margin: .7rem auto 0; max-width: 640px; text-align: center; }
-.vk-article .vk-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.8rem 0 2.2rem; }
-.vk-article .vk-pair figure { margin: 0; }
+.vk-article figure { margin: 2rem auto 2.4rem; padding: .7rem .7rem .2rem; max-width: 860px; background: var(--c-surface-2); border: 1px solid var(--c-border); border-radius: 14px; box-shadow: 0 8px 28px rgba(0,0,0,.10), 0 2px 6px rgba(0,0,0,.06); }
+.vk-article figure img { display: block; width: 100%; height: auto; margin: 0 auto; border-radius: 9px; }
+.vk-article figure.vk-hero { margin-top: 0; max-width: 100%; }
+.vk-article figure.vk-small { max-width: 560px; }
+.vk-article figure.vk-tall { max-width: 420px; }
+.vk-article figcaption { font-size: .88rem; line-height: 1.5; color: var(--c-text-3); margin: .6rem auto .5rem; max-width: 640px; text-align: center; font-style: italic; }
+.vk-article .vk-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; margin: 2rem 0 2.4rem; }
+.vk-article .vk-pair figure { margin: 0; max-width: none; }
+html[data-mode="dark"] .vk-article figure { box-shadow: 0 8px 28px rgba(0,0,0,.45); }
 .vk-article .vk-lead { font-size: 1.22rem; line-height: 1.55; font-weight: 300; color: var(--c-text) !important; max-width: 760px; }
 .vk-article .vk-byline { font-family: var(--f-mono); font-size: .8rem; color: var(--c-text-3) !important; margin: 0 0 1.4rem !important; }
 .vk-article .vk-spoiler { font-size: 1.2rem; font-weight: 600; line-height: 1.45; color: var(--c-text) !important; margin: 1.2rem 0 2rem !important; padding: .9rem 1.1rem; border-left: 4px solid var(--c-amber, #B8791A); background: var(--c-surface-2); border-radius: 0 10px 10px 0; max-width: 760px; }
