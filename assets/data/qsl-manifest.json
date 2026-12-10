@@ -577,5 +577,19 @@
     "mode": "SSB",
     "freq": "3.660",
     "rst": "59"
+  },
+  {
+    "id": "f5tgy-2026-12-10",
+    "image": "/assets/images/qsl/f5tgy-2026-12-10.jpg",
+    "fromCall": "F5TGY",
+    "qth": "JN38FE",
+    "country": "France",
+    "continent": "Europe",
+    "date": "2026-12-10",
+    "time": "07:58z",
+    "band": "40m",
+    "mode": "FT8",
+    "freq": "7.075",
+    "rst": "+00"
   }
 ]
