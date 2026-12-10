@@ -2,9 +2,9 @@
 layout: post
 title: "RF.Guru VFO-Knob meets IC-7300 MK2: installation and first use"
 tags: ['VFO-Knob', 'RF.Guru', 'Icom', 'IC-7300 MK2', 'Remote control', 'LAN', 'WiFi', 'Bluetooth', 'ADS-B', 'Gadget', 'Christmas gift', 'Beginners']
-excerpt: "An early Christmas present to myself: the RF.Guru VFO-Knob. A couple of hours from parcel to tuning my Icom IC-7300 MK2 over the network, then it turned into an aircraft radar, and back again without losing a setting. The story first, the full step by step setup below."
+excerpt: "An early Christmas present to myself: the RF.Guru VFO-Knob. An hour from parcel to tuning my Icom IC-7300 MK2 over the network, then it turned into an aircraft radar, and back again without losing a setting. The story first, the full step by step setup below."
 topics: ['Station & Equipment', 'Tools & Software']
-description: "Unboxing the RF.Guru VFO-Knob and connecting it to an Icom IC-7300 MK2 over LAN in a couple of hours: first impressions, Bluetooth audio, ADS-B radar, and the full setup step by step."
+description: "Unboxing the RF.Guru VFO-Knob and connecting it to an Icom IC-7300 MK2 over LAN in about an hour: first impressions, Bluetooth audio, ADS-B radar, and the full setup step by step."
 keywords: "VFO-Knob, RF.Guru, IC-7300 MK2, Icom LAN, unboxing, tuning knob, remote VFO, ESP32-S3, Bluetooth speaker mic, ADS-B radar, ham radio gift, Christmas gift, beginners"
 ---
 <!-- VFO-KNOB 2026-12-10 (story-first rewrite): same URL as the first version (06042b9). Revert with: git revert <this commit>. Delete this file and assets/images/vfo-knob/ to remove the post completely. -->
@@ -37,7 +37,7 @@ html[data-mode="dark"] .vk-article figure { box-shadow: 0 8px 28px rgba(0,0,0,.4
 <p class="vk-lead">It is December, so I treated myself to a radio present, and I did not wait for Christmas. A heavy little metal knob with a round touchscreen, made to tune my Icom IC-7300 MK2 over the network.</p>
 <p class="vk-byline">ON3VZ Kristof Cornelis · December 2026</p>
 
-<p class="vk-spoiler">Spoiler: a couple of hours later it was tuning my radio, and it has not left my desk since. A great gadget, and a perfect gift.</p>
+<p class="vk-spoiler">Spoiler: an hour later it was tuning my radio, and it has not left my desk since. A great gadget, and a perfect gift.</p>
 
 ## Out of the box: heavy metal
 
@@ -51,7 +51,7 @@ Why did I want one? More and more of my shack runs over the network. My IC-7300 
 
 It is not only for Icom. The knob loads one firmware at a time, and the list is long: Icom, FlexRadio, AetherSDR, Xiegu, Elecraft K4, online receivers like KiwiSDR and OpenWebRX, SvxLink, a telephone, a clock, the weather, and even an aircraft and a ship radar. When I installed mine there were 24 of them. Inside is a small ESP32-S3 computer with WiFi, Bluetooth, a microphone, an audio jack and a microSD card, all in a housing of 66 mm across and 22 mm high.
 
-## A couple of hours: from parcel to 40 m
+## One hour: from parcel to 40 m
 
 I had braced myself for long hours with manuals. It did not come to that. You open vfoknob.com, and the website takes you by the hand from the first second.
 
@@ -104,7 +104,7 @@ Nothing to set up. The radio, the network user, my password and even the Bluetoo
 
 ## Verdict: why you will want one
 
-A fun, solid, well-built device for a very fair price. The hardware feels premium, the ring is a pleasure, and the software is clearly made by people who know how radio amateurs work. Did AI help to write it? I can only guess, and it does not matter: it is the result that counts. And the setup is a small masterpiece of guidance: the website leads you through every step, checks everything for you, and has you on the air in a couple of hours.
+A fun, solid, well-built device for a very fair price. The hardware feels premium, the ring is a pleasure, and the software is clearly made by people who know how radio amateurs work. Did AI help to write it? I can only guess, and it does not matter: it is the result that counts. And the setup is a small masterpiece of guidance: the website leads you through every step, checks everything for you, and has you on the air in about an hour.
 
 Once you have tuned a networked radio with a real ring in your hand, you do not want to go back. If there is a radio amateur on your Christmas list, this is an easy choice. And if that radio amateur is you, nobody says you have to wait for Christmas.
 
