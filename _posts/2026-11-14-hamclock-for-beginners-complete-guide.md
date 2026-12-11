@@ -2,7 +2,7 @@
 layout: post
 title: "HamClock for Beginners: What It Is, How to Read It, and How to Keep It Running After WB0OEW"
 tags: ['HamClock', 'Elwood Downey', 'WB0OEW', 'Propagation', 'Space Weather', 'DX Cluster', 'VOACAP', 'Raspberry Pi', 'Open HamClock Backend', 'OpenHamClock', 'Shack', 'Beginners']
-excerpt: "A complete beginner's guide to HamClock in 2026: why it matters, what it shows, what is inside the box and how it connects, how to connect it, how to read every pane and the space weather numbers, the setup page by page, real-life scenarios, how to move an old clock to a new backend after the death of its creator Elwood Downey, WB0OEW, how to build one yourself, troubleshooting, and the alternatives."
+excerpt: "A complete beginner's guide to HamClock in 2026, with real photos of my own clock: why it matters, what it shows, what is inside the box and how it connects, how to connect it, how to read every pane and the space weather numbers, the setup page by page, a recommended daily layout with tips and tricks, real-life scenarios, how to move an old clock to a new backend after the death of its creator Elwood Downey, WB0OEW, how to build one yourself, troubleshooting, and the alternatives."
 topics: ['Station & Equipment', 'Tools & Software']
 description: "A complete beginner's guide to HamClock in 2026: what it shows, how to read every pane and the space weather data, setup, and how to keep it running."
 keywords: "HamClock, WB0OEW, Elwood Downey, OpenHamClock, propagation, space weather, DX cluster, VOACAP, Raspberry Pi, shack, beginners"
@@ -145,6 +145,9 @@ keywords: "HamClock, WB0OEW, Elwood Downey, OpenHamClock, propagation, space wea
 <li class="qo-sub"><a href="#hc-9-8">If it goes wrong</a></li>
 <li><a href="#hc-10">Setup page by page</a></li>
 <li><a href="#hc-11">Daily use</a></li>
+<li class="qo-sub"><a href="#hc-11-0">My dashboard</a></li>
+<li class="qo-sub"><a href="#hc-11-9">Daily routine</a></li>
+<li class="qo-sub"><a href="#hc-11-10">Tips and tricks</a></li>
 <li><a href="#hc-12">Real-life scenarios</a></li>
 <li class="qo-sub"><a href="#hc-12-0">Is a band open?</a></li>
 <li><a href="#hc-13">Old clock, new server</a></li>
@@ -162,9 +165,10 @@ keywords: "HamClock, WB0OEW, Elwood Downey, OpenHamClock, propagation, space wea
 
 <p class="dm-kicker">ON3VZ · Shack · The complete beginner's guide</p>
 <p class="dm-lead">A HamClock puts everything a radio amateur wants to know about the bands, the sun and the world on one screen: UTC, the grey line, band conditions, space weather, live spots, contests, satellites and the moon. In January 2026 its creator passed away and the original server went offline. The community took over. This guide explains what a HamClock is, how to connect and read it, how to set it up, and how to keep it running in 2026 and beyond.</p>
-<p class="dm-byline">ON3VZ Kristof Cornelis · November 2026 · HamClock version 4.33</p>
+<p class="dm-byline">ON3VZ Kristof Cornelis · November 2026, updated December 2026 · HamClock version 4.34</p>
 
-<figure class="dm-fig"><img src="/assets/images/hamclock/hamclock-on4rf-in-the-shack.jpg" alt="A HamClock on a screen: large UTC clock, contests, moon, HF band conditions, space weather numbers, DX cluster list and a world map with spots" loading="lazy"><figcaption>My HamClock as delivered by Filip, ON4RF, running version 4.33 on the Open HamClock Backend (ohb.hamclock.app). The callsign still shows a typo (ON3VC); I will correct it to ON3VZ and replace this photo. Photo: ON4RF.</figcaption></figure>
+<!-- HAMCLOCK 2026-12-11: hero photo replaced by my own shack photo. Old photo: hamclock-on4rf-in-the-shack.jpg -->
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-shack.jpg" alt="My shack: the HamClock on a screen on a shelf above the station, below it Log4OM on a monitor and the IC-7300 MK II on a large display tuned to 7.144 MHz LSB" loading="lazy"><figcaption>My HamClock on the shelf above the station, December 2026: version 4.34 on the Open HamClock Backend. Below it the logbook and the IC-7300 MK II. One look up, and I know what the sun and the bands are doing.</figcaption></figure>
 
 This is a long guide on purpose. Since 2026 a lot of HamClock knowledge is scattered over forum posts, videos and manuals that no longer match reality. I wanted one place that explains everything, for someone who starts from zero. You do not have to read it in one go. The same coloured boxes as in the rest of my blog:
 
@@ -315,9 +319,11 @@ For fields you have to fill in (callsign, locator, cluster server) you use the o
 A ready-made HamClock is a small computer with no screen of its own. It has a processor, memory and storage, a Linux operating system, and the HamClock program that starts by itself. It sends the picture to your screen over HDMI and gets all its data from the internet, over a network cable or Wi-Fi.
 </div>
 
-<figure class="dm-fig"><img src="/assets/images/hamclock/hc-inside-box.svg" alt="Block diagram of the box: processor, memory, storage with micro-SD slot, the software layers Ubuntu MATE, HamClock and web server, and the connections HDMI, USB, Wi-Fi, network, audio and power" loading="lazy"><figcaption>What is inside a ready-made box, and which connections it has on the outside.</figcaption></figure>
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-inside-box.svg" alt="Block diagram of the box: processor, memory, storage with micro-SD slot, the software layers Linux, HamClock and web server, and the connections HDMI, USB, Wi-Fi, network, audio and power" loading="lazy"><figcaption>What is inside a ready-made box, and which connections it has on the outside.</figcaption></figure>
 
-The box that Filip, ON4RF, builds is a small media player with a 64 bit Intel processor, 2 GB of memory and 32 GB of storage, with Wi-Fi, HDMI, USB, audio and a micro-SD slot. Ubuntu MATE (a Linux desktop) runs on it, with the latest HamClock on top. Other boxes, such as a Raspberry Pi or the American Inovato Quadra, are built on the same idea with different parts. If your box is another model, the principle stays the same.
+The box I got from Filip, ON4RF, turned out to be an **HK1 RBOX**: a small Android-style TV box, wiped and given a Linux desktop with HamClock on top. The same kind of box is sold in the US by N0LSR as a ready-made HamClock. On mine, the desktop calls itself "Quadra", the name of the Inovato Quadra system it is derived from, and Wi-Fi comes from a small **USB Wi-Fi stick (dongle)** with a light on it. The network menu also shows an Ethernet connection, so a network cable is an option too. TV boxes like this exist in many variants, so I do not give exact specifications: check yours. Other boxes, such as a Raspberry Pi or the original Inovato Quadra, are built on the same idea with different parts. The principle stays the same.
+
+<figure class="dm-fig dm-narrow"><img src="/assets/images/hamclock/hc-real-hk1-rbox.jpg" alt="The HK1 RBOX TV box: a flat black box with the HK1 RBOX logo and a small blue light, with an HDMI cable connected" loading="lazy"><figcaption>My HamClock computer: an HK1 RBOX TV box, no bigger than a coaster.</figcaption></figure>
 
 | Part | What it does for HamClock |
 |---|---|
@@ -350,11 +356,13 @@ A network cable (UTP) is more reliable and needs no setup: plug it in and the cl
 2. If HamClock is running full screen, click the padlock and choose **Exit HamClock** (twice **OK**) so you reach the desktop. Do this on the device itself.
 3. Click the network icon in the panel of the desktop, usually at the top right or bottom right (it looks like a Wi-Fi fan or two arrows).
 4. Choose your network from the list and type the Wi-Fi password.
-5. Wait until the icon shows you are connected, then restart the box (**Reboot**). HamClock starts again and remembers the network.
+5. Wait until the icon shows you are connected, then restart the box. HamClock starts again.
 6. Check in the info bar that the clock now shows a local IP address and a backend server.
+
+The full version with photos of the real screens, including how to make the Wi-Fi reconnect automatically, is in [9.5](#hc-9-5).
 </div>
 
-If the Wi-Fi drops, the clock keeps its last data on screen but cannot refresh it. A large question mark next to the clock means it lost the connection and does not know the time. Check the router, the signal and the cable, and see [section 15](#hc-15). If the signal is weak where the screen hangs, a network cable is the fix, or a small Wi-Fi extender near the box.
+If the Wi-Fi drops, the clock keeps its last data on screen but cannot refresh it. A large question mark next to the clock, or a clock stuck at 00:00 on 1 January 1970, means it has no connection and does not know the time. Check the router, the signal and the cable, and see [section 15](#hc-15). If the signal is weak where the screen hangs, a network cable is the fix, or a small Wi-Fi extender near the box.
 
 ### What can you add to it, if you want?
 
@@ -418,7 +426,8 @@ In Belgium the UBA reported on 26 February 2026 that a community backend was ava
 | Version 4.24 | OHB becomes the default server for new clients |
 | June 2026 | The original Clear Sky Institute server goes offline |
 | September 2026 | Version 4.32 with Android and Fire support; a new 118 page manual |
-| November 2026 | Version 4.33, the one on my clock |
+| November 2026 | Version 4.33, the one my clock was delivered with |
+| December 2026 | Version 4.34; my clock updated itself to it the first time it was online |
 
 The project did not die; it started moving faster. Since 4.22 dozens of features were added, such as a band conditions pane, aircraft via ADS-B, lightning on the map, APRS, HamAlert and an Android app. Every new version is dedicated to Elwood Downey, WB0OEW (SK).
 
@@ -525,7 +534,7 @@ All routes, from easy to hard:
 
 ### The box from ON4RF
 
-Filip, ON4RF, builds his HamClocks on a small media player: a 64 bit Intel processor, 2 GB of memory, 32 GB of storage, Wi-Fi, HDMI, USB, audio and a micro SD slot. It runs Ubuntu MATE with an optimised installation and the latest HamClock. He sets your callsign and locator and prepares a few panes, so the clock shows something useful straight away. It is really a small computer: you can use it for other things too. He delivers all over Europe and helps you personally if something goes wrong.
+Filip, ON4RF, builds his HamClocks on a small TV box; mine is an HK1 RBOX with a Linux desktop, a USB Wi-Fi stick and the latest HamClock ([2.3](#hc-2-3)). He sets your callsign and locator and prepares a few panes, so the clock shows something useful straight away. It is really a small computer: you can use it for other things too. He delivers all over Europe and helps you personally if something goes wrong.
 
 ### What you almost always need
 
@@ -620,7 +629,7 @@ Here you read who you are, what time it is, which version runs and which server 
 | Callsign | Your callsign | Left of the call: text colour; right of it: background colour; in the middle: show your own text instead of (or alternating with) your call |
 | Info bar | Up (how long the clock has been running), then in turn: local IP, public IP, backend address, backend IP, CPU temperature, disk space, Wi-Fi strength | On the Wi-Fi strength: a graph of the signal |
 | Version number | Right in the info bar, for example V4.33 | Red = update available: click to update. Not red: shows what changed in the latest version |
-| Big clock | Always UTC. A large question mark = time unknown (usually no internet) | Click the digits to shift the time ([section 11.4](#hc-11-4)) |
+| Big clock | Always UTC. A large question mark, or 00:00 on 1 January 1970 = time unknown (usually no internet) | Click the digits to shift the time ([section 11.4](#hc-11-4)) |
 | Date | Day and date | Click to choose the date format |
 | UTC button | UTC, LCL (blue) or OFF (red) | Click: switch between UTC and local time. Red OFF = the time has been shifted; click to return to real UTC |
 | Stopwatch icon | Under the seconds | Stopwatch, countdown, alarm, Big Clock ([section 11.5](#hc-11-5)) |
@@ -1332,55 +1341,117 @@ Why power last? A box that starts without a screen sometimes picks a wrong or ve
 
 <h3 id="hc-9-4">9.4 Step 6: the first start</h3>
 
-<figure class="dm-fig"><img src="/assets/images/hamclock/hc-first-start-screens.svg" alt="Four drawn screens: black screen with start-up text, the setup countdown, the search for a time server with a Skip button, and the clock building up" loading="lazy"><figcaption>The four screens you see the first time, in this order. These are drawings to show the order, not real screenshots.</figcaption></figure>
+<!-- HAMCLOCK 2026-12-11: 9.4 to 9.6 rewritten with real photos from my own clock. -->
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-first-start-screens.svg" alt="Four drawn screens: black screen with start-up text, the setup countdown, the search for a time server with a Skip button, and the clock building up" loading="lazy"><figcaption>The order of the screens you see the first time. A drawing; the real start-up screen follows below.</figcaption></figure>
 
 <div class="dm-box dm-steps" markdown="1">
 <p class="dm-box-label">Step plan: let it start</p>
 1. **Black screen with text, or a logo.** The computer starts. This takes 10 seconds to a minute. Do nothing.
 2. **The setup countdown.** The screen says something like "Click anywhere to enter setup", with a counter running down from about 10. **This first time, do not click.** A ready-made box is already set up; you check the settings later. If you click by accident, you land in the setup pages: click **Done** to continue.
-3. **Searching for the time.** HamClock looks for a time server (NTP) on the internet. If it takes long, click **Skip**. With route B (no internet yet) it cannot find one: click **Skip**.
-4. **The clock builds up.** Panes fill one by one, the map appears and after a few seconds the first spots and lines show up.
+3. **The start-up screen with your network details.** Your callsign in big letters, the version, and a list: local IP, gateway, the backend (`BE: ohb.hamclock.app:80`), the web ports and the search for a time server ("Finding best NTP"). There is a **Skip** button at the top right. If it takes long, click it.
+4. **Sometimes an update first.** If a newer version is available, the clock updates itself before it starts: "Performing remote update". Do not touch anything until it restarts by itself.
+5. **The clock builds up.** Panes fill one by one, the map appears and after a few seconds the first spots and lines show up.
+</div>
+
+<div class="hc-pair" markdown="1">
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-startup-info.jpg" alt="Real start-up screen of my clock: ON3VZ, version 4.33, local IP, mask, gateway, backend ohb.hamclock.app:80, RESTful API on port 8080, live web ports 8081 and 8082, best NTP time.apple.com, Ready" loading="lazy"><figcaption>The real start-up screen of my clock (MAC address, public IP and serial number blurred). Everything you need to know is here: the local IP for your browser, the backend (BE) and the time server (NTP).</figcaption></figure>
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-update.jpg" alt="Screen with the text Performing remote update to V4.34, do not interrupt power or network during this process, and a progress bar" loading="lazy"><figcaption>The first time my clock had internet, it updated itself from 4.33 to 4.34. Hands off the plug and the Wi-Fi stick until it restarts.</figcaption></figure>
+</div>
+
+<div class="dm-box dm-mean" markdown="1">
+<p class="dm-box-label">What the start-up screen tells you</p>
+| Line | Meaning |
+|---|---|
+| Local IP, for example 192.168.129.80 | The address of the clock in your home network. Write it down: you need it to open the clock in a browser ([11.6](#hc-11-6)) |
+| Public IP | Your internet address. A sign that the internet works; do not share it in photos |
+| Mask, GW, DNS | Network settings from your router. GW (gateway) is your router |
+| BE: ohb.hamclock.app:80 | The backend the clock gets its data from ([section 5](#hc-5)) |
+| RESTful API on 8080, Live R/W on 8081, Live R/O on 8082 | The built-in web server: 8081 to control from a browser, 8082 to only watch |
+| Best NTP: time.apple.com 16 ms | The time server it found, and how fast it answered. Found means: the time will be right |
 </div>
 
 With route A you can go straight on to the health check in [9.6](#hc-9-6). With route B you continue with 9.5 first.
 
 <h3 id="hc-9-5">9.5 Route B only: connect the box to Wi-Fi</h3>
 
-The clock now runs, but without internet: you will see a question mark next to the time and empty panes. To choose a Wi-Fi network you have to leave HamClock for a moment and use the desktop of the small computer underneath it.
+Without internet the clock still starts, but it cannot do anything useful. On my own clock that looked like this:
 
-<figure class="dm-fig"><img src="/assets/images/hamclock/hc-wifi-route.svg" alt="Four drawn steps: the padlock menu with Exit HamClock, the desktop with the network icon, the list of networks with a password field, and restarting the box" loading="lazy"><figcaption>Four steps, once. The box remembers the network afterwards. Drawings, not real screenshots.</figcaption></figure>
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-no-internet.jpg" alt="HamClock without internet: the clock shows 00:00 on Thursday 1 January 1970, a blue bar says DX Cluster error dxspider.co.uk:7300 Connection failed, the VOACAP pane says No VOACAP data" loading="lazy"><figcaption>My clock without internet: the date is 1 January 1970, the DX cluster cannot connect and there is no VOACAP data. Contests and the sun picture were still left over from earlier.</figcaption></figure>
 
-<div class="dm-box dm-steps" markdown="1">
-<p class="dm-box-label">Step plan: Wi-Fi</p>
-1. **Leave HamClock.** Click the small padlock at the top left of the clock, next to your callsign. A menu opens. Click **Exit HamClock**. Two questions follow; click **OK** both times. The clock disappears and you see the desktop.
-2. **Find the network icon.** Look in the bar at the top or bottom of the desktop, at the right. The network icon looks like a Wi-Fi fan (three arcs) or two small arrows. Click it once with the left mouse button.
-3. **Choose your network.** A list of Wi-Fi networks appears. Click the name of your own network. Not sure which one is yours? It is the name on the sticker of your modem or router.
-4. **Type the password** with the USB keyboard. Watch upper and lower case. Click **Connect**.
-5. **Wait** until the network icon changes into Wi-Fi bars. That can take up to half a minute. If a message says the connection failed, check the password and try again from step 2.
-6. **Restart the box.** Open the desktop menu (in Ubuntu MATE: **System**, then **Shut Down**, then **Restart**; on other desktops the names differ slightly, look for Restart or Reboot). The box restarts, HamClock appears by itself and this time it finds the internet.
-7. Continue with the health check in [9.6](#hc-9-6).
+<div class="dm-box dm-mean" markdown="1">
+<p class="dm-box-label">Why 1 January 1970?</p>
+A small computer like this has no battery-backed clock. Until it gets the time from the internet, it counts from zero, and for Linux computers "zero" is 1 January 1970, 00:00 UTC. So **a date in 1970, or 00:00 that does not move, simply means: no internet yet**. Other clocks show a big question mark next to the time instead. Both mean the same.
 </div>
 
+To choose a Wi-Fi network you leave HamClock for a moment and use the desktop of the small computer underneath it. These are the real screens of my box; other boxes look similar but not identical.
+
+<div class="dm-box dm-steps" markdown="1">
+<p class="dm-box-label">Step plan: Wi-Fi, part 1: connect</p>
+1. **Leave HamClock.** Click the small padlock at the top left of the clock, just below the white UTC strip. A menu opens. Click **Exit HamClock**. Two questions follow; click **OK** both times. The clock disappears and you see the desktop: a dark background with a row of icons at the bottom.
+2. **Find the network icon.** Look at the bar at the very top of the screen, on the right, next to the date and time. The network icon is two small arrows, one up and one down. Click it once with the left mouse button.
+3. **Open the list of networks.** A menu opens with "Ethernet Network" and "Wi-Fi Networks", both "disconnected". Move the mouse to **Available networks**. A list of all Wi-Fi networks the box can see slides open.
+4. **Choose your network.** Click the name of your own network, the one on the sticker of your modem or router.
+5. **Type the password** with the USB keyboard. Watch capitals. Click **Connect**.
+6. **Check.** Wait half a minute and click the network icon again. Under "Wi-Fi Networks" you now see your network instead of "disconnected".
+</div>
+
+<div class="hc-pair" markdown="1">
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-desktop.jpg" alt="The desktop of the box after Exit HamClock: a dark background with a dock of icons at the bottom" loading="lazy"><figcaption>After Exit HamClock: the desktop, with a row of programs at the bottom.</figcaption></figure>
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-wifi-menu.jpg" alt="Network menu at the top right: Ethernet disconnected, Wi-Fi disconnected, Available networks opened with a list of networks" loading="lazy"><figcaption>The network menu at the top right, with Available networks opened (network names blurred).</figcaption></figure>
+</div>
+
+<div class="dm-box dm-steps" markdown="1">
+<p class="dm-box-label">Step plan: Wi-Fi, part 2: make it automatic</p>
+On my box the Wi-Fi was not reconnected after the first restart. This makes sure it is.
+
+1. Click the network icon (the two arrows) with the **right** mouse button.
+2. Choose **Edit Connections...**
+3. Double-click the name of your Wi-Fi network.
+4. Open the tab **General**. Tick **Connect automatically** and **All users may connect to this network**.
+5. Click **Save** and close the window.
+6. Test: open **Applications** (top left), **Web Browser**, and open any website. If it loads, the internet works.
+</div>
+
+<div class="dm-box dm-steps" markdown="1">
+<p class="dm-box-label">Step plan: Wi-Fi, part 3: restart and start HamClock again</p>
+1. Click **Applications** at the top left of the screen.
+2. Click **Log Out** at the bottom of the menu. Do not worry: this does not log you out straight away, it opens a window with choices.
+3. Click **Restart** (the blue arrow). Leave "Save session for future logins" unticked.
+4. The box restarts and HamClock normally starts by itself.
+5. **Does HamClock not start by itself?** That can happen after you closed it with Exit HamClock. Click **Applications**, **Hamradio**, **HamClock**. A small window "HamClock Setup" appears. Click **Done**: HamClock starts, and from now on it starts automatically at boot again.
+</div>
+
+<div class="hc-pair" markdown="1">
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-apps-menu.jpg" alt="The Applications menu with Run Program, Terminal Emulator, File Manager, Web Browser, Settings, Hamradio, Internet, System and Log Out at the bottom" loading="lazy"><figcaption>The Applications menu. HamClock is under Hamradio; Log Out at the bottom leads to Restart.</figcaption></figure>
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-logout-dialog.jpg" alt="Window Log out Quadra with buttons Log Out, Restart, Shut Down, Suspend and Switch User" loading="lazy"><figcaption>The Log Out window. Restart is the one you need.</figcaption></figure>
+</div>
+
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-autostart-dialog.jpg" alt="Window HamClock Setup: After you click Done, HamClock will run and automatically on boot. When run for the first time, be sure to enter your callsign and location. To exit full-screen mode, press ALT-F11." loading="lazy"><figcaption>When you start HamClock from the menu, this window appears. Done also switches automatic start at boot back on. Your settings are kept: my callsign was still there.</figcaption></figure>
+
 <div class="dm-box dm-warn" markdown="1">
-<p class="dm-box-label">Two things to avoid</p>
+<p class="dm-box-label">Things to avoid</p>
 - Never choose **Exit HamClock** from a browser on your PC or phone. Only do it on the box itself, with a mouse. From a browser you cannot start the program again.
-- Do not pull the plug to restart. Always use Restart or Shutdown, otherwise the memory card can get damaged.
+- Do not pull the plug to restart. Always use Restart or Shut Down, otherwise the memory can get damaged.
+- If your box uses a small **USB Wi-Fi stick (dongle)**, leave it alone while the clock runs or updates. Pulling it out cuts the internet.
 </div>
 
 <h3 id="hc-9-6">9.6 Step 7: the health check, four signs that it works</h3>
 
-<figure class="dm-fig"><img src="/assets/images/hamclock/hc-health-check.svg" alt="Two drawn clocks side by side: on the left a good one with a server in the info bar and a green DX cluster header, on the right one without internet with a big question mark and a red cluster header" loading="lazy"><figcaption>Left: everything fine. Right: no internet yet. Drawing, not a real screenshot.</figcaption></figure>
+<div class="hc-pair" markdown="1">
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-no-internet.jpg" alt="Not working: 00:00 on 1 January 1970, red DX cluster address, connection failed" loading="lazy"><figcaption>Not yet: 1970, red cluster, no VOACAP.</figcaption></figure>
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-first-working.jpg" alt="Working: 11:06 UTC Friday 11 December 2026, version 4.34, green DX cluster with spots, VOACAP DE-DX with coloured cells, SSN 66, SFI 119, Kp 0.7, DRAP 2" loading="lazy"><figcaption>Working: today's date, V4.34, green cluster full of spots, VOACAP in colour.</figcaption></figure>
+</div>
 
 Look at the top left of the screen. Give the clock a minute after it has started; the line under your callsign changes every few seconds.
 
 | Sign | Where | Good | Not good |
 |---|---|---|---|
-| 1. The time is known | Next to the big clock | No question mark | A big question mark |
+| 1. The time is known | The big clock and the date | Today's date, seconds running | 00:00 and 1 January 1970, or a big question mark |
 | 2. A server | The info bar under your callsign | `ohb.hamclock.app` or `hamclock.com` | No server, or an old address such as clearskyinstitute.com |
-| 3. The version | Right in the same info bar | 4.24 or higher | Lower than 4.24 |
-| 4. Live data | The DX Cluster pane, if you have one on screen | Green header, spots appear | Red header, empty list |
+| 3. The version | Right in the same info bar | 4.24 or higher (mine: V4.34) | Lower than 4.24 |
+| 4. Live data | The DX Cluster pane | Green server name, spots appear | Red server name, "DX Cluster error ... Connection failed" |
 
-<figure class="dm-fig dm-narrow"><img src="/assets/images/hamclock/hamclock-infobar-server-version.jpg" alt="Photo of the top left of a real HamClock with the server ohb.hamclock.app and version V4.33 marked" loading="lazy"><figcaption>The real thing: server and version in the info bar. Photo: ON4RF.</figcaption></figure>
+<figure class="dm-fig dm-narrow"><img src="/assets/images/hamclock/hamclock-infobar-server-version.jpg" alt="Photo of the top left of a real HamClock with the server ohb.hamclock.app and version V4.33 marked" loading="lazy"><figcaption>Close-up: server and version in the info bar. Photo: ON4RF.</figcaption></figure>
 
 All four good? Then your clock works. Something not good? Go to [9.8](#hc-9-8).
 
@@ -1409,7 +1480,7 @@ A ready-made box comes with someone else's settings. These are the ones to check
 
 Then set up a layout you understand. The beginner layout in [7.2](#hc-7-2) is a good start.
 
-On my own clock the server was already `ohb.hamclock.app` with version 4.33. The only thing to fix was a typo in the callsign.
+On my own clock the server was already `ohb.hamclock.app` with version 4.33, and my callsign and locator were set. The first time it had internet, it updated itself to 4.34. So in practice I only had to set up Wi-Fi and my favourite layout ([11.0](#hc-11-0)).
 
 <h3 id="hc-9-8">9.8 If something goes wrong the first time</h3>
 
@@ -1418,11 +1489,19 @@ On my own clock the server was already `ohb.hamclock.app` with version 4.33. The
 | The screen stays black, "No signal" | Wrong input on the screen, or HDMI loose | Press Source or Input on the screen until you find the right HDMI; push both plugs in firmly |
 | No light on the box at all | No power | Check the socket and the plug of the power supply on the box |
 | Picture too small, cut off or blurry | The box started before the screen was on | Shut down cleanly ([9.9](#hc-9-9)), switch the screen on first, then give the box power |
-| Big question mark next to the clock | No internet | Route A: is the cable clicked in at both ends, do the lights on the port blink? Route B: redo 9.5 |
+| Big question mark next to the clock, or 00:00 on 1 January 1970 | No internet | Route A: is the cable clicked in at both ends, do the lights on the port blink? Route B: redo 9.5 |
+| "DX Cluster error ... Connection failed" and "No VOACAP data" | No internet (same cause) | As above; the messages disappear by themselves once the internet works |
+| Wi-Fi worked, but after a restart it is gone again | The connection is not set to connect automatically | Do part 2 of the Wi-Fi step plan in [9.5](#hc-9-5) |
+| The network menu only shows "Ethernet" and "VPN", no Wi-Fi at all | Wi-Fi is switched off, or the box no longer sees its Wi-Fi stick | Right-click the network icon and tick **Enable Wi-Fi**. If that option is missing, see the next line |
+| The light on the USB Wi-Fi stick is off | The stick is loose or gets no power | Pull it out, wait 5 seconds, put it firmly in another USB port directly on the box. Still dark? Shut Down, unplug the power for 10 seconds, plug in again. Try with only the mouse and the stick connected |
+| After a restart you see the desktop instead of HamClock | Automatic start was switched off by Exit HamClock | Applications, Hamradio, HamClock, then **Done** in the HamClock Setup window ([9.5](#hc-9-5)) |
+| "Performing remote update" with a progress bar | The clock updates itself | Wait; do not touch power or network. It restarts by itself |
 | The network icon shows no networks | Wi-Fi is switched off, or the box has no Wi-Fi | Right-click the network icon and check that Wi-Fi is enabled; otherwise use a cable |
 | Old server address in the info bar | A box set up before 2026 | Switch to a new backend ([section 13](#hc-13)) |
 | Version number in red | An update is available | Click the red version number and confirm; the clock updates and restarts |
 | Mouse does nothing | USB plug loose, or wireless mouse without its receiver | Plug in again, try another USB port |
+
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-wifi-gone.jpg" alt="Network menu with only Ethernet Network disconnected and VPN Connections, the Wi-Fi part is missing" loading="lazy"><figcaption>What I saw when my Wi-Fi stick had come loose: the whole Wi-Fi part of the network menu was gone. Re-seating the stick and a full restart fixed it.</figcaption></figure>
 
 Not in this list? See the full troubleshooting table in [section 15](#hc-15).
 
@@ -1593,7 +1672,134 @@ Per weekday you set when the screen goes on and off (or dims). Click just above 
 
 <h2 id="hc-11">11. Daily use</h2>
 
-In daily use you mainly do four things: choose a DX, keep an eye on the time, look at the clock from elsewhere, and update and shut it down properly.
+In daily use you mainly do four things: choose a DX, keep an eye on the time, look at the clock from elsewhere, and update and shut it down properly. But first: a layout that works for you.
+
+<!-- HAMCLOCK 2026-12-11: new section "My daily dashboard" based on my own clock. Revert: delete up to the next h3 "11.1". -->
+<h3 id="hc-11-0">My daily dashboard, pane by pane</h3>
+
+<div class="dm-box" markdown="1">
+<p class="dm-box-label">In short</p>
+A ready-made clock comes with a layout someone else chose. After a morning of trying, this is the layout I settled on for my own station: 25 W, a wire antenna in the city, FT8 and SSB, and WWFF hunting and activating. It answers the four questions I have before I switch on the radio: who is on the air, which bands are open from here, what does the forecast say, and is the sun behaving?
+</div>
+
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-layout.jpg" alt="My HamClock layout: callsign and UTC clock, On The Air pane with WWFF and POTA spots, Live Spots of JO21 with counts per band, HF Bands with Good Fair Poor, space weather column SSN 66 SFI 119 Kp 0.7 DRAP 2, DX Cluster on the left and a terrain world map with spot lines" loading="lazy"><figcaption>My daily layout on 11 December 2026 at 11:48 UTC. Every number on this screen is explained below.</figcaption></figure>
+
+#### The layout at a glance
+
+| Place | What I put there | The question it answers |
+|---|---|---|
+| Top left | Callsign, UTC clock, info bar | Is the clock healthy (time, server, version)? |
+| Data pane 1 | **On The Air** (WWFF and POTA) | Who is activating a park or reserve right now? |
+| Data pane 2 | **Live Spots** of my grid square | Which bands are really open from my area, now? |
+| Data pane 3 | **HF Bands**, rotating with **VOACAP** | What does the forecast say, in general and towards my target? |
+| Side pane | **SSN, SFI, Kp, DRAP** | Is the sun helping or disturbing? |
+| Left column | **DX Cluster**, filtered to my bands | Who is being heard on the bands I use? |
+| Map | **Terrain**, Night on, few lines | Where are the spots, where is the grey line? |
+
+#### Reading my screen: what every number means
+
+Take the photo above, 11:48 UTC on a Friday in December.
+
+**The space weather column (top right).**
+
+| Number | On my screen | Meaning |
+|---|---|---|
+| SSN | 66 | Sunspot number. More spots, more ionisation, higher bands open. 66 is moderate |
+| SFI | 119 | Solar flux index. Above about 100 the higher bands (15 to 10 m) get a chance by day; 119 is decent |
+| Kp | 0.7 | Geomagnetic activity, 0 to 9. Below 3 is quiet: paths over the pole work too. 0.7 is very quiet |
+| DRAP | 2 | The highest frequency (MHz) absorbed somewhere on the daylight side. Low means no solar flare is spoiling the bands |
+
+Together: a quiet, decent day. Nothing to worry about, so the choice of band depends on the time of day. See [section 8](#hc-8) for the background.
+
+**HF Bands (pane 3).** Good on 80-40 and 30-20, Fair on 17-15, Poor on 12-10, for day (sun) and night (moon). Under it: MUF "NoRpt" (no measurement available) and Noise S0-S1 (quiet). Remember this is a general forecast for the whole world, from HamQSL.com.
+
+**Live Spots (pane 2).** "of JO21 - PSK 15 mins" means: how often stations in my grid square JO21 were heard via PSKReporter (FT8 and other digital modes) in the last 15 minutes, per band. On my screen: 40 m 554, 20 m 494, 17 m 443, 12 m 172, 15 m 144, 10 m 85, 30 m 61, 80 m 0.
+
+<div class="dm-box dm-mean" markdown="1">
+<p class="dm-box-label">What it means: measurement beats forecast</p>
+HF Bands said 17-15 was only Fair and 12-10 Poor. Live Spots showed 443 spots on 17 m and 172 on 12 m from my own grid square in a quarter of an hour. So those bands were clearly open from Belgium at that moment, better than the world-wide forecast. And 80 m with 0 spots at noon is exactly what you expect: by day the D layer swallows it. **When forecast and measurement disagree, believe the measurement.** It is the five-check method of [12.0](#hc-12-0) in practice.
+</div>
+
+**On The Air (pane 1).** Each line: frequency in kHz (coloured per band), the activator's callsign, the reference (for example ON-01464 for a Belgian WWFF reserve, GB-3388 for a British one) and a short region code. On my screen, ON3EM was activating ON-01464 on 7197 kHz: a Belgian reserve, 40 m, perfect to hunt from home.
+
+**DX Cluster (left).** Frequency (coloured per band), callsign and age of the spot. The server name in green means connected. **CLR** clears the list, **FLT** means a filter is active, and the small number with an arrow tells you how many more spots are above or below. A small letter after a call marks a special activity, for example **P** for a park activation. At the bottom, a line such as `WCY K1 A9 SFI119 R58` is a space weather report sent by the cluster itself: K index 1, A index 9, solar flux 119, sunspot number 58. It differs a bit from the SSN in the side pane because it comes from another source and moment.
+
+**The map.** Lines run from Europe to Australia (VK), Japan (JA) and North America: those are the paths that worked in the last minutes. Move the mouse over a line or a label: at the top left of the map a small table shows who, which mode, which frequency, how far and in which direction.
+
+#### Setting it up, step by step
+
+<div class="dm-box dm-steps" markdown="1">
+<p class="dm-box-label">Step plan: pane 1, On The Air with only WWFF and POTA</p>
+1. Click the top left corner of the first data pane, open the group **DX & Contest**, tick **ONTA**, click **Ok**.
+2. Under the title "On The Air", click **All ▾**.
+3. Tick only **WWFF** (and **POTA** if you hunt parks too).
+4. Set the maximum age to about **30 minutes**, so old spots disappear.
+5. Click **Ok**.
+</div>
+
+<div class="dm-box dm-steps" markdown="1">
+<p class="dm-box-label">Step plan: pane 2, Live Spots of your own grid</p>
+1. Click the top left corner of the second data pane, group **DX & Contest**, tick **Live Spots**, click **Ok**.
+2. Click in the **middle** of the pane to open its own menu.
+3. Choose **PSK** (PSKReporter) and spots of your **grid square**, not of your callsign. Then you see what is open from your area even when you do not transmit.
+4. Set the age to **5 or 15 minutes**. 5 gives a sharper picture of "now" and fewer lines on the map.
+5. Choose which bands are drawn on the map. Fewer bands, calmer map.
+6. Click **Ok**.
+</div>
+
+<div class="dm-box dm-steps" markdown="1">
+<p class="dm-box-label">Step plan: pane 3, HF Bands and VOACAP taking turns</p>
+1. Click the top left corner of the third data pane, group **DX & Contest**, tick both **HF Bands** and **VOACAP**, click **Ok**. The pane now alternates between the two.
+2. Wait until VOACAP is shown. At the bottom it says something like `100W,CW,TOA>3,SP`. Those are the assumptions: 100 W in CW.
+3. Click **100W** and choose your real power, for me **25W**.
+4. Click **CW** and choose **SSB** (or the mode you use most).
+5. Click a target on the map, for example the US east coast. VOACAP now calculates towards that place.
+</div>
+
+<div class="dm-box dm-warn" markdown="1">
+<p class="dm-box-label">Watch out: VOACAP starts at 100 W</p>
+The default assumption is 100 W in CW. With 25 W in SSB the real chances are much lower, so the green cells are too optimistic until you change it. It is the first thing I would change on any clock.
+</div>
+
+<div class="dm-box dm-steps" markdown="1">
+<p class="dm-box-label">Step plan: filter the DX Cluster to your own bands</p>
+1. Click the server name in the cluster pane (for me `dxspider.co.uk:7300`). The watch list window opens.
+2. Click **in** the empty text field, so a cursor appears.
+3. Type your bands, for example `40-10M` (40 up to and including 10 m). More examples in [17.1](#hc-17).
+4. Choose **Only**: show only what matches the list.
+5. Check that there is no red **Err** next to the field. If there is, the notation is wrong: clear it and try `40M` to test.
+6. Click **Ok**. **FLT** now appears in the cluster pane: the filter is active.
+</div>
+
+<div class="dm-box dm-warn" markdown="1">
+<p class="dm-box-label">Only with an empty field does not work</p>
+"Only" with nothing typed means "show only... nothing". You get an empty list or an error. Always type something, or set the list to Off to see all spots again.
+</div>
+
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-filtered.jpg" alt="My HamClock after filtering: the DX Cluster with FLT showing only spots between 40 and 10 m, On The Air with ON3EM on ON-01464, Live Spots, HF Bands and the space weather column" loading="lazy"><figcaption>After filtering: FLT in the cluster pane, only my bands in the list. In On The Air, ON3EM activating the Belgian reserve ON-01464 on 40 m.</figcaption></figure>
+
+<div class="dm-box dm-steps" markdown="1">
+<p class="dm-box-label">Step plan: a calmer map with fewer lines</p>
+Most lines come from Live Spots: hundreds of FT8 reports in 15 minutes, each a line.
+
+1. In the Live Spots menu (click in the middle of the pane), draw fewer bands on the map and shorten the age to 5 minutes.
+2. If your version offers it, show only the farthest spot per band instead of all of them.
+3. Open the map menu (click the style name at the top left of the map, for example **Terrain**) and switch **Night** on: the grey line becomes visible.
+4. On setup page 5, set **Spot labels** to **Prefix** and **Min label dist** to **1000** km, so labels do not pile up over Europe.
+</div>
+
+#### A trap I fell into: the grey map
+
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-rel-map.jpg" alt="HamClock with the map in grey shades and a scale % Reliability from 20 to 100 at the bottom; the map button reads 80m/REL" loading="lazy"><figcaption>Suddenly a grey map with "% Reliability" at the bottom and the button "80m/REL". I had clicked the 80 m row in the VOACAP pane.</figcaption></figure>
+
+If you click the left half of a band row in the VOACAP pane, the map changes into a **reliability map** for that band: for every place on earth, the chance that a contact from your station works on that band right now. On 80 m at noon that chance is low almost everywhere, so the map is mostly grey. Useful, once you know what it is. To get your normal map back, click the button at the top left of the map (**80m/REL**) and choose **Terrain**, or click the same VOACAP row again.
+
+#### Save it and lock it
+
+1. Click the padlock, choose **Configurations**, type a name such as **daily** and save.
+2. Make variants when you need them, for example **contest** with the Contests pane instead of On The Air, and save that too.
+3. Click the padlock and choose **Lock screen**, so a stray click does not change anything.
+
 
 ### 11.1 Two habits that save you trouble
 
@@ -1638,7 +1844,7 @@ Radio amateurs worldwide use **UTC** (Coordinated Universal Time) in their logs,
 
 <div class="dm-box dm-warn" markdown="1">
 <p class="dm-box-label">Watch out at the change to summer or winter time</p>
-In his original manual Elwood wrote that HamClock does not switch daylight saving time by itself. I have not been able to confirm whether that changed in 4.33. So check at the end of March and the end of October whether the local time in the DE pane is still right, and adjust the time zone if needed. UTC itself never changes.
+In his original manual Elwood wrote that HamClock does not switch daylight saving time by itself. I have not been able to confirm whether that changed in 4.33 or 4.34. So check at the end of March and the end of October whether the local time in the DE pane is still right, and adjust the time zone if needed. UTC itself never changes.
 </div>
 
 <h3 id="hc-11-5">11.5 Stopwatch, countdown, alarm and Big Clock</h3>
@@ -1672,6 +1878,19 @@ When the alarm goes off, it shows on the main screen; click to stop it. After 60
 
 Watching from outside your home requires port forwarding in your router. Preferably use port 8082 (view only) for that, so nobody else can control your clock. Note: the hamclock.com site mentions port 8080 for live.html; the official manual says 8081 (8080 is for the REST commands and the dashboard). On my type of setup, 8081 is the one to use.
 
+<div class="dm-box dm-steps" markdown="1">
+<p class="dm-box-label">Step plan: give your clock a fixed address</p>
+Your router hands out addresses. After a router restart, the clock can get another one and your bookmark stops working. To prevent that:
+
+1. Open the web page of your router in a browser (the GW address from the start-up screen, for example `http://192.168.128.1`, or the address on the sticker of the router) and log in.
+2. Look for a list of connected devices, often under **Network**, **LAN** or **DHCP**.
+3. Find the clock: the device with the local IP shown on the start-up screen.
+4. Choose an option such as **DHCP reservation**, **Static lease** or **Always use this IP address**, and save.
+5. From now on the clock always gets the same address. Bookmark `http://that-address:8081/live.html` on your laptop.
+
+The names differ per router brand; when in doubt, search for "DHCP reservation" plus the name of your router.
+</div>
+
 For full control of the device itself (also when HamClock is not running) you use remote desktop software. The official manual mentions VNC and NoMachine.
 
 ### 11.7 Updating
@@ -1691,6 +1910,54 @@ For full control of the device itself (also when HamClock is not running) you us
 | Restart the whole device | Reboot computer |
 | Switch off | Shutdown computer, only then remove the power |
 | Go to the desktop (to install something) | Exit HamClock, only on the device itself |
+
+
+<!-- HAMCLOCK 2026-12-11: new sections 11.9 daily routine and 11.10 tips and tricks. -->
+<h3 id="hc-11-9">11.9 A daily routine with HamClock</h3>
+
+You do not need to study the clock. A glance at the right moment is enough.
+
+| Moment | Look at | What you decide |
+|---|---|---|
+| Morning, walking past the shack (10 seconds) | Kp, SFI, DRAP in the side pane | Quiet day or disturbed day? |
+| Before you switch on the radio (2 minutes) | Live Spots, HF Bands, VOACAP, DX Cluster | Which band to try first ([12.0](#hc-12-0)) |
+| While operating | DX Cluster, the map, the DX pane | Click a spot: the clock gives you bearing, distance and the local time there |
+| Lunchtime, from the office | `http://IP:8082/live.html` on your laptop or phone | Is something rare on the air? |
+| Late afternoon and evening | Map with Night on | 40 and 80 m along the grey line ([12.3](#hc-12-3)) |
+| Friday evening | Contests pane | Which contest fills the bands this weekend, which one to join |
+| When you go out activating | On The Air, Live Spots | Who else is active, which band carries from Belgium |
+
+<h3 id="hc-11-10">11.10 Tips and tricks</h3>
+
+**Reading**
+- **Hover before you click.** Move the mouse over a spot, a line or a label: the small table at the top left of the map tells you who, which mode, which frequency, how far and in which direction.
+- **Believe the measurement.** Live Spots and the cluster show what is happening. HF Bands and VOACAP are forecasts.
+- **Digital open is not SSB open.** Many FT8 spots mean the path is open, but FT8 works with much weaker signals. With 25 W in SSB, take it as a direction, not a promise.
+- **A sudden quiet band by day?** Look at X-Ray and DRAP before you blame your antenna ([12.8](#hc-12-8)).
+
+**Setting up**
+- **First change in VOACAP:** your real power and mode. The default 100 W CW makes everything look too good.
+- **Save before you experiment:** padlock, Configurations. One click brings your layout back.
+- **Two layouts are enough for most people:** daily and contest.
+- **Alt+F11** leaves full screen mode when you are on the box itself (Fn+Alt+F9 on mini keyboards), as the HamClock Setup window says.
+
+**Network and remote use**
+- **Give the clock a fixed address in your router.** Then `http://192.168.x.x:8081/live.html` always works ([11.6](#hc-11-6)).
+- **Bookmark port 8082** on a tablet or second screen: a view-only copy that nobody can change by accident.
+- **Never Exit HamClock from the browser.** Only on the box itself.
+- **Do not show your public IP.** Setup page 5, Show public IP: No. Also blur it, and the MAC address and serial number on the start-up screen, before you post a photo.
+
+**Hardware**
+- **Leave the Wi-Fi stick alone.** On my box Wi-Fi comes from a small USB stick; when it came loose, the whole Wi-Fi part of the network menu disappeared.
+- **A network cable is the calm option.** If your box has a network port and your router is near, use it.
+- **Shut down properly.** Padlock, Shutdown computer, wait until the screen is black, then remove the power.
+- **Keep an eye on the info bar.** It alternates between uptime, disk use and CPU temperature. My box sits at 22 % disk and around 58 °C: fine.
+
+**Housekeeping**
+- **The red envelope** next to the version number is a message from the backend team. Click it to read it.
+- **Updates come by themselves.** If you see "Performing remote update", let it finish.
+- **Twice a year,** at the change to summer and winter time, check the local time in the DE pane ([11.4](#hc-11-4)).
+
 
 <h2 id="hc-12">12. How to use it in practice</h2>
 
@@ -1737,6 +2004,8 @@ A HamClock gives you two kinds of information: **predictions** (HF Bands, VOACAP
 4. **Towards your target.** Click the place you want to reach on the map. In the VOACAP pane, check the row of the band you picked: green now, or green in an hour? Set power and mode at the bottom of the pane to what you really use (for example 25W SSB) so the colours are realistic.
 5. **Who is there?** Look at the DX Cluster. Stations from your target region spotted on that band confirm it. Click a spot: it becomes your DX and the DX pane shows the bearing for your antenna.
 </div>
+
+A worked example with a real screen, where the measurement clearly beat the forecast, is in [My daily dashboard](#hc-11-0).
 
 If steps 2 to 5 all point to the same band, switch the radio to that band and **listen first**. If you hear the stations from the spots, the band is open for you too. If you hear nothing, your antenna or local noise may be the limit, not the band.
 
@@ -2127,7 +2396,9 @@ Most problems have one of three causes: the clock talks to the wrong server, the
 | What you see | Probable cause | What to do |
 |---|---|---|
 | The screen freezes, data is not refreshed | The clock still points to the old Clear Sky Institute server | Switch to OHB or hamclock.com ([section 13](#hc-13)) |
-| A large question mark next to the clock | The clock does not know the time, usually no internet | Check network cable and router; on setup page 1 set NTP to Built-in |
+| A large question mark next to the clock, or 00:00 on 1 January 1970 | The clock does not know the time, usually no internet | Check network cable, Wi-Fi and router ([9.5](#hc-9-5), [9.8](#hc-9-8)); if the internet works, set NTP to Built-in on setup page 1 |
+| Wi-Fi gone after a restart, or Wi-Fi missing from the network menu | Connection not automatic, Wi-Fi switched off, or the USB Wi-Fi stick is loose | See [9.8](#hc-9-8) |
+| The desktop appears instead of the clock | Automatic start switched off after Exit HamClock | Applications, Hamradio, HamClock, then Done ([9.5](#hc-9-5)) |
 | The clock runs for days and then falls back to the desktop | The memory card is full of log files | Check free space with `df -h`, remove old logs; use a good SD card |
 | The local time in the DE pane is wrong | Summer or winter time, or wrong time zone | Adjust the time zone in the DE pane ([11.4](#hc-11-4)) |
 | The UTC button blinks red with OFF | The time has been shifted | Click the red button |
