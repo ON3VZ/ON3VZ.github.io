@@ -646,5 +646,18 @@
     "mode": "SSB",
     "freq": "14.256",
     "rst": "59"
+  },
+  {
+    "id": "eh5td-2026-12-11",
+    "image": "/assets/images/qsl/eh5td-2026-12-11.jpg",
+    "fromCall": "EH5TD",
+    "fromName": "Special Event Station",
+    "country": "Spain",
+    "continent": "Europe",
+    "date": "2026-12-11",
+    "time": "15:10z",
+    "band": "20m",
+    "mode": "SSB",
+    "rst": "59"
   }
 ]
