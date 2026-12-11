@@ -633,5 +633,18 @@
     "mode": "CW",
     "freq": "21.012",
     "rst": "599"
+  },
+  {
+    "id": "it9cml-2026-12-11",
+    "image": "/assets/images/qsl/it9cml-2026-12-11.jpg",
+    "fromCall": "IT9CML",
+    "country": "Italy",
+    "continent": "Europe",
+    "date": "2026-12-11",
+    "time": "15:08z",
+    "band": "20m",
+    "mode": "SSB",
+    "freq": "14.256",
+    "rst": "59"
   }
 ]
