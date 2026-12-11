@@ -591,5 +591,47 @@
     "mode": "FT8",
     "freq": "7.075",
     "rst": "+00"
+  },
+  {
+    "id": "pd26santa-2026-12-11",
+    "image": "/assets/images/qsl/pd26santa-2026-12-11.jpg",
+    "fromCall": "PD26SANTA",
+    "fromName": "John",
+    "qth": "Vogelwaarde, Zeeland",
+    "country": "Netherlands",
+    "continent": "Europe",
+    "date": "2026-12-11",
+    "time": "11:13z",
+    "band": "40m",
+    "mode": "SSB",
+    "rst": "59"
+  },
+  {
+    "id": "en35uarl-2026-12-11",
+    "image": "/assets/images/qsl/en35uarl-2026-12-11.jpg",
+    "fromCall": "EN35UARL",
+    "fromName": "Special Event Station",
+    "country": "Ukraine",
+    "continent": "Europe",
+    "date": "2026-12-11",
+    "time": "11:18z",
+    "band": "20m",
+    "mode": "SSB",
+    "freq": "14.245",
+    "rst": "59"
+  },
+  {
+    "id": "em35uarl-2026-12-07",
+    "image": "/assets/images/qsl/em35uarl-2026-12-07.jpg",
+    "fromCall": "EM35UARL",
+    "fromName": "Special Event Station",
+    "country": "Ukraine",
+    "continent": "Europe",
+    "date": "2026-12-07",
+    "time": "11:56z",
+    "band": "15m",
+    "mode": "CW",
+    "freq": "21.012",
+    "rst": "599"
   }
 ]
