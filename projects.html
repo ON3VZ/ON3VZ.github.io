@@ -24,386 +24,151 @@ extra_css:
 <section class="proj-section">
   <div class="container">
 
-    <!-- ── PROJECT 1: FoxWave ARDF ── -->
-    <article class="proj-card" data-index="01">
-      <div class="proj-card__index">01</div>
+    <!-- CALLPEEK 2026-12-12: project card 10. Manual removal block: delete this whole <article> and set the hero badge back to 9 to remove the card. -->
+    <article class="proj-card" data-index="10">
+      <div class="proj-card__index">10</div>
       <div class="proj-card__body">
         <div class="proj-card__meta">
-          <span class="proj-tag proj-tag--green">ARDF</span>
-          <span class="proj-tag proj-tag--cyan">Direction Finding</span>
-          <span class="proj-tag proj-tag--amber">WLD Club</span>
+          <span class="proj-tag proj-tag--green">N1MM Logger+</span>
+          <span class="proj-tag proj-tag--cyan">QRZ.com Lookup</span>
+          <span class="proj-tag proj-tag--amber">Windows · v0.3.0 Test</span>
         </div>
-        <h2 class="proj-card__title">WLD FoxWave ARDF</h2>
-        <p class="proj-card__desc">A virtual fox hunt simulator for the WLD amateur radio club. Train direction-finding skills from your browser — no receiver required. Set up virtual transmitters, practice bearing estimation, and sharpen your ARDF technique before heading into the field.</p>
+        <h2 class="proj-card__title">CallPeek</h2>
+        <p class="proj-card__desc"><strong>Who am I working? At a glance, next to N1MM Logger+.</strong> CallPeek listens to N1MM Logger+ and looks up every call at QRZ.com as soon as you press Space. You see the first name, country with flag, town, the real distance and heading from your own location and the local time at the other end. Free, secure, with automatic updates, in English and Dutch. In development: version 0.3.0 is a test release, 1.0.0 is planned for the special event OR80WLD in May 2027.</p>
         <div class="proj-card__links">
-          <a href="https://on3vz.github.io/wld-foxhunt/" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Launch App
-          </a>
-          <a href="https://on3vz.github.io/2026/03/23/virtual-fox-hunt/" class="proj-btn proj-btn--ghost">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            Read Post
-          </a>
-        </div>
-      </div>
-      <div class="proj-card__visual proj-card__visual--ardf">
-        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
-          <!-- Grid -->
-          <defs>
-            <radialGradient id="foxglow" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#00ff88" stop-opacity="0.18"/>
-              <stop offset="100%" stop-color="#00ff88" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <rect width="220" height="160" fill="url(#foxglow)"/>
-          <!-- Compass circles -->
-          <circle cx="110" cy="80" r="65" fill="none" stroke="rgba(0,255,136,0.12)" stroke-width="1"/>
-          <circle cx="110" cy="80" r="45" fill="none" stroke="rgba(0,255,136,0.18)" stroke-width="1"/>
-          <circle cx="110" cy="80" r="25" fill="none" stroke="rgba(0,255,136,0.25)" stroke-width="1"/>
-          <!-- Cross hairs -->
-          <line x1="110" y1="10" x2="110" y2="150" stroke="rgba(0,255,136,0.1)" stroke-width="1"/>
-          <line x1="40" y1="80" x2="180" y2="80" stroke="rgba(0,255,136,0.1)" stroke-width="1"/>
-          <!-- Direction beam -->
-          <line x1="110" y1="80" x2="162" y2="32" stroke="#00ff88" stroke-width="2" opacity="0.9"/>
-          <polygon points="162,32 155,40 170,42" fill="#00ff88" opacity="0.9"/>
-          <!-- Fox transmitter -->
-          <circle cx="162" cy="32" r="5" fill="rgba(240,165,0,0.3)" stroke="#f0a500" stroke-width="1.5"/>
-          <circle cx="162" cy="32" r="2" fill="#f0a500"/>
-          <!-- Signal rings from fox -->
-          <circle cx="162" cy="32" r="10" fill="none" stroke="rgba(240,165,0,0.3)" stroke-width="1" class="proj-ring"/>
-          <circle cx="162" cy="32" r="18" fill="none" stroke="rgba(240,165,0,0.15)" stroke-width="1" class="proj-ring-2"/>
-          <!-- Hunter position -->
-          <circle cx="110" cy="80" r="5" fill="rgba(0,212,255,0.3)" stroke="#00d4ff" stroke-width="1.5"/>
-          <circle cx="110" cy="80" r="2" fill="#00d4ff"/>
-          <!-- N S E W labels -->
-          <text x="110" y="8" fill="rgba(0,255,136,0.5)" font-family="'Share Tech Mono',monospace" font-size="9" text-anchor="middle">N</text>
-          <text x="110" y="156" fill="rgba(0,255,136,0.5)" font-family="'Share Tech Mono',monospace" font-size="9" text-anchor="middle">S</text>
-          <text x="183" y="83" fill="rgba(0,255,136,0.5)" font-family="'Share Tech Mono',monospace" font-size="9" text-anchor="start">E</text>
-          <text x="35" y="83" fill="rgba(0,255,136,0.5)" font-family="'Share Tech Mono',monospace" font-size="9" text-anchor="end">W</text>
-          <!-- Label -->
-          <text x="12" y="150" fill="rgba(0,255,136,0.35)" font-family="'Share Tech Mono',monospace" font-size="8">FOX · 144.300 MHz</text>
-        </svg>
-      </div>
-    </article>
-
-    <!-- ── PROJECT 2: DOT & DASH ── -->
-    <article class="proj-card proj-card--reverse" data-index="02">
-      <div class="proj-card__index">02</div>
-      <div class="proj-card__body">
-        <div class="proj-card__meta">
-          <span class="proj-tag proj-tag--cyan">CW / Morse</span>
-          <span class="proj-tag proj-tag--green">Education</span>
-          <span class="proj-tag proj-tag--amber">Kids 7–15</span>
-        </div>
-        <h2 class="proj-card__title">DOT &amp; DASH 🕵️</h2>
-        <p class="proj-card__desc">A gamified morse code trainer for children aged 7 to 15, built on the scientifically validated Koch method. 130 levels, 4 play modes, no installation. Characters always play at 20 WPM — the brain learns to hear patterns, not count dots.</p>
-        <div class="proj-card__links">
-          <a href="https://on3vz.github.io/DOT_DASH/" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Launch App
-          </a>
-          <a href="https://on3vz.github.io/2026/04/21/dot-dash-morse-for-kids/" class="proj-btn proj-btn--ghost">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            Read Post
-          </a>
-        </div>
-      </div>
-      <div class="proj-card__visual proj-card__visual--morse">
-        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
-          <defs>
-            <radialGradient id="morseglow" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.15"/>
-              <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <rect width="220" height="160" fill="url(#morseglow)"/>
-          <!-- Morse waveform for "CW" -->
-          <!-- Row 1: K = -.- -->
-          <text x="12" y="22" fill="rgba(0,212,255,0.5)" font-family="'Share Tech Mono',monospace" font-size="8">K</text>
-          <rect x="28" y="12" width="22" height="14" rx="3" fill="rgba(0,212,255,0.7)"/>
-          <rect x="56" y="14" width="10" height="10" rx="2" fill="rgba(0,212,255,0.4)"/>
-          <rect x="72" y="12" width="22" height="14" rx="3" fill="rgba(0,212,255,0.7)"/>
-          <!-- Row 2: O = --- -->
-          <text x="12" y="48" fill="rgba(0,255,136,0.5)" font-family="'Share Tech Mono',monospace" font-size="8">O</text>
-          <rect x="28" y="38" width="22" height="14" rx="3" fill="rgba(0,255,136,0.7)"/>
-          <rect x="56" y="38" width="22" height="14" rx="3" fill="rgba(0,255,136,0.7)"/>
-          <rect x="84" y="38" width="22" height="14" rx="3" fill="rgba(0,255,136,0.7)"/>
-          <!-- Row 3: C = -.-. -->
-          <text x="12" y="74" fill="rgba(240,165,0,0.5)" font-family="'Share Tech Mono',monospace" font-size="8">C</text>
-          <rect x="28" y="64" width="22" height="14" rx="3" fill="rgba(240,165,0,0.7)"/>
-          <rect x="56" y="66" width="10" height="10" rx="2" fill="rgba(240,165,0,0.4)"/>
-          <rect x="72" y="64" width="22" height="14" rx="3" fill="rgba(240,165,0,0.7)"/>
-          <rect x="100" y="66" width="10" height="10" rx="2" fill="rgba(240,165,0,0.4)"/>
-          <!-- Row 4: H = .... -->
-          <text x="12" y="100" fill="rgba(255,68,102,0.5)" font-family="'Share Tech Mono',monospace" font-size="8">H</text>
-          <rect x="28" y="90" width="10" height="14" rx="2" fill="rgba(255,68,102,0.6)"/>
-          <rect x="44" y="90" width="10" height="14" rx="2" fill="rgba(255,68,102,0.6)"/>
-          <rect x="60" y="90" width="10" height="14" rx="2" fill="rgba(255,68,102,0.6)"/>
-          <rect x="76" y="90" width="10" height="14" rx="2" fill="rgba(255,68,102,0.6)"/>
-          <!-- Speed label -->
-          <text x="12" y="130" fill="rgba(0,212,255,0.7)" font-family="'Share Tech Mono',monospace" font-size="10" font-weight="bold">20 WPM</text>
-          <text x="12" y="145" fill="rgba(0,212,255,0.4)" font-family="'Share Tech Mono',monospace" font-size="8">Koch method · 130 levels</text>
-          <!-- Animated pulse dot -->
-          <circle cx="190" cy="80" r="8" fill="rgba(0,212,255,0.15)" stroke="rgba(0,212,255,0.6)" stroke-width="1.5" class="proj-pulse"/>
-          <circle cx="190" cy="80" r="3" fill="#00d4ff"/>
-        </svg>
-      </div>
-    </article>
-
-    <!-- ── PROJECT 3: dB & dBm ── -->
-    <article class="proj-card" data-index="03">
-      <div class="proj-card__index">03</div>
-      <div class="proj-card__body">
-        <div class="proj-card__meta">
-          <span class="proj-tag proj-tag--amber">RF Theory</span>
-          <span class="proj-tag proj-tag--green">Education</span>
-          <span class="proj-tag proj-tag--cyan">WLD Club</span>
-        </div>
-        <h2 class="proj-card__title">WLD ON6WL — dB &amp; dBm Cursus</h2>
-        <p class="proj-card__desc">An interactive course on decibels and dBm for radio amateurs — developed with the WLD club. Covers the full dB scale from first principles: ratios, power levels, antenna gain, feedline loss, and link budget calculations. All in one clean web app.</p>
-        <div class="proj-card__links">
-          <a href="https://on3vz.github.io/rf-db-dbm" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Launch App
-          </a>
-          <a href="https://on3vz.github.io/2026/06/01/decibels-for-radio-amateurs/" class="proj-btn proj-btn--ghost">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            Read Post
-          </a>
-        </div>
-      </div>
-      <div class="proj-card__visual proj-card__visual--db">
-        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
-          <defs>
-            <radialGradient id="dbglow" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#f0a500" stop-opacity="0.15"/>
-              <stop offset="100%" stop-color="#f0a500" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <rect width="220" height="160" fill="url(#dbglow)"/>
-          <!-- dB scale bar chart -->
-          <line x1="20" y1="20" x2="20" y2="130" stroke="rgba(240,165,0,0.3)" stroke-width="1"/>
-          <line x1="20" y1="130" x2="205" y2="130" stroke="rgba(240,165,0,0.3)" stroke-width="1"/>
-          <!-- Bars -->
-          <rect x="30"  y="110" width="18" height="20" rx="2" fill="rgba(240,165,0,0.3)" stroke="rgba(240,165,0,0.5)" stroke-width="1"/>
-          <rect x="55"  y="95"  width="18" height="35" rx="2" fill="rgba(240,165,0,0.4)" stroke="rgba(240,165,0,0.6)" stroke-width="1"/>
-          <rect x="80"  y="75"  width="18" height="55" rx="2" fill="rgba(240,165,0,0.55)" stroke="rgba(240,165,0,0.7)" stroke-width="1"/>
-          <rect x="105" y="50"  width="18" height="80" rx="2" fill="rgba(240,165,0,0.7)" stroke="rgba(240,165,0,0.9)" stroke-width="1"/>
-          <rect x="130" y="28"  width="18" height="102" rx="2" fill="#f0a500" stroke="#f0a500" stroke-width="1"/>
-          <rect x="155" y="45"  width="18" height="85" rx="2" fill="rgba(0,255,136,0.6)" stroke="#00ff88" stroke-width="1"/>
-          <rect x="180" y="65"  width="18" height="65" rx="2" fill="rgba(0,255,136,0.4)" stroke="rgba(0,255,136,0.6)" stroke-width="1"/>
-          <!-- Labels -->
-          <text x="30"  y="145" fill="rgba(240,165,0,0.5)" font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="middle">−20</text>
-          <text x="105" y="145" fill="rgba(240,165,0,0.7)" font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="middle">0</text>
-          <text x="139" y="145" fill="#f0a500"              font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="middle">+3</text>
-          <text x="189" y="145" fill="rgba(0,255,136,0.6)" font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="middle">+10</text>
-          <!-- dBm label -->
-          <text x="12" y="15" fill="rgba(240,165,0,0.7)" font-family="'Share Tech Mono',monospace" font-size="8">dBm</text>
-          <text x="110" y="15" fill="rgba(240,165,0,0.4)" font-family="'Share Tech Mono',monospace" font-size="7">+3 dB = ×2 power</text>
-        </svg>
-      </div>
-    </article>
-
-    <!-- ── PROJECT 4: Propagation Watch ── -->
-    <article class="proj-card proj-card--reverse" data-index="04">
-      <div class="proj-card__index">04</div>
-      <div class="proj-card__body">
-        <div class="proj-card__meta">
-          <span class="proj-tag proj-tag--green">Propagation</span>
-          <span class="proj-tag proj-tag--cyan">Live Data</span>
-          <span class="proj-tag proj-tag--amber">HF Planning</span>
-        </div>
-        <h2 class="proj-card__title">Propagation Watch</h2>
-        <p class="proj-card__desc">A propagation planner built for the shack, not the laboratory. Answers the one question every HF operator actually asks: <em>is it worth switching on the rig right now — and if not, when?</em> Live solar indices, band-by-band outlook, all in one page.</p>
-        <div class="proj-card__links">
-          <a href="https://on3vz.github.io/PropagationWatch" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Launch App
-          </a>
-          <a href="https://on3vz.github.io/2026/05/04/propagation-terms-for-beginners/" class="proj-btn proj-btn--ghost">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            Read Post
-          </a>
-        </div>
-      </div>
-      <div class="proj-card__visual proj-card__visual--prop">
-        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
-          <defs>
-            <radialGradient id="propglow" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#00ff88" stop-opacity="0.12"/>
-              <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <rect width="220" height="160" fill="url(#propglow)"/>
-          <!-- Earth arc -->
-          <path d="M 20 140 Q 110 20 200 140" fill="none" stroke="rgba(0,212,255,0.25)" stroke-width="1.5"/>
-          <!-- Ionosphere arc -->
-          <path d="M 10 110 Q 110 -10 210 110" fill="none" stroke="rgba(0,255,136,0.2)" stroke-width="1" stroke-dasharray="4 3"/>
-          <!-- Skip hop -->
-          <path d="M 35 132 Q 75 55 110 130" fill="none" stroke="#00ff88" stroke-width="2" opacity="0.8"/>
-          <path d="M 110 130 Q 148 58 185 128" fill="none" stroke="#00ff88" stroke-width="2" opacity="0.6"/>
-          <!-- Bounce point on ionosphere -->
-          <circle cx="110" cy="68" r="4" fill="rgba(0,255,136,0.3)" stroke="#00ff88" stroke-width="1.5" class="proj-pulse"/>
-          <!-- TX station -->
-          <rect x="28" y="126" width="12" height="10" rx="1" fill="rgba(0,212,255,0.4)" stroke="#00d4ff" stroke-width="1"/>
-          <line x1="34" y1="126" x2="34" y2="115" stroke="#00d4ff" stroke-width="1.5"/>
-          <!-- RX station -->
-          <rect x="178" y="123" width="12" height="10" rx="1" fill="rgba(0,212,255,0.3)" stroke="#00d4ff" stroke-width="1"/>
-          <line x1="184" y1="123" x2="184" y2="112" stroke="#00d4ff" stroke-width="1.5"/>
-          <!-- Labels -->
-          <text x="22" y="148" fill="rgba(0,212,255,0.6)" font-family="'Share Tech Mono',monospace" font-size="7">TX</text>
-          <text x="176" y="148" fill="rgba(0,212,255,0.6)" font-family="'Share Tech Mono',monospace" font-size="7">RX</text>
-          <text x="98" y="63" fill="rgba(0,255,136,0.6)" font-family="'Share Tech Mono',monospace" font-size="7">F2</text>
-          <!-- SFI label -->
-          <text x="12" y="15" fill="rgba(0,255,136,0.7)" font-family="'Share Tech Mono',monospace" font-size="8">SFI · A · K · Bz</text>
-        </svg>
-      </div>
-    </article>
-
-    <!-- ── PROJECT 5: HF Band Scout ── -->
-    <article class="proj-card proj-card--reverse" data-index="05">
-      <div class="proj-card__index">05</div>
-      <div class="proj-card__body">
-        <div class="proj-card__meta">
-          <span class="proj-tag proj-tag--green">Propagation</span>
-          <span class="proj-tag proj-tag--cyan">Live Data</span>
-          <span class="proj-tag proj-tag--amber">HF Planning</span>
-        </div>
-        <h2 class="proj-card__title">HF Band Scout</h2>
-        <p class="proj-card__desc">An interactive world map that shows where you can make contact right now, on which band, and with which radio settings — based on your licence class, power, mode, and live space weather data from NOAA and WSPR. Built as a PWA: no installation, no account, works offline.</p>
-        <div class="proj-card__links">
-          <a href="https://on3vz.github.io/BandScout" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Launch App
-          </a>
-          <a href="https://on3vz.github.io/2026/06/11/hf-band-scout/" class="proj-btn proj-btn--ghost">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            Read Post
-          </a>
-        </div>
-      </div>
-      <div class="proj-card__visual proj-card__visual--scout">
-        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
-          <defs>
-            <radialGradient id="scoutglow" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#00ff88" stop-opacity="0.14"/>
-              <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <rect width="220" height="160" fill="url(#scoutglow)"/>
-          <!-- World map outline (simplified continents) -->
-          <!-- Europe -->
-          <path d="M 100 48 L 108 44 L 116 46 L 120 52 L 114 58 L 106 56 Z" fill="rgba(0,255,136,0.20)" stroke="rgba(0,255,136,0.50)" stroke-width="0.8"/>
-          <!-- North America -->
-          <path d="M 32 42 L 56 38 L 68 44 L 70 60 L 58 70 L 40 68 L 28 58 Z" fill="rgba(0,255,136,0.15)" stroke="rgba(0,255,136,0.40)" stroke-width="0.8"/>
-          <!-- South America -->
-          <path d="M 52 80 L 66 76 L 72 90 L 68 110 L 56 114 L 46 102 L 48 86 Z" fill="rgba(0,212,255,0.15)" stroke="rgba(0,212,255,0.35)" stroke-width="0.8"/>
-          <!-- Africa -->
-          <path d="M 104 68 L 118 64 L 128 74 L 126 100 L 114 108 L 102 96 L 100 78 Z" fill="rgba(0,212,255,0.15)" stroke="rgba(0,212,255,0.35)" stroke-width="0.8"/>
-          <!-- Asia -->
-          <path d="M 124 38 L 160 34 L 176 44 L 178 60 L 158 66 L 132 62 L 120 52 Z" fill="rgba(0,255,136,0.15)" stroke="rgba(0,255,136,0.40)" stroke-width="0.8"/>
-          <!-- Australia -->
-          <path d="M 162 90 L 186 86 L 196 96 L 190 108 L 168 112 L 156 102 Z" fill="rgba(240,165,0,0.15)" stroke="rgba(240,165,0,0.40)" stroke-width="0.8"/>
-          <!-- QTH marker (Belgium) -->
-          <circle cx="108" cy="50" r="4" fill="rgba(0,255,136,0.3)" stroke="#00ff88" stroke-width="1.5" class="proj-pulse"/>
-          <circle cx="108" cy="50" r="2" fill="#00ff88"/>
-          <!-- Propagation arcs from QTH to various regions -->
-          <path d="M 108 50 Q 80 20 50 52" fill="none" stroke="#00ff88" stroke-width="1.5" opacity="0.7" stroke-dasharray="3 2"/>
-          <path d="M 108 50 Q 140 15 168 44" fill="none" stroke="#00ff88" stroke-width="1.5" opacity="0.6" stroke-dasharray="3 2"/>
-          <path d="M 108 50 Q 115 80 118 86" fill="none" stroke="rgba(240,165,0,0.7)" stroke-width="1.2" opacity="0.6" stroke-dasharray="3 2"/>
-          <path d="M 108 50 Q 100 90 60 80" fill="none" stroke="rgba(0,212,255,0.7)" stroke-width="1.2" opacity="0.5" stroke-dasharray="3 2"/>
-          <!-- Score badge on North America (green) -->
-          <rect x="38" y="55" width="22" height="12" rx="3" fill="rgba(0,255,136,0.3)" stroke="#00ff88" stroke-width="1"/>
-          <text x="49" y="64" fill="#00ff88" font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="middle" font-weight="bold">82%</text>
-          <!-- Score badge on Africa (orange) -->
-          <rect x="103" y="93" width="22" height="12" rx="3" fill="rgba(240,165,0,0.3)" stroke="#f0a500" stroke-width="1"/>
-          <text x="114" y="102" fill="#f0a500" font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="middle" font-weight="bold">41%</text>
-          <!-- Active band label -->
-          <text x="12" y="148" fill="rgba(0,255,136,0.65)" font-family="'Share Tech Mono',monospace" font-size="8">20m · SFI 142 · Kp 1</text>
-          <!-- WSPR dot -->
-          <circle cx="188" cy="144" r="3" fill="rgba(0,212,255,0.5)" stroke="#00d4ff" stroke-width="1"/>
-          <text x="196" y="148" fill="rgba(0,212,255,0.5)" font-family="'Share Tech Mono',monospace" font-size="7">WSPR</text>
-        </svg>
-      </div>
-    </article>
-
-    <!-- ── PROJECT 6: N1MM Field Day Tracker ── -->
-    <!-- Manual removal block: delete this whole <article> to remove the card. -->
-    <article class="proj-card" data-index="06">
-      <div class="proj-card__index">06</div>
-      <div class="proj-card__body">
-        <div class="proj-card__meta">
-          <span class="proj-tag proj-tag--green">Field Day</span>
-          <span class="proj-tag proj-tag--cyan">N1MM Logger+</span>
-          <span class="proj-tag proj-tag--amber">WLD Club</span>
-        </div>
-        <h2 class="proj-card__title">N1MM Field Day Tracker</h2>
-        <p class="proj-card__desc">The Excel sheet on the field day table, replaced by a live scoreboard. N1MM Logger+ broadcasts every logged QSO over UDP, and the tracker fills in a station-by-band matrix in real time. ADIF import as a safety net, manual overrides for paper QSOs, and a public read-only snapshot on GitHub Pages so everyone can follow along. Runs on Windows and Linux, fully offline, plain JSON storage.</p>
-        <div class="proj-card__links">
-          <a href="https://on3vz.github.io/n1mm-fieldday-tracker/" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
+          <a href="https://github.com/ON3VZ/CallPeek/releases" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Download
           </a>
-          <a href="https://on3vz.github.io/2026/07/23/n1mm-field-day-tracker/" class="proj-btn proj-btn--ghost">
+          <a href="https://on3vz.github.io/2026/12/12/callpeek-who-am-i-working-n1mm/" class="proj-btn proj-btn--ghost">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
             Read Post
           </a>
-          <a href="https://github.com/ON3VZ/n1mm-fieldday-tracker" class="proj-btn proj-btn--ghost" target="_blank" rel="noopener">
+          <a href="https://github.com/ON3VZ/CallPeek" class="proj-btn proj-btn--ghost" target="_blank" rel="noopener">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
             Source
           </a>
         </div>
       </div>
-      <div class="proj-card__visual proj-card__visual--fdt">
+      <div class="proj-card__visual proj-card__visual--callpeek">
+        <img src="/assets/images/callpeek/callpeek-on3vz.png" alt="The CallPeek window in the N1MM theme showing ON3VZ, Belgium, distance, beam heading and local time" loading="lazy" style="position:relative; z-index:1; display:block; width:100%; max-width:300px; height:auto; border-radius:8px; box-shadow:0 6px 20px rgba(0,0,0,.35);">
+      </div>
+    </article>
+
+    <!-- Manual removal block: delete this whole <article> and set the hero badge back to 8 to remove the card. -->
+    <article class="proj-card proj-card--reverse" data-index="09">
+      <div class="proj-card__index">09</div>
+      <div class="proj-card__body">
+        <div class="proj-card__meta">
+          <span class="proj-tag proj-tag--green">QSL Bureau</span>
+          <span class="proj-tag proj-tag--cyan">UBA Members</span>
+          <span class="proj-tag proj-tag--amber">100% Client-Side</span>
+        </div>
+        <h2 class="proj-card__title">UBA QSL Sorter</h2>
+        <p class="proj-card__desc">From a stack of cards to bureau-ready packets. Paste callsigns or drop a log (TXT, CSV, Excel, ADIF, Cabrillo) and get your QSL cards sorted into packets, in the order of the official UBA sorting list. The app warns you about countries without an IARU bureau and portable calls that need "via". It also includes the full sorting list as a searchable table. Available in English, Dutch and French. Nothing leaves your browser.</p>
+        <div class="proj-card__links">
+          <a href="https://on3vz.github.io/uba-qsl-sorter/" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Launch App
+          </a>
+          <a href="https://on3vz.github.io/2026/11/01/uba-qsl-sorter/" class="proj-btn proj-btn--ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Read Post
+          </a>
+          <a href="https://github.com/on3vz/uba-qsl-sorter" class="proj-btn proj-btn--ghost" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            Source
+          </a>
+        </div>
+      </div>
+      <div class="proj-card__visual proj-card__visual--sorter">
         <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
           <defs>
-            <radialGradient id="fdtglow" cx="50%" cy="40%" r="60%">
-              <stop offset="0%" stop-color="#00ff88" stop-opacity="0.13"/>
+            <radialGradient id="sortglow" cx="50%" cy="50%" r="55%">
+              <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.13"/>
               <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
             </radialGradient>
           </defs>
-          <rect width="220" height="160" fill="url(#fdtglow)"/>
+          <rect width="220" height="160" fill="url(#sortglow)"/>
+          <text x="110" y="22" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="9" text-anchor="middle">UBA · BUREAU PACKETS</text>
+          <rect x="18" y="34" width="40" height="22" rx="4" fill="rgba(0,255,136,0.10)" stroke="rgba(0,255,136,0.75)" stroke-width="1.2"/>
+          <text x="38" y="49" fill="#00ff88" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">3A</text>
+          <rect x="66" y="34" width="40" height="22" rx="4" fill="rgba(0,255,136,0.10)" stroke="rgba(0,255,136,0.75)" stroke-width="1.2"/>
+          <text x="86" y="49" fill="#00ff88" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">5B</text>
+          <rect x="114" y="34" width="40" height="22" rx="4" fill="rgba(0,255,136,0.10)" stroke="rgba(0,255,136,0.75)" stroke-width="1.2"/>
+          <text x="134" y="49" fill="#00ff88" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">DL</text>
+          <rect x="162" y="34" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
+          <text x="182" y="49" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">EA</text>
+          <rect x="18" y="62" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
+          <text x="38" y="77" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">G</text>
+          <rect x="66" y="62" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
+          <text x="86" y="77" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">I</text>
+          <rect x="114" y="62" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
+          <text x="134" y="77" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">KH6</text>
+          <rect x="162" y="62" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
+          <text x="182" y="77" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">LA</text>
+          <rect x="42" y="90" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
+          <text x="62" y="105" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">OZ</text>
+          <rect x="90" y="90" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
+          <text x="110" y="105" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="8" text-anchor="middle">W1…W0</text>
+          <rect x="138" y="90" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
+          <text x="158" y="105" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">ZS</text>
+          <text x="110" y="132" fill="#f0a500" font-family="'Share Tech Mono',monospace" font-size="9" text-anchor="middle">3 / 11 PACKETS DONE</text>
+          <text x="110" y="148" fill="rgba(0,255,136,0.55)" font-family="'Share Tech Mono',monospace" font-size="8" text-anchor="middle">CARDS · SORTED · CHECKED</text>
+        </svg>
+      </div>
+    </article>
 
-          <!-- Band header -->
-          <text x="18" y="26" fill="rgba(122,150,176,0.75)" font-family="'Share Tech Mono',monospace" font-size="7" letter-spacing="1">STATION</text>
-          <text x="112" y="26" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="7.5" text-anchor="middle">160</text>
-          <text x="152" y="26" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="7.5" text-anchor="middle">80</text>
-          <text x="192" y="26" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="7.5" text-anchor="middle">40</text>
-          <line x1="16" y1="32" x2="206" y2="32" stroke="rgba(0,255,136,0.30)" stroke-width="0.9"/>
-
-          <!-- Station labels -->
-          <g fill="rgba(176,196,216,0.8)" font-family="'Share Tech Mono',monospace" font-size="7.5">
-            <text x="18" y="49">ON4XYZ/P</text>
-            <text x="18" y="72">ON6ABC/P</text>
-            <text x="18" y="95">ON7DEF/P</text>
-            <text x="18" y="118">ON5GHI/P</text>
+    <!-- ── PROJECT 8: ON3 Academy (added 2026-10-13) ── -->
+    <!-- Manual removal block: delete this whole <article> and set the hero badge back to 7 to remove the card. -->
+    <article class="proj-card" data-index="08">
+      <div class="proj-card__index">08</div>
+      <div class="proj-card__body">
+        <div class="proj-card__meta">
+          <span class="proj-tag proj-tag--green">Study Aid</span>
+          <span class="proj-tag proj-tag--cyan">Class C · ON3</span>
+          <span class="proj-tag proj-tag--amber">Free · Non-Profit</span>
+        </div>
+        <h2 class="proj-card__title">ON3 Academy</h2>
+        <p class="proj-card__desc">A free study aid for new radio amateurs preparing for the Class C (ON3) exam. It offers summaries of the theory and extra practice exercises to test what you have learned. It is a non-profit side project: it costs nothing, earns nothing and has no accounts. It is only a helper and does not replace the official course material or the regulations. I accept no liability for errors, so always verify against the official sources.</p>
+        <div class="proj-card__links">
+          <a href="https://on3vz.github.io/on3-academy/#/" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Launch App
+          </a>
+        </div>
+      </div>
+      <div class="proj-card__visual proj-card__visual--academy">
+        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
+          <defs>
+            <radialGradient id="acadglow" cx="50%" cy="50%" r="55%">
+              <stop offset="0%" stop-color="#00ff88" stop-opacity="0.14"/>
+              <stop offset="100%" stop-color="#00ff88" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="220" height="160" fill="url(#acadglow)"/>
+          <!-- Study sheet -->
+          <rect x="52" y="18" width="116" height="110" rx="6" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.5)" stroke-width="1.2"/>
+          <text x="62" y="36" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="9">ON3 · CLASS C</text>
+          <!-- Question rows with check boxes -->
+          <g stroke="rgba(0,255,136,0.6)" stroke-width="1.2" fill="none">
+            <rect x="62" y="48" width="10" height="10" rx="2"/>
+            <rect x="62" y="68" width="10" height="10" rx="2"/>
+            <rect x="62" y="88" width="10" height="10" rx="2"/>
+            <path d="M64 53 l2.5 2.5 l4 -5" stroke="#00ff88"/>
+            <path d="M64 73 l2.5 2.5 l4 -5" stroke="#00ff88"/>
           </g>
-
-          <!-- Matrix cells -->
-          <g>
-            <rect x="96" y="40" width="32" height="13" rx="3" fill="rgba(0,255,136,0.28)" stroke="#00ff88" stroke-width="1"/>
-            <rect x="136" y="40" width="32" height="13" rx="3" fill="rgba(0,255,136,0.28)" stroke="#00ff88" stroke-width="1"/>
-            <rect x="176" y="40" width="32" height="13" rx="3" fill="none" stroke="rgba(122,150,176,0.35)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
-
-            <rect x="96" y="63" width="32" height="13" rx="3" fill="rgba(0,255,136,0.28)" stroke="#00ff88" stroke-width="1"/>
-            <rect x="136" y="63" width="32" height="13" rx="3" fill="none" stroke="rgba(122,150,176,0.35)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
-            <rect x="176" y="63" width="32" height="13" rx="3" fill="rgba(240,165,0,0.24)" stroke="#f0a500" stroke-width="1"/>
-            <text x="192" y="73" fill="#f0a500" font-family="'Share Tech Mono',monospace" font-size="8" text-anchor="middle">M</text>
-
-            <rect x="96" y="86" width="32" height="13" rx="3" fill="none" stroke="rgba(122,150,176,0.35)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
-            <rect x="136" y="86" width="32" height="13" rx="3" fill="rgba(0,255,136,0.28)" stroke="#00ff88" stroke-width="1"/>
-            <rect x="176" y="86" width="32" height="13" rx="3" fill="rgba(0,255,136,0.28)" stroke="#00ff88" stroke-width="1"/>
-
-            <rect x="96" y="109" width="32" height="13" rx="3" fill="rgba(0,255,136,0.28)" stroke="#00ff88" stroke-width="1"/>
-            <rect x="136" y="109" width="32" height="13" rx="3" fill="none" stroke="rgba(122,150,176,0.35)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
-            <rect x="176" y="109" width="32" height="13" rx="3" fill="none" stroke="rgba(122,150,176,0.35)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+          <g stroke="rgba(122,150,176,0.55)" stroke-width="1.4" stroke-linecap="round">
+            <line x1="80" y1="53" x2="150" y2="53"/>
+            <line x1="80" y1="73" x2="140" y2="73"/>
+            <line x1="80" y1="93" x2="148" y2="93"/>
           </g>
-
-          <!-- UDP feed indicator -->
-          <line x1="16" y1="136" x2="206" y2="136" stroke="rgba(0,255,136,0.12)" stroke-width="0.8"/>
-          <circle cx="22" cy="148" r="3.5" fill="rgba(0,255,136,0.3)" stroke="#00ff88" stroke-width="1.2" class="proj-pulse"/>
-          <text x="32" y="151" fill="rgba(0,255,136,0.7)" font-family="'Share Tech Mono',monospace" font-size="7">N1MM UDP :12060</text>
-          <text x="206" y="151" fill="rgba(0,212,255,0.55)" font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="end">LIVE</text>
+          <!-- Antenna mark -->
+          <g stroke="#f0a500" stroke-width="1.4" fill="none" stroke-linecap="round">
+            <line x1="110" y1="120" x2="110" y2="108"/>
+            <path d="M102 112 a10 10 0 0 1 16 0" class="proj-ring"/>
+          </g>
+          <text x="110" y="148" fill="rgba(0,255,136,0.55)" font-family="'Share Tech Mono',monospace" font-size="8" text-anchor="middle">SUMMARY · PRACTICE</text>
         </svg>
       </div>
     </article>
@@ -512,152 +277,387 @@ extra_css:
       </div>
     </article>
 
-    <!-- ── PROJECT 8: ON3 Academy (added 2026-10-13) ── -->
-    <!-- Manual removal block: delete this whole <article> and set the hero badge back to 7 to remove the card. -->
-    <article class="proj-card" data-index="08">
-      <div class="proj-card__index">08</div>
+    <!-- ── PROJECT 6: N1MM Field Day Tracker ── -->
+    <!-- Manual removal block: delete this whole <article> to remove the card. -->
+    <article class="proj-card" data-index="06">
+      <div class="proj-card__index">06</div>
       <div class="proj-card__body">
         <div class="proj-card__meta">
-          <span class="proj-tag proj-tag--green">Study Aid</span>
-          <span class="proj-tag proj-tag--cyan">Class C · ON3</span>
-          <span class="proj-tag proj-tag--amber">Free · Non-Profit</span>
+          <span class="proj-tag proj-tag--green">Field Day</span>
+          <span class="proj-tag proj-tag--cyan">N1MM Logger+</span>
+          <span class="proj-tag proj-tag--amber">WLD Club</span>
         </div>
-        <h2 class="proj-card__title">ON3 Academy</h2>
-        <p class="proj-card__desc">A free study aid for new radio amateurs preparing for the Class C (ON3) exam. It offers summaries of the theory and extra practice exercises to test what you have learned. It is a non-profit side project: it costs nothing, earns nothing and has no accounts. It is only a helper and does not replace the official course material or the regulations. I accept no liability for errors, so always verify against the official sources.</p>
+        <h2 class="proj-card__title">N1MM Field Day Tracker</h2>
+        <p class="proj-card__desc">The Excel sheet on the field day table, replaced by a live scoreboard. N1MM Logger+ broadcasts every logged QSO over UDP, and the tracker fills in a station-by-band matrix in real time. ADIF import as a safety net, manual overrides for paper QSOs, and a public read-only snapshot on GitHub Pages so everyone can follow along. Runs on Windows and Linux, fully offline, plain JSON storage.</p>
         <div class="proj-card__links">
-          <a href="https://on3vz.github.io/on3-academy/#/" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Launch App
-          </a>
-        </div>
-      </div>
-      <div class="proj-card__visual proj-card__visual--academy">
-        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
-          <defs>
-            <radialGradient id="acadglow" cx="50%" cy="50%" r="55%">
-              <stop offset="0%" stop-color="#00ff88" stop-opacity="0.14"/>
-              <stop offset="100%" stop-color="#00ff88" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <rect width="220" height="160" fill="url(#acadglow)"/>
-          <!-- Study sheet -->
-          <rect x="52" y="18" width="116" height="110" rx="6" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.5)" stroke-width="1.2"/>
-          <text x="62" y="36" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="9">ON3 · CLASS C</text>
-          <!-- Question rows with check boxes -->
-          <g stroke="rgba(0,255,136,0.6)" stroke-width="1.2" fill="none">
-            <rect x="62" y="48" width="10" height="10" rx="2"/>
-            <rect x="62" y="68" width="10" height="10" rx="2"/>
-            <rect x="62" y="88" width="10" height="10" rx="2"/>
-            <path d="M64 53 l2.5 2.5 l4 -5" stroke="#00ff88"/>
-            <path d="M64 73 l2.5 2.5 l4 -5" stroke="#00ff88"/>
-          </g>
-          <g stroke="rgba(122,150,176,0.55)" stroke-width="1.4" stroke-linecap="round">
-            <line x1="80" y1="53" x2="150" y2="53"/>
-            <line x1="80" y1="73" x2="140" y2="73"/>
-            <line x1="80" y1="93" x2="148" y2="93"/>
-          </g>
-          <!-- Antenna mark -->
-          <g stroke="#f0a500" stroke-width="1.4" fill="none" stroke-linecap="round">
-            <line x1="110" y1="120" x2="110" y2="108"/>
-            <path d="M102 112 a10 10 0 0 1 16 0" class="proj-ring"/>
-          </g>
-          <text x="110" y="148" fill="rgba(0,255,136,0.55)" font-family="'Share Tech Mono',monospace" font-size="8" text-anchor="middle">SUMMARY · PRACTICE</text>
-        </svg>
-      </div>
-    </article>
-
-    <!-- Manual removal block: delete this whole <article> and set the hero badge back to 8 to remove the card. -->
-    <article class="proj-card proj-card--reverse" data-index="09">
-      <div class="proj-card__index">09</div>
-      <div class="proj-card__body">
-        <div class="proj-card__meta">
-          <span class="proj-tag proj-tag--green">QSL Bureau</span>
-          <span class="proj-tag proj-tag--cyan">UBA Members</span>
-          <span class="proj-tag proj-tag--amber">100% Client-Side</span>
-        </div>
-        <h2 class="proj-card__title">UBA QSL Sorter</h2>
-        <p class="proj-card__desc">From a stack of cards to bureau-ready packets. Paste callsigns or drop a log (TXT, CSV, Excel, ADIF, Cabrillo) and get your QSL cards sorted into packets, in the order of the official UBA sorting list. The app warns you about countries without an IARU bureau and portable calls that need "via". It also includes the full sorting list as a searchable table. Available in English, Dutch and French. Nothing leaves your browser.</p>
-        <div class="proj-card__links">
-          <a href="https://on3vz.github.io/uba-qsl-sorter/" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Launch App
-          </a>
-          <a href="https://on3vz.github.io/2026/11/01/uba-qsl-sorter/" class="proj-btn proj-btn--ghost">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            Read Post
-          </a>
-          <a href="https://github.com/on3vz/uba-qsl-sorter" class="proj-btn proj-btn--ghost" target="_blank" rel="noopener">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            Source
-          </a>
-        </div>
-      </div>
-      <div class="proj-card__visual proj-card__visual--sorter">
-        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
-          <defs>
-            <radialGradient id="sortglow" cx="50%" cy="50%" r="55%">
-              <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.13"/>
-              <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <rect width="220" height="160" fill="url(#sortglow)"/>
-          <text x="110" y="22" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="9" text-anchor="middle">UBA · BUREAU PACKETS</text>
-          <rect x="18" y="34" width="40" height="22" rx="4" fill="rgba(0,255,136,0.10)" stroke="rgba(0,255,136,0.75)" stroke-width="1.2"/>
-          <text x="38" y="49" fill="#00ff88" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">3A</text>
-          <rect x="66" y="34" width="40" height="22" rx="4" fill="rgba(0,255,136,0.10)" stroke="rgba(0,255,136,0.75)" stroke-width="1.2"/>
-          <text x="86" y="49" fill="#00ff88" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">5B</text>
-          <rect x="114" y="34" width="40" height="22" rx="4" fill="rgba(0,255,136,0.10)" stroke="rgba(0,255,136,0.75)" stroke-width="1.2"/>
-          <text x="134" y="49" fill="#00ff88" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">DL</text>
-          <rect x="162" y="34" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
-          <text x="182" y="49" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">EA</text>
-          <rect x="18" y="62" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
-          <text x="38" y="77" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">G</text>
-          <rect x="66" y="62" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
-          <text x="86" y="77" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">I</text>
-          <rect x="114" y="62" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
-          <text x="134" y="77" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">KH6</text>
-          <rect x="162" y="62" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
-          <text x="182" y="77" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">LA</text>
-          <rect x="42" y="90" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
-          <text x="62" y="105" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">OZ</text>
-          <rect x="90" y="90" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
-          <text x="110" y="105" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="8" text-anchor="middle">W1…W0</text>
-          <rect x="138" y="90" width="40" height="22" rx="4" fill="rgba(0,212,255,0.05)" stroke="rgba(0,212,255,0.45)" stroke-width="1.2"/>
-          <text x="158" y="105" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="11" text-anchor="middle">ZS</text>
-          <text x="110" y="132" fill="#f0a500" font-family="'Share Tech Mono',monospace" font-size="9" text-anchor="middle">3 / 11 PACKETS DONE</text>
-          <text x="110" y="148" fill="rgba(0,255,136,0.55)" font-family="'Share Tech Mono',monospace" font-size="8" text-anchor="middle">CARDS · SORTED · CHECKED</text>
-        </svg>
-      </div>
-    </article>
-
-    <!-- CALLPEEK 2026-12-12: project card 10. Manual removal block: delete this whole <article> and set the hero badge back to 9 to remove the card. -->
-    <article class="proj-card" data-index="10">
-      <div class="proj-card__index">10</div>
-      <div class="proj-card__body">
-        <div class="proj-card__meta">
-          <span class="proj-tag proj-tag--green">N1MM Logger+</span>
-          <span class="proj-tag proj-tag--cyan">QRZ.com Lookup</span>
-          <span class="proj-tag proj-tag--amber">Windows · v0.3.0 Test</span>
-        </div>
-        <h2 class="proj-card__title">CallPeek</h2>
-        <p class="proj-card__desc"><strong>Who am I working? At a glance, next to N1MM Logger+.</strong> CallPeek listens to N1MM Logger+ and looks up every call at QRZ.com as soon as you press Space. You see the first name, country with flag, town, the real distance and heading from your own location and the local time at the other end. Free, secure, with automatic updates, in English and Dutch. In development: version 0.3.0 is a test release, 1.0.0 is planned for the special event OR80WLD in May 2027.</p>
-        <div class="proj-card__links">
-          <a href="https://github.com/ON3VZ/CallPeek/releases" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
+          <a href="https://on3vz.github.io/n1mm-fieldday-tracker/" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Download
           </a>
-          <a href="https://on3vz.github.io/2026/12/12/callpeek-who-am-i-working-n1mm/" class="proj-btn proj-btn--ghost">
+          <a href="https://on3vz.github.io/2026/07/23/n1mm-field-day-tracker/" class="proj-btn proj-btn--ghost">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
             Read Post
           </a>
-          <a href="https://github.com/ON3VZ/CallPeek" class="proj-btn proj-btn--ghost" target="_blank" rel="noopener">
+          <a href="https://github.com/ON3VZ/n1mm-fieldday-tracker" class="proj-btn proj-btn--ghost" target="_blank" rel="noopener">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
             Source
           </a>
         </div>
       </div>
-      <div class="proj-card__visual proj-card__visual--callpeek">
-        <img src="/assets/images/callpeek/callpeek-on3vz.png" alt="The CallPeek window in the N1MM theme showing ON3VZ, Belgium, distance, beam heading and local time" loading="lazy" style="position:relative; z-index:1; display:block; width:100%; max-width:300px; height:auto; border-radius:8px; box-shadow:0 6px 20px rgba(0,0,0,.35);">
+      <div class="proj-card__visual proj-card__visual--fdt">
+        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
+          <defs>
+            <radialGradient id="fdtglow" cx="50%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#00ff88" stop-opacity="0.13"/>
+              <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="220" height="160" fill="url(#fdtglow)"/>
+
+          <!-- Band header -->
+          <text x="18" y="26" fill="rgba(122,150,176,0.75)" font-family="'Share Tech Mono',monospace" font-size="7" letter-spacing="1">STATION</text>
+          <text x="112" y="26" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="7.5" text-anchor="middle">160</text>
+          <text x="152" y="26" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="7.5" text-anchor="middle">80</text>
+          <text x="192" y="26" fill="#00d4ff" font-family="'Share Tech Mono',monospace" font-size="7.5" text-anchor="middle">40</text>
+          <line x1="16" y1="32" x2="206" y2="32" stroke="rgba(0,255,136,0.30)" stroke-width="0.9"/>
+
+          <!-- Station labels -->
+          <g fill="rgba(176,196,216,0.8)" font-family="'Share Tech Mono',monospace" font-size="7.5">
+            <text x="18" y="49">ON4XYZ/P</text>
+            <text x="18" y="72">ON6ABC/P</text>
+            <text x="18" y="95">ON7DEF/P</text>
+            <text x="18" y="118">ON5GHI/P</text>
+          </g>
+
+          <!-- Matrix cells -->
+          <g>
+            <rect x="96" y="40" width="32" height="13" rx="3" fill="rgba(0,255,136,0.28)" stroke="#00ff88" stroke-width="1"/>
+            <rect x="136" y="40" width="32" height="13" rx="3" fill="rgba(0,255,136,0.28)" stroke="#00ff88" stroke-width="1"/>
+            <rect x="176" y="40" width="32" height="13" rx="3" fill="none" stroke="rgba(122,150,176,0.35)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+
+            <rect x="96" y="63" width="32" height="13" rx="3" fill="rgba(0,255,136,0.28)" stroke="#00ff88" stroke-width="1"/>
+            <rect x="136" y="63" width="32" height="13" rx="3" fill="none" stroke="rgba(122,150,176,0.35)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+            <rect x="176" y="63" width="32" height="13" rx="3" fill="rgba(240,165,0,0.24)" stroke="#f0a500" stroke-width="1"/>
+            <text x="192" y="73" fill="#f0a500" font-family="'Share Tech Mono',monospace" font-size="8" text-anchor="middle">M</text>
+
+            <rect x="96" y="86" width="32" height="13" rx="3" fill="none" stroke="rgba(122,150,176,0.35)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+            <rect x="136" y="86" width="32" height="13" rx="3" fill="rgba(0,255,136,0.28)" stroke="#00ff88" stroke-width="1"/>
+            <rect x="176" y="86" width="32" height="13" rx="3" fill="rgba(0,255,136,0.28)" stroke="#00ff88" stroke-width="1"/>
+
+            <rect x="96" y="109" width="32" height="13" rx="3" fill="rgba(0,255,136,0.28)" stroke="#00ff88" stroke-width="1"/>
+            <rect x="136" y="109" width="32" height="13" rx="3" fill="none" stroke="rgba(122,150,176,0.35)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+            <rect x="176" y="109" width="32" height="13" rx="3" fill="none" stroke="rgba(122,150,176,0.35)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+          </g>
+
+          <!-- UDP feed indicator -->
+          <line x1="16" y1="136" x2="206" y2="136" stroke="rgba(0,255,136,0.12)" stroke-width="0.8"/>
+          <circle cx="22" cy="148" r="3.5" fill="rgba(0,255,136,0.3)" stroke="#00ff88" stroke-width="1.2" class="proj-pulse"/>
+          <text x="32" y="151" fill="rgba(0,255,136,0.7)" font-family="'Share Tech Mono',monospace" font-size="7">N1MM UDP :12060</text>
+          <text x="206" y="151" fill="rgba(0,212,255,0.55)" font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="end">LIVE</text>
+        </svg>
+      </div>
+    </article>
+
+    <!-- ── PROJECT 5: HF Band Scout ── -->
+    <article class="proj-card proj-card--reverse" data-index="05">
+      <div class="proj-card__index">05</div>
+      <div class="proj-card__body">
+        <div class="proj-card__meta">
+          <span class="proj-tag proj-tag--green">Propagation</span>
+          <span class="proj-tag proj-tag--cyan">Live Data</span>
+          <span class="proj-tag proj-tag--amber">HF Planning</span>
+        </div>
+        <h2 class="proj-card__title">HF Band Scout</h2>
+        <p class="proj-card__desc">An interactive world map that shows where you can make contact right now, on which band, and with which radio settings — based on your licence class, power, mode, and live space weather data from NOAA and WSPR. Built as a PWA: no installation, no account, works offline.</p>
+        <div class="proj-card__links">
+          <a href="https://on3vz.github.io/BandScout" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Launch App
+          </a>
+          <a href="https://on3vz.github.io/2026/06/11/hf-band-scout/" class="proj-btn proj-btn--ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Read Post
+          </a>
+        </div>
+      </div>
+      <div class="proj-card__visual proj-card__visual--scout">
+        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
+          <defs>
+            <radialGradient id="scoutglow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#00ff88" stop-opacity="0.14"/>
+              <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="220" height="160" fill="url(#scoutglow)"/>
+          <!-- World map outline (simplified continents) -->
+          <!-- Europe -->
+          <path d="M 100 48 L 108 44 L 116 46 L 120 52 L 114 58 L 106 56 Z" fill="rgba(0,255,136,0.20)" stroke="rgba(0,255,136,0.50)" stroke-width="0.8"/>
+          <!-- North America -->
+          <path d="M 32 42 L 56 38 L 68 44 L 70 60 L 58 70 L 40 68 L 28 58 Z" fill="rgba(0,255,136,0.15)" stroke="rgba(0,255,136,0.40)" stroke-width="0.8"/>
+          <!-- South America -->
+          <path d="M 52 80 L 66 76 L 72 90 L 68 110 L 56 114 L 46 102 L 48 86 Z" fill="rgba(0,212,255,0.15)" stroke="rgba(0,212,255,0.35)" stroke-width="0.8"/>
+          <!-- Africa -->
+          <path d="M 104 68 L 118 64 L 128 74 L 126 100 L 114 108 L 102 96 L 100 78 Z" fill="rgba(0,212,255,0.15)" stroke="rgba(0,212,255,0.35)" stroke-width="0.8"/>
+          <!-- Asia -->
+          <path d="M 124 38 L 160 34 L 176 44 L 178 60 L 158 66 L 132 62 L 120 52 Z" fill="rgba(0,255,136,0.15)" stroke="rgba(0,255,136,0.40)" stroke-width="0.8"/>
+          <!-- Australia -->
+          <path d="M 162 90 L 186 86 L 196 96 L 190 108 L 168 112 L 156 102 Z" fill="rgba(240,165,0,0.15)" stroke="rgba(240,165,0,0.40)" stroke-width="0.8"/>
+          <!-- QTH marker (Belgium) -->
+          <circle cx="108" cy="50" r="4" fill="rgba(0,255,136,0.3)" stroke="#00ff88" stroke-width="1.5" class="proj-pulse"/>
+          <circle cx="108" cy="50" r="2" fill="#00ff88"/>
+          <!-- Propagation arcs from QTH to various regions -->
+          <path d="M 108 50 Q 80 20 50 52" fill="none" stroke="#00ff88" stroke-width="1.5" opacity="0.7" stroke-dasharray="3 2"/>
+          <path d="M 108 50 Q 140 15 168 44" fill="none" stroke="#00ff88" stroke-width="1.5" opacity="0.6" stroke-dasharray="3 2"/>
+          <path d="M 108 50 Q 115 80 118 86" fill="none" stroke="rgba(240,165,0,0.7)" stroke-width="1.2" opacity="0.6" stroke-dasharray="3 2"/>
+          <path d="M 108 50 Q 100 90 60 80" fill="none" stroke="rgba(0,212,255,0.7)" stroke-width="1.2" opacity="0.5" stroke-dasharray="3 2"/>
+          <!-- Score badge on North America (green) -->
+          <rect x="38" y="55" width="22" height="12" rx="3" fill="rgba(0,255,136,0.3)" stroke="#00ff88" stroke-width="1"/>
+          <text x="49" y="64" fill="#00ff88" font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="middle" font-weight="bold">82%</text>
+          <!-- Score badge on Africa (orange) -->
+          <rect x="103" y="93" width="22" height="12" rx="3" fill="rgba(240,165,0,0.3)" stroke="#f0a500" stroke-width="1"/>
+          <text x="114" y="102" fill="#f0a500" font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="middle" font-weight="bold">41%</text>
+          <!-- Active band label -->
+          <text x="12" y="148" fill="rgba(0,255,136,0.65)" font-family="'Share Tech Mono',monospace" font-size="8">20m · SFI 142 · Kp 1</text>
+          <!-- WSPR dot -->
+          <circle cx="188" cy="144" r="3" fill="rgba(0,212,255,0.5)" stroke="#00d4ff" stroke-width="1"/>
+          <text x="196" y="148" fill="rgba(0,212,255,0.5)" font-family="'Share Tech Mono',monospace" font-size="7">WSPR</text>
+        </svg>
+      </div>
+    </article>
+
+    <!-- ── PROJECT 4: Propagation Watch ── -->
+    <article class="proj-card" data-index="04">
+      <div class="proj-card__index">04</div>
+      <div class="proj-card__body">
+        <div class="proj-card__meta">
+          <span class="proj-tag proj-tag--green">Propagation</span>
+          <span class="proj-tag proj-tag--cyan">Live Data</span>
+          <span class="proj-tag proj-tag--amber">HF Planning</span>
+        </div>
+        <h2 class="proj-card__title">Propagation Watch</h2>
+        <p class="proj-card__desc">A propagation planner built for the shack, not the laboratory. Answers the one question every HF operator actually asks: <em>is it worth switching on the rig right now — and if not, when?</em> Live solar indices, band-by-band outlook, all in one page.</p>
+        <div class="proj-card__links">
+          <a href="https://on3vz.github.io/PropagationWatch" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Launch App
+          </a>
+          <a href="https://on3vz.github.io/2026/05/04/propagation-terms-for-beginners/" class="proj-btn proj-btn--ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Read Post
+          </a>
+        </div>
+      </div>
+      <div class="proj-card__visual proj-card__visual--prop">
+        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
+          <defs>
+            <radialGradient id="propglow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#00ff88" stop-opacity="0.12"/>
+              <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="220" height="160" fill="url(#propglow)"/>
+          <!-- Earth arc -->
+          <path d="M 20 140 Q 110 20 200 140" fill="none" stroke="rgba(0,212,255,0.25)" stroke-width="1.5"/>
+          <!-- Ionosphere arc -->
+          <path d="M 10 110 Q 110 -10 210 110" fill="none" stroke="rgba(0,255,136,0.2)" stroke-width="1" stroke-dasharray="4 3"/>
+          <!-- Skip hop -->
+          <path d="M 35 132 Q 75 55 110 130" fill="none" stroke="#00ff88" stroke-width="2" opacity="0.8"/>
+          <path d="M 110 130 Q 148 58 185 128" fill="none" stroke="#00ff88" stroke-width="2" opacity="0.6"/>
+          <!-- Bounce point on ionosphere -->
+          <circle cx="110" cy="68" r="4" fill="rgba(0,255,136,0.3)" stroke="#00ff88" stroke-width="1.5" class="proj-pulse"/>
+          <!-- TX station -->
+          <rect x="28" y="126" width="12" height="10" rx="1" fill="rgba(0,212,255,0.4)" stroke="#00d4ff" stroke-width="1"/>
+          <line x1="34" y1="126" x2="34" y2="115" stroke="#00d4ff" stroke-width="1.5"/>
+          <!-- RX station -->
+          <rect x="178" y="123" width="12" height="10" rx="1" fill="rgba(0,212,255,0.3)" stroke="#00d4ff" stroke-width="1"/>
+          <line x1="184" y1="123" x2="184" y2="112" stroke="#00d4ff" stroke-width="1.5"/>
+          <!-- Labels -->
+          <text x="22" y="148" fill="rgba(0,212,255,0.6)" font-family="'Share Tech Mono',monospace" font-size="7">TX</text>
+          <text x="176" y="148" fill="rgba(0,212,255,0.6)" font-family="'Share Tech Mono',monospace" font-size="7">RX</text>
+          <text x="98" y="63" fill="rgba(0,255,136,0.6)" font-family="'Share Tech Mono',monospace" font-size="7">F2</text>
+          <!-- SFI label -->
+          <text x="12" y="15" fill="rgba(0,255,136,0.7)" font-family="'Share Tech Mono',monospace" font-size="8">SFI · A · K · Bz</text>
+        </svg>
+      </div>
+    </article>
+
+    <!-- ── PROJECT 3: dB & dBm ── -->
+    <article class="proj-card proj-card--reverse" data-index="03">
+      <div class="proj-card__index">03</div>
+      <div class="proj-card__body">
+        <div class="proj-card__meta">
+          <span class="proj-tag proj-tag--amber">RF Theory</span>
+          <span class="proj-tag proj-tag--green">Education</span>
+          <span class="proj-tag proj-tag--cyan">WLD Club</span>
+        </div>
+        <h2 class="proj-card__title">WLD ON6WL — dB &amp; dBm Cursus</h2>
+        <p class="proj-card__desc">An interactive course on decibels and dBm for radio amateurs — developed with the WLD club. Covers the full dB scale from first principles: ratios, power levels, antenna gain, feedline loss, and link budget calculations. All in one clean web app.</p>
+        <div class="proj-card__links">
+          <a href="https://on3vz.github.io/rf-db-dbm" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Launch App
+          </a>
+          <a href="https://on3vz.github.io/2026/06/01/decibels-for-radio-amateurs/" class="proj-btn proj-btn--ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Read Post
+          </a>
+        </div>
+      </div>
+      <div class="proj-card__visual proj-card__visual--db">
+        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
+          <defs>
+            <radialGradient id="dbglow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#f0a500" stop-opacity="0.15"/>
+              <stop offset="100%" stop-color="#f0a500" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="220" height="160" fill="url(#dbglow)"/>
+          <!-- dB scale bar chart -->
+          <line x1="20" y1="20" x2="20" y2="130" stroke="rgba(240,165,0,0.3)" stroke-width="1"/>
+          <line x1="20" y1="130" x2="205" y2="130" stroke="rgba(240,165,0,0.3)" stroke-width="1"/>
+          <!-- Bars -->
+          <rect x="30"  y="110" width="18" height="20" rx="2" fill="rgba(240,165,0,0.3)" stroke="rgba(240,165,0,0.5)" stroke-width="1"/>
+          <rect x="55"  y="95"  width="18" height="35" rx="2" fill="rgba(240,165,0,0.4)" stroke="rgba(240,165,0,0.6)" stroke-width="1"/>
+          <rect x="80"  y="75"  width="18" height="55" rx="2" fill="rgba(240,165,0,0.55)" stroke="rgba(240,165,0,0.7)" stroke-width="1"/>
+          <rect x="105" y="50"  width="18" height="80" rx="2" fill="rgba(240,165,0,0.7)" stroke="rgba(240,165,0,0.9)" stroke-width="1"/>
+          <rect x="130" y="28"  width="18" height="102" rx="2" fill="#f0a500" stroke="#f0a500" stroke-width="1"/>
+          <rect x="155" y="45"  width="18" height="85" rx="2" fill="rgba(0,255,136,0.6)" stroke="#00ff88" stroke-width="1"/>
+          <rect x="180" y="65"  width="18" height="65" rx="2" fill="rgba(0,255,136,0.4)" stroke="rgba(0,255,136,0.6)" stroke-width="1"/>
+          <!-- Labels -->
+          <text x="30"  y="145" fill="rgba(240,165,0,0.5)" font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="middle">−20</text>
+          <text x="105" y="145" fill="rgba(240,165,0,0.7)" font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="middle">0</text>
+          <text x="139" y="145" fill="#f0a500"              font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="middle">+3</text>
+          <text x="189" y="145" fill="rgba(0,255,136,0.6)" font-family="'Share Tech Mono',monospace" font-size="7" text-anchor="middle">+10</text>
+          <!-- dBm label -->
+          <text x="12" y="15" fill="rgba(240,165,0,0.7)" font-family="'Share Tech Mono',monospace" font-size="8">dBm</text>
+          <text x="110" y="15" fill="rgba(240,165,0,0.4)" font-family="'Share Tech Mono',monospace" font-size="7">+3 dB = ×2 power</text>
+        </svg>
+      </div>
+    </article>
+
+    <!-- ── PROJECT 2: DOT & DASH ── -->
+    <article class="proj-card" data-index="02">
+      <div class="proj-card__index">02</div>
+      <div class="proj-card__body">
+        <div class="proj-card__meta">
+          <span class="proj-tag proj-tag--cyan">CW / Morse</span>
+          <span class="proj-tag proj-tag--green">Education</span>
+          <span class="proj-tag proj-tag--amber">Kids 7–15</span>
+        </div>
+        <h2 class="proj-card__title">DOT &amp; DASH 🕵️</h2>
+        <p class="proj-card__desc">A gamified morse code trainer for children aged 7 to 15, built on the scientifically validated Koch method. 130 levels, 4 play modes, no installation. Characters always play at 20 WPM — the brain learns to hear patterns, not count dots.</p>
+        <div class="proj-card__links">
+          <a href="https://on3vz.github.io/DOT_DASH/" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Launch App
+          </a>
+          <a href="https://on3vz.github.io/2026/04/21/dot-dash-morse-for-kids/" class="proj-btn proj-btn--ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Read Post
+          </a>
+        </div>
+      </div>
+      <div class="proj-card__visual proj-card__visual--morse">
+        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
+          <defs>
+            <radialGradient id="morseglow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.15"/>
+              <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="220" height="160" fill="url(#morseglow)"/>
+          <!-- Morse waveform for "CW" -->
+          <!-- Row 1: K = -.- -->
+          <text x="12" y="22" fill="rgba(0,212,255,0.5)" font-family="'Share Tech Mono',monospace" font-size="8">K</text>
+          <rect x="28" y="12" width="22" height="14" rx="3" fill="rgba(0,212,255,0.7)"/>
+          <rect x="56" y="14" width="10" height="10" rx="2" fill="rgba(0,212,255,0.4)"/>
+          <rect x="72" y="12" width="22" height="14" rx="3" fill="rgba(0,212,255,0.7)"/>
+          <!-- Row 2: O = --- -->
+          <text x="12" y="48" fill="rgba(0,255,136,0.5)" font-family="'Share Tech Mono',monospace" font-size="8">O</text>
+          <rect x="28" y="38" width="22" height="14" rx="3" fill="rgba(0,255,136,0.7)"/>
+          <rect x="56" y="38" width="22" height="14" rx="3" fill="rgba(0,255,136,0.7)"/>
+          <rect x="84" y="38" width="22" height="14" rx="3" fill="rgba(0,255,136,0.7)"/>
+          <!-- Row 3: C = -.-. -->
+          <text x="12" y="74" fill="rgba(240,165,0,0.5)" font-family="'Share Tech Mono',monospace" font-size="8">C</text>
+          <rect x="28" y="64" width="22" height="14" rx="3" fill="rgba(240,165,0,0.7)"/>
+          <rect x="56" y="66" width="10" height="10" rx="2" fill="rgba(240,165,0,0.4)"/>
+          <rect x="72" y="64" width="22" height="14" rx="3" fill="rgba(240,165,0,0.7)"/>
+          <rect x="100" y="66" width="10" height="10" rx="2" fill="rgba(240,165,0,0.4)"/>
+          <!-- Row 4: H = .... -->
+          <text x="12" y="100" fill="rgba(255,68,102,0.5)" font-family="'Share Tech Mono',monospace" font-size="8">H</text>
+          <rect x="28" y="90" width="10" height="14" rx="2" fill="rgba(255,68,102,0.6)"/>
+          <rect x="44" y="90" width="10" height="14" rx="2" fill="rgba(255,68,102,0.6)"/>
+          <rect x="60" y="90" width="10" height="14" rx="2" fill="rgba(255,68,102,0.6)"/>
+          <rect x="76" y="90" width="10" height="14" rx="2" fill="rgba(255,68,102,0.6)"/>
+          <!-- Speed label -->
+          <text x="12" y="130" fill="rgba(0,212,255,0.7)" font-family="'Share Tech Mono',monospace" font-size="10" font-weight="bold">20 WPM</text>
+          <text x="12" y="145" fill="rgba(0,212,255,0.4)" font-family="'Share Tech Mono',monospace" font-size="8">Koch method · 130 levels</text>
+          <!-- Animated pulse dot -->
+          <circle cx="190" cy="80" r="8" fill="rgba(0,212,255,0.15)" stroke="rgba(0,212,255,0.6)" stroke-width="1.5" class="proj-pulse"/>
+          <circle cx="190" cy="80" r="3" fill="#00d4ff"/>
+        </svg>
+      </div>
+    </article>
+
+    <!-- ── PROJECT 1: FoxWave ARDF ── -->
+    <article class="proj-card proj-card--reverse" data-index="01">
+      <div class="proj-card__index">01</div>
+      <div class="proj-card__body">
+        <div class="proj-card__meta">
+          <span class="proj-tag proj-tag--green">ARDF</span>
+          <span class="proj-tag proj-tag--cyan">Direction Finding</span>
+          <span class="proj-tag proj-tag--amber">WLD Club</span>
+        </div>
+        <h2 class="proj-card__title">WLD FoxWave ARDF</h2>
+        <p class="proj-card__desc">A virtual fox hunt simulator for the WLD amateur radio club. Train direction-finding skills from your browser — no receiver required. Set up virtual transmitters, practice bearing estimation, and sharpen your ARDF technique before heading into the field.</p>
+        <div class="proj-card__links">
+          <a href="https://on3vz.github.io/wld-foxhunt/" class="proj-btn proj-btn--primary" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Launch App
+          </a>
+          <a href="https://on3vz.github.io/2026/03/23/virtual-fox-hunt/" class="proj-btn proj-btn--ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Read Post
+          </a>
+        </div>
+      </div>
+      <div class="proj-card__visual proj-card__visual--ardf">
+        <svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" class="proj-svg">
+          <!-- Grid -->
+          <defs>
+            <radialGradient id="foxglow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#00ff88" stop-opacity="0.18"/>
+              <stop offset="100%" stop-color="#00ff88" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="220" height="160" fill="url(#foxglow)"/>
+          <!-- Compass circles -->
+          <circle cx="110" cy="80" r="65" fill="none" stroke="rgba(0,255,136,0.12)" stroke-width="1"/>
+          <circle cx="110" cy="80" r="45" fill="none" stroke="rgba(0,255,136,0.18)" stroke-width="1"/>
+          <circle cx="110" cy="80" r="25" fill="none" stroke="rgba(0,255,136,0.25)" stroke-width="1"/>
+          <!-- Cross hairs -->
+          <line x1="110" y1="10" x2="110" y2="150" stroke="rgba(0,255,136,0.1)" stroke-width="1"/>
+          <line x1="40" y1="80" x2="180" y2="80" stroke="rgba(0,255,136,0.1)" stroke-width="1"/>
+          <!-- Direction beam -->
+          <line x1="110" y1="80" x2="162" y2="32" stroke="#00ff88" stroke-width="2" opacity="0.9"/>
+          <polygon points="162,32 155,40 170,42" fill="#00ff88" opacity="0.9"/>
+          <!-- Fox transmitter -->
+          <circle cx="162" cy="32" r="5" fill="rgba(240,165,0,0.3)" stroke="#f0a500" stroke-width="1.5"/>
+          <circle cx="162" cy="32" r="2" fill="#f0a500"/>
+          <!-- Signal rings from fox -->
+          <circle cx="162" cy="32" r="10" fill="none" stroke="rgba(240,165,0,0.3)" stroke-width="1" class="proj-ring"/>
+          <circle cx="162" cy="32" r="18" fill="none" stroke="rgba(240,165,0,0.15)" stroke-width="1" class="proj-ring-2"/>
+          <!-- Hunter position -->
+          <circle cx="110" cy="80" r="5" fill="rgba(0,212,255,0.3)" stroke="#00d4ff" stroke-width="1.5"/>
+          <circle cx="110" cy="80" r="2" fill="#00d4ff"/>
+          <!-- N S E W labels -->
+          <text x="110" y="8" fill="rgba(0,255,136,0.5)" font-family="'Share Tech Mono',monospace" font-size="9" text-anchor="middle">N</text>
+          <text x="110" y="156" fill="rgba(0,255,136,0.5)" font-family="'Share Tech Mono',monospace" font-size="9" text-anchor="middle">S</text>
+          <text x="183" y="83" fill="rgba(0,255,136,0.5)" font-family="'Share Tech Mono',monospace" font-size="9" text-anchor="start">E</text>
+          <text x="35" y="83" fill="rgba(0,255,136,0.5)" font-family="'Share Tech Mono',monospace" font-size="9" text-anchor="end">W</text>
+          <!-- Label -->
+          <text x="12" y="150" fill="rgba(0,255,136,0.35)" font-family="'Share Tech Mono',monospace" font-size="8">FOX · 144.300 MHz</text>
+        </svg>
       </div>
     </article>
 
