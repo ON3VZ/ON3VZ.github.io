@@ -549,6 +549,11 @@ HamClock comes in four fixed sizes: 800×480, 1600×960, 2400×1440 and 3200×19
 
 <h2 id="hc-7">7. A tour of the screen</h2>
 
+<div class="dm-box dm-why" markdown="1">
+<p class="dm-box-label">Want to know what every number means?</p>
+This chapter shows what each part of the screen is and how to set it up. How to **read and interpret** every parameter, with real screens and worked examples, is in the companion post [How to Read Your HamClock](/2026/12/12/how-to-read-your-hamclock-screen/).
+</div>
+
 <div class="dm-box" markdown="1">
 <p class="dm-box-label">In short</p>
 The screen has **five zones**, and almost every box can show different information of your choice. Once you know the five zones and the choice menu, you can find your way.
@@ -1677,6 +1682,8 @@ In daily use you mainly do four things: choose a DX, keep an eye on the time, lo
 <!-- HAMCLOCK 2026-12-11: new section "My daily dashboard" based on my own clock. Revert: delete up to the next h3 "11.1". -->
 <h3 id="hc-11-0">My daily dashboard, pane by pane</h3>
 
+<p class="hc-path">Every parameter explained in depth: <a href="/2026/12/12/how-to-read-your-hamclock-screen/">How to Read Your HamClock</a></p>
+
 <div class="dm-box" markdown="1">
 <p class="dm-box-label">In short</p>
 A ready-made clock comes with a layout someone else chose. After a morning of trying, this is the layout I settled on for my own station: 25 W, a wire antenna in the city, FT8 and SSB, and WWFF hunting and activating. It answers the four questions I have before I switch on the radio: who is on the air, which bands are open from here, what does the forecast say, and is the sun behaving?
@@ -1720,7 +1727,7 @@ Together: a quiet, decent day. Nothing to worry about, so the choice of band dep
 HF Bands said 17-15 was only Fair and 12-10 Poor. Live Spots showed 443 spots on 17 m and 172 on 12 m from my own grid square in a quarter of an hour. So those bands were clearly open from Belgium at that moment, better than the world-wide forecast. And 80 m with 0 spots at noon is exactly what you expect: by day the D layer swallows it. **When forecast and measurement disagree, believe the measurement.** It is the five-check method of [12.0](#hc-12-0) in practice.
 </div>
 
-**On The Air (pane 1).** Each line: frequency in kHz (coloured per band), the activator's callsign, the reference (for example ON-01464 for a Belgian WWFF reserve, GB-3388 for a British one) and a short region code. On my screen, ON3EM was activating ON-01464 on 7197 kHz: a Belgian reserve, 40 m, perfect to hunt from home.
+**On The Air (pane 1).** Each line: frequency in kHz (coloured per band), the activator's callsign, the reference (for example ON-01464 for a Belgian POTA park, GB-3388 for a British one; WWFF references look different, such as ONFF-0001) and a short region code. On my screen, ON3EM was activating the Belgian park ON-01464 on 7197 kHz: 40 m, perfect to hunt from home. <!-- HAMCLOCK 2026-12-12: corrected, ON-01464 is a POTA reference, not WWFF -->
 
 **DX Cluster (left).** Frequency (coloured per band), callsign and age of the spot. The server name in green means connected. **CLR** clears the list, **FLT** means a filter is active, and the small number with an arrow tells you how many more spots are above or below. A small letter after a call marks a special activity, for example **P** for a park activation. At the bottom, a line such as `WCY K1 A9 SFI119 R58` is a space weather report sent by the cluster itself: K index 1, A index 9, solar flux 119, sunspot number 58. It differs a bit from the SSN in the side pane because it comes from another source and moment.
 
@@ -1776,7 +1783,7 @@ The default assumption is 100 W in CW. With 25 W in SSB the real chances are muc
 "Only" with nothing typed means "show only... nothing". You get an empty list or an error. Always type something, or set the list to Off to see all spots again.
 </div>
 
-<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-filtered.jpg" alt="My HamClock after filtering: the DX Cluster with FLT showing only spots between 40 and 10 m, On The Air with ON3EM on ON-01464, Live Spots, HF Bands and the space weather column" loading="lazy"><figcaption>After filtering: FLT in the cluster pane, only my bands in the list. In On The Air, ON3EM activating the Belgian reserve ON-01464 on 40 m.</figcaption></figure>
+<figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-filtered.jpg" alt="My HamClock after filtering: the DX Cluster with FLT showing only spots between 40 and 10 m, On The Air with ON3EM on ON-01464, Live Spots, HF Bands and the space weather column" loading="lazy"><figcaption>After filtering: FLT in the cluster pane, only my bands in the list. In On The Air, ON3EM activating the Belgian POTA park ON-01464 on 40 m.</figcaption></figure>
 
 <div class="dm-box dm-steps" markdown="1">
 <p class="dm-box-label">Step plan: a calmer map with fewer lines</p>
