@@ -627,13 +627,14 @@ For people who are mainly interested in propagation, the official manual suggest
 
 Here you read who you are, what time it is, which version runs and which server your clock talks to. It is also where the control menu (the padlock) lives.
 
-<figure class="dm-fig dm-narrow"><img src="/assets/images/hamclock/hamclock-infobar-server-version.jpg" alt="Close-up of the info pane: callsign, a red box around the info bar with Up 28s, ohb.hamclock.app and V4.33, the UTC clock and date" loading="lazy"><figcaption>The info bar (red box) shows the server (ohb.hamclock.app) and the version (V4.33). The line alternates with IP address, CPU temperature, disk and Wi-Fi. Photo: ON4RF.</figcaption></figure>
+<!-- HAMCLOCK 2026-12-13: ON4RF photo (callsign typo ON3VC) replaced by my own clock -->
+<figure class="dm-fig dm-narrow"><img src="/assets/images/hamclock/hc-real-infobar.jpg" alt="Close-up of my info pane: ON3VZ, a red box around the info bar with Up 1h 54m, ohb.hamclock.app and V4.34, the UTC clock 11:27:54 and the date Fri 11 Dec 2026" loading="lazy"><figcaption>The info bar (red box) on my own clock: uptime, the server (ohb.hamclock.app) and the version (V4.34). The line alternates with IP address, CPU temperature, disk use and Wi-Fi strength.</figcaption></figure>
 
 | Part | What you see | Clicking |
 |---|---|---|
 | Callsign | Your callsign | Left of the call: text colour; right of it: background colour; in the middle: show your own text instead of (or alternating with) your call |
 | Info bar | Up (how long the clock has been running), then in turn: local IP, public IP, backend address, backend IP, CPU temperature, disk space, Wi-Fi strength | On the Wi-Fi strength: a graph of the signal |
-| Version number | Right in the info bar, for example V4.33 | Red = update available: click to update. Not red: shows what changed in the latest version |
+| Version number | Right in the info bar, for example V4.34 | Red = update available: click to update. Not red: shows what changed in the latest version |
 | Big clock | Always UTC. A large question mark, or 00:00 on 1 January 1970 = time unknown (usually no internet) | Click the digits to shift the time ([section 11.4](#hc-11-4)) |
 | Date | Day and date | Click to choose the date format |
 | UTC button | UTC, LCL (blue) or OFF (red) | Click: switch between UTC and local time. Red OFF = the time has been shifted; click to return to real UTC |
@@ -1456,7 +1457,7 @@ Look at the top left of the screen. Give the clock a minute after it has started
 | 3. The version | Right in the same info bar | 4.24 or higher (mine: V4.34) | Lower than 4.24 |
 | 4. Live data | The DX Cluster pane | Green server name, spots appear | Red server name, "DX Cluster error ... Connection failed" |
 
-<figure class="dm-fig dm-narrow"><img src="/assets/images/hamclock/hamclock-infobar-server-version.jpg" alt="Photo of the top left of a real HamClock with the server ohb.hamclock.app and version V4.33 marked" loading="lazy"><figcaption>Close-up: server and version in the info bar. Photo: ON4RF.</figcaption></figure>
+<figure class="dm-fig dm-narrow"><img src="/assets/images/hamclock/hc-real-infobar.jpg" alt="Close-up of the top left of my HamClock with the server ohb.hamclock.app and version V4.34 marked" loading="lazy"><figcaption>Close-up: server and version in the info bar of my own clock.</figcaption></figure>
 
 All four good? Then your clock works. Something not good? Go to [9.8](#hc-9-8).
 
