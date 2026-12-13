@@ -163,7 +163,7 @@ Elk vak krijgt dezelfde behandeling:
 3. **Hoe je het interpreteert:** wat goed is, wat slecht is, en de valkuilen.
 4. **Mijn lezing** van precies dat scherm.
 
-De schema's en de schermteksten van HamClock zelf blijven in het Engels, want zo staan ze ook op je klok.
+De schema's en de schermteksten van HamClock zelf staan in het Engels, want zo verschijnen ze ook op je klok.
 
 <div class="dm-box dm-why" markdown="1">
 <p class="dm-box-label">De belangrijkste regel</p>
