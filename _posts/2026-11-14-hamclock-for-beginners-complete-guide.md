@@ -4,6 +4,8 @@ title: "HamClock for Beginners: What It Is, How to Read It, and How to Keep It R
 tags: ['HamClock', 'Elwood Downey', 'WB0OEW', 'Propagation', 'Space Weather', 'DX Cluster', 'VOACAP', 'Raspberry Pi', 'Open HamClock Backend', 'OpenHamClock', 'Shack', 'Beginners']
 excerpt: "A complete beginner's guide to HamClock in 2026, with real photos of my own clock: why it matters, what it shows, what is inside the box and how it connects, how to connect it, how to read every pane and the space weather numbers, the setup page by page, a recommended daily layout with tips and tricks, real-life scenarios, how to move an old clock to a new backend after the death of its creator Elwood Downey, WB0OEW, how to build one yourself, troubleshooting, and the alternatives."
 topics: ['Station & Equipment', 'Tools & Software']
+alt_lang_url: /nl/hamclock-gids/
+alt_lang: nl
 description: "A complete beginner's guide to HamClock in 2026: what it shows, how to read every pane and the space weather data, setup, and how to keep it running."
 keywords: "HamClock, WB0OEW, Elwood Downey, OpenHamClock, propagation, space weather, DX cluster, VOACAP, Raspberry Pi, shack, beginners"
 ---
@@ -110,6 +112,11 @@ keywords: "HamClock, WB0OEW, Elwood Downey, OpenHamClock, propagation, space wea
 .hc-pair .dm-fig { margin: 0; }
 .dm-article h4 { margin-top: 1.8rem; }
 @media (max-width: 760px) { .hc-legend-list, .hc-pair { grid-template-columns: 1fr; } }
+
+/* HAMCLOCK-NL 2026-12-13: language switch button to the Dutch version. Revert: remove this rule. */
+.hc-lang { margin: -.2rem 0 1rem !important; }
+.hc-lang a { display: inline-block; padding: .35rem .85rem; border: 1px solid var(--c-border); border-radius: 999px; background: var(--c-surface-2); font-size: .88rem; font-weight: 600; text-decoration: none !important; color: var(--c-text) !important; }
+.hc-lang a:hover { border-color: var(--dm-accent); }
 </style>
 
 <div class="dm-article qo-layout" markdown="1">
@@ -164,6 +171,8 @@ keywords: "HamClock, WB0OEW, Elwood Downey, OpenHamClock, propagation, space wea
 <div class="qo-main" markdown="1">
 
 <p class="dm-kicker">ON3VZ · Shack · The complete beginner's guide</p>
+
+<p class="hc-lang"><a href="/nl/hamclock-gids/" hreflang="nl" lang="nl">🇧🇪 Lees deze gids in het Nederlands</a></p>
 <p class="dm-lead">A HamClock puts everything a radio amateur wants to know about the bands, the sun and the world on one screen: UTC, the grey line, band conditions, space weather, live spots, contests, satellites and the moon. In January 2026 its creator passed away and the original server went offline. The community took over. This guide explains what a HamClock is, how to connect and read it, how to set it up, and how to keep it running in 2026 and beyond.</p>
 <p class="dm-byline">ON3VZ Kristof Cornelis · November 2026, updated December 2026 · HamClock version 4.34</p>
 
@@ -2551,7 +2560,7 @@ A filter on the DX Cluster, ONTA and ADIF. You set it on setup page 2 or with a 
 | New countries | NADXCC | Only countries not yet in your ADIF log |
 | New prefixes, squares or bands | NAPREF, NAGRID, NABAND | The same for prefixes, locator squares or bands |
 
-Use it to hunt an expedition, to see only your own bands and modes, or to look specifically for new countries for DXCC.
+A watch list has four states: **Off** (kept but without effect), **Red** (show everything, matches in red), **Only** (show only what matches) and **Not** (show only what does not match). Use it to hunt an expedition, to see only your own bands and modes, or to look specifically for new countries for DXCC.
 
 ### 17.2 Linking WSJT-X
 

@@ -154,7 +154,7 @@ keywords: "HamClock, scherm lezen, SFI, Kp, A-index, DRAP, VOACAP, Live Spots, P
 
 <h2 id="rd-1">1. Zo gebruik je dit artikel</h2>
 
-Dit is de tegenhanger van mijn grote [HamClock-gids](/2026/11/14/hamclock-for-beginners-complete-guide/) (in het Engels). Die gids legt uit wat een HamClock is, hoe je hem aansluit en hoe je hem instelt. Dit artikel gaat alleen over het **lezen** van het scherm.
+Dit is de tegenhanger van mijn grote [HamClock-gids](/nl/hamclock-gids/). Die gids legt uit wat een HamClock is, hoe je hem aansluit en hoe je hem instelt. Dit artikel gaat alleen over het **lezen** van het scherm.
 
 Elk vak krijgt dezelfde behandeling:
 
@@ -174,7 +174,7 @@ Waar ik iets niet kon bevestigen in de officiële documentatie, zeg ik dat erbij
 
 <h2 id="rd-2">2. Het scherm in vijf blikken</h2>
 
-Mijn indeling (hoe je die instelt, staat in [de gids, My daily dashboard](/2026/11/14/hamclock-for-beginners-complete-guide/#hc-11-0)) beantwoordt vijf vragen, in deze volgorde:
+Mijn indeling (hoe je die instelt, staat in [de gids, Mijn dagelijkse dashboard](/nl/hamclock-gids/#hc-11-0)) beantwoordt vijf vragen, in deze volgorde:
 
 | Blik | Kijk naar | Vraag |
 |---|---|---|
@@ -385,7 +385,7 @@ De DX-cluster is een wereldwijd netwerk waar radioamateurs stations melden ("spo
 #### Hoe interpreteer je het
 
 - **Vers telt.** Een spot van 1 minuut is goud waard, een spot van 30 minuten kan al weg zijn.
-- **Een spot bewijst niet dat jij hem hoort.** De spotter kan duizenden kilometers van jou zitten. Daarom filter ik waar mogelijk op spots uit Europa ([gids, 11.0](/2026/11/14/hamclock-for-beginners-complete-guide/#hc-11-0)).
+- **Een spot bewijst niet dat jij hem hoort.** De spotter kan duizenden kilometers van jou zitten. Daarom filter ik waar mogelijk op spots uit Europa ([gids, 11.0](/nl/hamclock-gids/#hc-11-0)).
 - **Veel spots op één band** = de band is ergens open en druk. Kijk in Live Spots of hij open is **vanaf hier**.
 
 <h2 id="rd-8">8. On The Air</h2>
@@ -507,7 +507,7 @@ Tientallen roze 10 m-lijnen van West-Europa naar de VS, de Caraïben (6Y5, HK) e
 
 <h3 id="rd-11-3">Voorbeeld 3: de avond en de grey line</h3>
 
-Dit voorbeeld volgt nog: een scherm rond zonsondergang met Night aan, om te tonen hoe 40 en 80 m tot leven komen langs de grey line. Tot dan: zie [de grey line in de gids](/2026/11/14/hamclock-for-beginners-complete-guide/#hc-12-3) (in het Engels).
+Dit voorbeeld volgt nog: een scherm rond zonsondergang met Night aan, om te tonen hoe 40 en 80 m tot leven komen langs de grey line. Tot dan: zie [de grey line in de gids](/nl/hamclock-gids/#hc-12-3).
 
 <h2 id="rd-12">12. Spiekbriefje</h2>
 
@@ -537,7 +537,7 @@ Dit voorbeeld volgt nog: een scherm rond zonsondergang met Night aan, om te tone
 - NOAA Space Weather Prediction Center: de K-index en de G-stormschaal.
 - HamQSL.com, N0NBH: de bandcondities in het vak HF Bands.
 - Mijn eigen klok, versie 4.34, op 11 en 12 december 2026.
-- En de grote [HamClock-gids](/2026/11/14/hamclock-for-beginners-complete-guide/) op deze site (in het Engels), voor installatie en achtergrond.
+- En de grote [HamClock-gids](/nl/hamclock-gids/) op deze site, voor installatie en achtergrond.
 
 Vragen of correcties? Gebruik de [contactpagina](/contact/). Ik verbeter liever een fout dan dat ze hier blijft staan.
 
