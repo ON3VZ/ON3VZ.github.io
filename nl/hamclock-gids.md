@@ -1582,7 +1582,7 @@ Goed om te weten: met gpsd of NMEA op volgen, volgt de klok een bewegende locati
 | port | De poort | `7300` |
 | login | Je roepnaam met een SSID | Bijvoorbeeld `ON3VZ-5`. Het nummer van 1 tot 99 moet verschillen voor elk toestel dat met jouw roepnaam inlogt. Maximaal 10 tekens. |
 | watch | Een filterlijst | Voorlopig leeg laten ([hoofdstuk 17](#hc-17)) |
-| Cluster Commands | Commando's die bij het inloggen naar de cluster gestuurd worden | Voorlopig leeg laten; alleen de regels op On worden verstuurd |
+| Cluster Commands | Commando's die bij het inloggen naar de cluster gestuurd worden | Voorlopig leeg laten; alleen de regels op On worden verstuurd. Alleen Europese spots? Zie [het stappenplan in 11.0](#hc-cluster-eu) |
 
 <div class="dm-box dm-why" markdown="1">
 <p class="dm-box-label">Achtergrond: cluster commands</p>
@@ -1785,6 +1785,35 @@ De standaardaanname is 100 W in CW. Met 25 W in SSB zijn de echte kansen veel kl
 <div class="dm-box dm-warn" markdown="1">
 <p class="dm-box-label">Only met een leeg veld werkt niet</p>
 "Only" zonder iets in te typen betekent "toon alleen... niets". Je krijgt een lege lijst of een fout. Typ altijd iets, of zet de lijst op Off om weer alle spots te zien.
+</div>
+
+<div class="dm-box dm-steps" id="hc-cluster-eu" markdown="1">
+<p class="dm-box-label">Stappenplan: alleen spots die in Europa gehoord zijn</p>
+De watch list filtert op banden en roepnamen, niet op wie de spot maakte. Een spot van een station in Brazilië dat een Japans station hoort, zegt weinig over wat jij in België kan horen. Daarom vraag ik de clusterserver zelf om alleen spots te sturen die door stations in Europa gemaakt zijn. Het gespotte station mag overal ter wereld zitten; alleen de spotter moet in Europa zitten.
+
+1. Open de setup: kies in het hangslotmenu **Restart HamClock** en tik binnen 10 seconden op het scherm, of klik op het hangslotje en kies **Setup** als je versie die optie toont.
+2. Ga naar **pagina 2** met het pijltje rechtsonder.
+3. Bij **Cluster Commands** zie je enkele lege regels, elk met een oranje **Off** ervoor.
+4. Klik in de **eerste regel** en typ: `clear/spots all`. Dat wist een eventuele oude filter op de server, zodat je proper begint.
+5. Klik op de oranje **Off** voor die regel, zodat er **On** staat.
+6. Klik in de **tweede regel** en typ: `accept/spots by_zone 14,15,16,20`. Dat betekent: aanvaard alleen spots die gemaakt zijn door stations in CQ-zones 14, 15, 16 en 20.
+7. Klik op de oranje **Off** voor de tweede regel, zodat ook daar **On** staat.
+8. Klik op **Done**. HamClock herstart en logt opnieuw in op de cluster; de twee commando's worden bij elke login verstuurd.
+9. Controleer: de naam van de clusterserver is weer groen en er komen spots binnen. Het kan een minuut duren voor de lijst zich vult.
+
+| CQ-zone | Omvat, ruwweg |
+|---|---|
+| 14 | West-Europa: België, Nederland, Frankrijk, het Verenigd Koninkrijk, Spanje, Portugal, Zwitserland |
+| 15 | Centraal-Europa: Duitsland, Italië, Oostenrijk, Polen, Tsjechië, Scandinavië |
+| 16 | Oost-Europa: Oekraïne, Wit-Rusland, Europees Rusland |
+| 20 | Zuidoost-Europa: de Balkan, Griekenland, Turkije, Cyprus |
+
+Wil je het strenger? Gebruik alleen `14,15`. Wil je weer alle spots? Zet beide regels op **Off** (of vervang regel 2 door `clear/spots all`) en klik op Done.
+</div>
+
+<div class="dm-box dm-warn" markdown="1">
+<p class="dm-box-label">Opgelet: typ de commando's exact over</p>
+HamClock controleert deze commando's niet. Een tikfout gaat zo naar de server, en dan wordt er niets gefilterd (of krijg je helemaal geen spots). Het zijn DXSpider-commando's; ze werken op `dxspider.co.uk`. Een ander type cluster gebruikt misschien andere commando's. De watch list (banden) en deze cluster commands (spotters) werken samen: eerst stuurt de server alleen Europese spots, daarna toont HamClock alleen jouw banden.
 </div>
 
 <figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-filtered.jpg" alt="Mijn HamClock na het filteren: de DX Cluster met FLT en alleen spots tussen 40 en 10 m, On The Air met ON3EM op ON-01464, Live Spots, HF Bands en de ruimteweerkolom" loading="lazy"><figcaption>Na het filteren: FLT in het clustervak, alleen mijn banden in de lijst. In On The Air activeert ON3EM het Belgische POTA-park ON-01464 op 40 m.</figcaption></figure>

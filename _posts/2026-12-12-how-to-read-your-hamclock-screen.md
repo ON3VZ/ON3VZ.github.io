@@ -383,7 +383,7 @@ The DX cluster is a worldwide network where radio amateurs report ("spot") stati
 #### How to interpret it
 
 - **Fresh is what counts.** A spot of 1 minute is gold, a spot of 30 minutes may be gone.
-- **A spot is not proof you can hear it.** The spotter may be thousands of kilometres from you. That is why I filter on spots from Europe where possible ([guide, 11.0](/2026/11/14/hamclock-for-beginners-complete-guide/#hc-11-0)).
+- **A spot is not proof you can hear it.** The spotter may be thousands of kilometres from you. That is why I filter on spots from Europe where possible ([how to set that up](/2026/11/14/hamclock-for-beginners-complete-guide/#hc-cluster-eu)).
 - **Many spots on one band** = the band is open somewhere and busy. Check Live Spots to see whether it is open **from here**.
 
 <h2 id="rd-8">8. On The Air</h2>
@@ -421,8 +421,8 @@ On The Air lists **activators**: stations operating from a park, a summit, an is
 Many places are both a POTA park and a WWFF area, with a different reference in each programme.
 
 <div class="dm-box dm-warn" markdown="1">
-<p class="dm-box-label">I got this wrong at first</p>
-On 11 December I saw ON3EM on ON-01464 and called it a WWFF reference. It is a POTA park reference: Belgian WWFF references start with ONFF. If you hunt WWFF only, make sure WWFF is ticked in the header menu and look for the ...FF- references.
+<p class="dm-box-label">POTA or WWFF?</p>
+ON-01464 (ON3EM on 11 December) is a POTA park reference. Belgian WWFF references start with ONFF. If you hunt WWFF only, make sure WWFF is ticked in the header menu and look for the ...FF- references.
 </div>
 
 <h2 id="rd-9">9. The map</h2>

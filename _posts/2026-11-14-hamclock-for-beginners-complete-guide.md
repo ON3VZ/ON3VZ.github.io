@@ -1587,7 +1587,7 @@ Good to know: with gpsd or NMEA set to follow, the clock follows a moving locati
 | port | The port | `7300` |
 | login | Your callsign with an SSID | For example `ON3VZ-5`. The number from 1 to 99 must be different for every device that logs in with your callsign. Maximum 10 characters. |
 | watch | A filter list | Leave empty for now ([section 17](#hc-17)) |
-| Cluster Commands | Commands sent to the cluster at login | Leave empty for now; only the ones set to On are sent |
+| Cluster Commands | Commands sent to the cluster at login | Leave empty for now; only the ones set to On are sent. Only European spots? See [the step plan in 11.0](#hc-cluster-eu) |
 
 <div class="dm-box dm-why" markdown="1">
 <p class="dm-box-label">Background: cluster commands</p>
@@ -1791,6 +1791,36 @@ The default assumption is 100 W in CW. With 25 W in SSB the real chances are muc
 <div class="dm-box dm-warn" markdown="1">
 <p class="dm-box-label">Only with an empty field does not work</p>
 "Only" with nothing typed means "show only... nothing". You get an empty list or an error. Always type something, or set the list to Off to see all spots again.
+</div>
+
+<!-- HAMCLOCK 2026-12-13: European spotters only via cluster commands. Revert: remove this box. -->
+<div class="dm-box dm-steps" id="hc-cluster-eu" markdown="1">
+<p class="dm-box-label">Step plan: only spots heard from Europe</p>
+The watch list filters on bands and calls, not on who made the spot. A spot from a station in Brazil that hears a Japanese station tells you little about what you can hear in Belgium. So I ask the cluster server itself to send only spots made by stations in Europe. The station that was spotted may be anywhere in the world; only the spotter has to be in Europe.
+
+1. Open the setup: in the padlock menu choose **Restart HamClock** and tap the screen within 10 seconds, or click the padlock and choose **Setup** if your version shows that option.
+2. Go to **page 2** with the arrow at the bottom right.
+3. At **Cluster Commands** you see several empty lines, each with an orange **Off** in front of it.
+4. Click in the **first line** and type: `clear/spots all`. This wipes any old filter on the server, so you start clean.
+5. Click the orange **Off** in front of that line, so it reads **On**.
+6. Click in the **second line** and type: `accept/spots by_zone 14,15,16,20`. This means: only accept spots made by stations in CQ zones 14, 15, 16 and 20.
+7. Click the orange **Off** in front of the second line, so it also reads **On**.
+8. Click **Done**. HamClock restarts and logs in to the cluster again; the two commands are sent at every login.
+9. Check: the cluster server name is green again, and spots keep coming in. It can take a minute before the list fills.
+
+| CQ zone | Covers, roughly |
+|---|---|
+| 14 | Western Europe: Belgium, the Netherlands, France, the United Kingdom, Spain, Portugal, Switzerland |
+| 15 | Central Europe: Germany, Italy, Austria, Poland, Czechia, Scandinavia |
+| 16 | Eastern Europe: Ukraine, Belarus, European Russia |
+| 20 | South-eastern Europe: Balkans, Greece, Turkey, Cyprus |
+
+Want it tighter? Use only `14,15`. Want all spots again? Set both lines to **Off** (or replace line 2 with `clear/spots all`) and click Done.
+</div>
+
+<div class="dm-box dm-warn" markdown="1">
+<p class="dm-box-label">Watch out: type the commands exactly</p>
+HamClock does not check these commands. A typing error is passed to the server as it is, and then nothing is filtered (or you get no spots at all). The commands are DXSpider commands; they work on `dxspider.co.uk`. Another cluster type may use other commands. The watch list (bands) and these cluster commands (spotters) work together: first the server sends only European spots, then HamClock shows only your bands.
 </div>
 
 <figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-filtered.jpg" alt="My HamClock after filtering: the DX Cluster with FLT showing only spots between 40 and 10 m, On The Air with ON3EM on ON-01464, Live Spots, HF Bands and the space weather column" loading="lazy"><figcaption>After filtering: FLT in the cluster pane, only my bands in the list. In On The Air, ON3EM activating the Belgian POTA park ON-01464 on 40 m.</figcaption></figure>

@@ -385,7 +385,7 @@ De DX-cluster is een wereldwijd netwerk waar radioamateurs stations melden ("spo
 #### Hoe interpreteer je het
 
 - **Vers telt.** Een spot van 1 minuut is goud waard, een spot van 30 minuten kan al weg zijn.
-- **Een spot bewijst niet dat jij hem hoort.** De spotter kan duizenden kilometers van jou zitten. Daarom filter ik waar mogelijk op spots uit Europa ([gids, 11.0](/nl/hamclock-gids/#hc-11-0)).
+- **Een spot bewijst niet dat jij hem hoort.** De spotter kan duizenden kilometers van jou zitten. Daarom filter ik waar mogelijk op spots uit Europa ([zo stel je dat in](/nl/hamclock-gids/#hc-cluster-eu)).
 - **Veel spots op één band** = de band is ergens open en druk. Kijk in Live Spots of hij open is **vanaf hier**.
 
 <h2 id="rd-8">8. On The Air</h2>
@@ -423,8 +423,8 @@ On The Air toont **activatoren**: stations die uitzenden vanuit een park, een be
 Veel plaatsen zijn zowel een POTA-park als een WWFF-gebied, met in elk programma een andere referentie.
 
 <div class="dm-box dm-warn" markdown="1">
-<p class="dm-box-label">Hier vergiste ik me eerst</p>
-Op 11 december zag ik ON3EM op ON-01464 en noemde ik dat een WWFF-referentie. Het is een POTA-parkreferentie: Belgische WWFF-referenties beginnen met ONFF. Jaag je alleen WWFF, kijk dan of WWFF aangevinkt is in het menu onder de kop, en let op de referenties met ...FF-.
+<p class="dm-box-label">POTA of WWFF?</p>
+ON-01464 (ON3EM op 11 december) is een POTA-parkreferentie. Belgische WWFF-referenties beginnen met ONFF. Jaag je alleen WWFF, kijk dan of WWFF aangevinkt is in het menu onder de kop, en let op de referenties met ...FF-.
 </div>
 
 <h2 id="rd-9">9. De kaart</h2>
