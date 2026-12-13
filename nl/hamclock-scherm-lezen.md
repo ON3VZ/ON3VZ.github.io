@@ -352,7 +352,7 @@ VOACAP is een propagatiemodel, oorspronkelijk ontwikkeld voor omroepen. HamClock
 
 <div class="dm-box dm-mean" markdown="1">
 <p class="dm-box-label">Mijn lezing, 12 december: een les over de dode zone</p>
-Mijn DX-doel lag in Engeland, maar een paar honderd kilometer verder. Resultaat: 80 m de hele dag groen, 40 m overdag groen maar 's avonds en 's nachts geel en rood, 30 m alleen overdag, 20 m alleen rood rond de middag, en 17 tot 10 m leeg. **Waarom?** Voor zo'n korte afstand heb je een hoog, steil pad nodig. 's Nachts komt het signaal op 40 m te ver weer op aarde: het springt over Engeland heen (de "skip zone" of dode zone). De hogere banden springen er de hele dag overheen. Daarom ziet de grafiek er zo anders uit dan Live Spots, waar diezelfde hoge banden Australië halen. Er is niets mis: VOACAP beantwoordt een andere vraag. **En er staat nog 100W: ik had het nog niet op mijn echte 25 W gezet.**
+Mijn DX-doel lag in Engeland, maar een paar honderd kilometer verder. Resultaat: 80 m de hele dag groen, 40 m overdag groen maar 's avonds en 's nachts geel en rood, 30 m alleen overdag, 20 m alleen rood rond de middag, en 17 tot 10 m leeg. **Waarom?** Voor zo'n korte afstand heb je een hoog, steil pad nodig. 's Nachts komt het signaal op 40 m te ver weer op aarde: het springt over Engeland heen (de "skip zone" of dode zone). De hogere banden springen er de hele dag overheen. Daarom ziet de grafiek er zo anders uit dan Live Spots, waar diezelfde hoge banden Australië halen. Er is niets mis: VOACAP beantwoordt een andere vraag.
 </div>
 
 <h2 id="rd-7">7. DX Cluster</h2>

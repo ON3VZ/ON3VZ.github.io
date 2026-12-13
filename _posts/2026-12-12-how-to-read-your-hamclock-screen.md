@@ -350,7 +350,7 @@ VOACAP is a propagation model, originally developed for broadcasters. HamClock u
 
 <div class="dm-box dm-mean" markdown="1">
 <p class="dm-box-label">My reading, 12 December: a lesson in skip distance</p>
-My DX target was in England, only a few hundred kilometres away. Result: 80 m green all day, 40 m green by day but yellow and red in the evening and night, 30 m only by day, 20 m only red around midday, and 17 to 10 m empty. **Why?** For such a short distance you need a high, steep path. At night on 40 m the signal comes back to earth too far away: it skips over England (the "skip zone"). The higher bands skip over it all day. That is why the graph looks so different from Live Spots, which shows those same high bands reaching Australia. Nothing is wrong: VOACAP answers a different question. **And it still says 100W: I had not changed it to my real 25 W yet.**
+My DX target was in England, only a few hundred kilometres away. Result: 80 m green all day, 40 m green by day but yellow and red in the evening and night, 30 m only by day, 20 m only red around midday, and 17 to 10 m empty. **Why?** For such a short distance you need a high, steep path. At night on 40 m the signal comes back to earth too far away: it skips over England (the "skip zone"). The higher bands skip over it all day. That is why the graph looks so different from Live Spots, which shows those same high bands reaching Australia. Nothing is wrong: VOACAP answers a different question.
 </div>
 
 <h2 id="rd-7">7. DX Cluster</h2>
