@@ -15,6 +15,12 @@
   <meta name="keywords" content="{{ page.keywords | escape }}">
   {%- endif %}
   <!-- /SEO-META -->
+  <!-- HREFLANG 2026-12-13: language alternates for posts that have a translation (front matter alt_lang + alt_lang_url). Revert: remove this block. -->
+  {%- if page.alt_lang_url %}
+  <link rel="alternate" hreflang="{{ page.lang | default: 'en' }}" href="https://on3vz.github.io{{ page.url }}">
+  <link rel="alternate" hreflang="{{ page.alt_lang }}" href="https://on3vz.github.io{{ page.alt_lang_url }}">
+  {%- endif %}
+  <!-- /HREFLANG -->
   <!-- FRESH THEME (start): hidden switch + light/dark mode, remove to revert -->
   <script>
     window.ON3VZ_FRESH = {

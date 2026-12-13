@@ -5,6 +5,8 @@ tags: ['HamClock', 'Propagation', 'Space Weather', 'VOACAP', 'DX Cluster', 'Live
 excerpt: "A practical companion to my HamClock guide: what every number and setting on the screen means (SSN, SFI, Kp, A, DRAP, VOACAP, Live Spots, HF Bands, DX Cluster, On The Air, the map and the info bar), how to interpret them, and two worked examples with real screens from my own clock."
 topics: ['Station & Equipment', 'Tools & Software']
 description: "How to read a HamClock: every pane, parameter and number explained, with real screens and worked examples for beginners."
+alt_lang_url: /nl/hamclock-scherm-lezen/
+alt_lang: nl
 keywords: "HamClock, how to read, SFI, Kp, A index, DRAP, VOACAP, Live Spots, PSKReporter, HF band conditions, DX cluster, POTA, beginners"
 ---
 <!-- HAMCLOCK-READ 2026-12-12: new post. Revert by deleting this file and assets/images/hamclock/hc-read-*.jpg -->
@@ -110,6 +112,11 @@ keywords: "HamClock, how to read, SFI, Kp, A index, DRAP, VOACAP, Live Spots, PS
 .hc-pair .dm-fig { margin: 0; }
 .dm-article h4 { margin-top: 1.8rem; }
 @media (max-width: 760px) { .hc-legend-list, .hc-pair { grid-template-columns: 1fr; } }
+
+/* HAMCLOCK-NL 2026-12-13: language switch button to the Dutch version. Revert: remove this rule. */
+.hc-lang { margin: -.2rem 0 1rem !important; }
+.hc-lang a { display: inline-block; padding: .35rem .85rem; border: 1px solid var(--c-border); border-radius: 999px; background: var(--c-surface-2); font-size: .88rem; font-weight: 600; text-decoration: none !important; color: var(--c-text) !important; }
+.hc-lang a:hover { border-color: var(--dm-accent); }
 </style>
 <div class="dm-article qo-layout" markdown="1">
 
@@ -137,6 +144,8 @@ keywords: "HamClock, how to read, SFI, Kp, A index, DRAP, VOACAP, Live Spots, PS
 <div class="qo-main" markdown="1">
 
 <p class="dm-kicker">ON3VZ · Shack · HamClock, part 2</p>
+
+<p class="hc-lang"><a href="/nl/hamclock-scherm-lezen/" hreflang="nl" lang="nl">🇧🇪 Lees dit artikel in het Nederlands</a></p>
 
 <p class="dm-lead">A HamClock shows dozens of numbers, colours and lines at once. This post goes through the screen pane by pane: what every parameter means, where it comes from, what is good and what is bad, and how I read it to decide which band to try. With real screens from my own clock, taken on 11 and 12 December 2026.</p>
 <p class="dm-byline">ON3VZ Kristof Cornelis · December 2026 · HamClock version 4.34</p>
