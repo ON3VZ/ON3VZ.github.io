@@ -179,7 +179,7 @@ keywords: "HamClock, WB0OEW, Elwood Downey, OpenHamClock, propagation, space wea
 <!-- HAMCLOCK 2026-12-11: hero photo replaced by my own shack photo. Old photo: hamclock-on4rf-in-the-shack.jpg -->
 <figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-shack.jpg" alt="My shack: the HamClock on a screen on a shelf above the station, below it Log4OM on a monitor and the IC-7300 MK II on a large display tuned to 7.144 MHz LSB" loading="lazy"><figcaption>My HamClock on the shelf above the station, December 2026: version 4.34 on the Open HamClock Backend. Below it the logbook and the IC-7300 MK II. One look up, and I know what the sun and the bands are doing.</figcaption></figure>
 
-This is a long guide on purpose. Since 2026 a lot of HamClock knowledge is scattered over forum posts, videos and manuals that no longer match reality. I wanted one place that explains everything, for someone who starts from zero. You do not have to read it in one go. The same coloured boxes as in the rest of my blog:
+This is a long guide on purpose. Since 2026 a lot of HamClock knowledge is scattered over forum posts, videos and manuals that are no longer always complete or accurate. I wanted one place that explains everything, for someone who starts from zero. You do not have to read it in one go. The same coloured boxes as in the rest of my blog:
 
 <div class="dm-legend"><span class="l-what">Situation or what it is</span><span class="l-why">Why or background</span><span class="l-mean">What it means</span><span class="l-steps">Step plan</span><span class="l-warn">Watch out</span></div>
 
@@ -222,7 +222,7 @@ I wrote this as a reference you can come back to: a record of what HamClock is, 
 | Who maintains HamClock now? | [Section 3](#hc-3) |
 | My HamClock froze or shows old data. What now? | [Section 13](#hc-13) and [section 15](#hc-15) |
 | How do I switch to a new backend (OHB or hamclock.com)? | [Section 13](#hc-13) |
-| What do I need to buy or build to get one? | [Section 6](#hc-6) and [section 14](#hc-14) |
+| What do I need to buy or build to get one? | [Section 6](#hc-6) |
 | How do I connect it, and what is inside the box? | [Section 2.1](#hc-2-1) and [section 2.3](#hc-2-3) |
 | How do I read the space weather numbers? | [Section 8](#hc-8) |
 | Is there a browser alternative without installing anything? | [Section 16](#hc-16) |
@@ -519,7 +519,7 @@ Both working backends do their job. Pick one and stay with it. My clock from ON4
 
 The web versions only work while the HamClock program is running on the device.
 
-<h2 id="hc-6">6. What do you need? The possible routes</h2>
+<h2 id="hc-6">6. Which route is yours?</h2>
 
 <div class="dm-box" markdown="1">
 <p class="dm-box-label">In short</p>
@@ -528,33 +528,14 @@ The easiest route is a ready-made box. If you just want a taste without installi
 
 <figure class="dm-fig"><img src="/assets/images/hamclock/hc-decision.svg" alt="Decision tree: do you have a HamClock; does it show a new server and version 4.24 or higher; do you want to install something; which device" loading="lazy"><figcaption>Which route is yours?</figcaption></figure>
 
-All routes, from easy to hard:
+| Your situation | Route | Go to |
+|---|---|---|
+| You bought a ready-made box (for example from ON4RF, or an Inovato Quadra or N0LSR HK1RBOX from the US) | Connect it and set it up | [Chapter 9](#hc-9) and [chapter 10](#hc-10) |
+| You have an older clock that freezes or shows old data | Move it to a new server | [Chapter 13](#hc-13) |
+| You want to build one yourself: Raspberry Pi, Linux PC, Windows, Mac, Android or Fire | Install from scratch | [Chapter 14](#hc-14) |
+| You want to try first, without installing anything | OpenHamClock in your browser | [Chapter 16](#hc-16) |
 
-| Route | What you need | Difficulty | Notes |
-|---|---|---|---|
-| Ready-made box (for example ON4RF) | The box, an HDMI screen, internet | Very easy | Set up in advance; delivery in Europe; personal help |
-| Ready-made box from the US (Inovato Quadra, N0LSR HK1RBOX) | The same | Very easy | Inovato does not ship outside the US |
-| Raspberry Pi with a ready-made image | Pi 3, 4 or 5, SD card, power supply, screen | Easy | Write the image, boot, enter your callsign |
-| Raspberry Pi or Linux PC, build it yourself | The same, plus some patience | Medium | A script does most of the work |
-| Windows PC | Windows 10 or 11 | Easy to hard | Native program by 9M2PJU, or the detour via WSL |
-| Mac | macOS | Easy | HamClock Launcher by KF0VWD |
-| Android, Fire tablet, Fire TV | A device with the app | Easy | Check availability in your country's app store |
-| OpenHamClock instead of HamClock | A web browser | Very easy | A different program, see [section 16](#hc-16) |
-
-### The box from ON4RF
-
-Filip, ON4RF, builds his HamClocks on a small TV box; mine is an HK1 RBOX with a Linux desktop, a USB Wi-Fi stick and the latest HamClock ([2.3](#hc-2-3)). He sets your callsign and locator and prepares a few panes, so the clock shows something useful straight away. It is really a small computer: you can use it for other things too. He delivers all over Europe and helps you personally if something goes wrong.
-
-### What you almost always need
-
-- **A screen with an HDMI input.** An old flat screen TV works fine and gets a second life in the shack.
-- **A stable internet connection**, preferably with a network cable (UTP). Wi-Fi works too, but a cable is more reliable.
-- **A mouse and keyboard, temporarily**, for the first setup. After that everything can be done from the browser.
-- **For a Raspberry Pi 4 or 5:** a micro-HDMI to HDMI cable. A normal HDMI cable does not fit.
-
-### Which resolution?
-
-HamClock comes in four fixed sizes: 800×480, 1600×960, 2400×1440 and 3200×1920 pixels. A normal Full HD screen (1920×1080) is best served with **1600×960**. That is a little smaller than the screen, so in full screen mode you get a narrow black border. That is not a fault.
+Not sure? A ready-made box is the easiest start. Filip, ON4RF, delivers all over Europe, sets your callsign and locator in advance and helps you personally ([2.3](#hc-2-3)). Inovato does not ship outside the US.
 
 <h2 id="hc-7">7. A tour of the screen</h2>
 
@@ -2301,6 +2282,13 @@ The easiest DIY route is a Raspberry Pi with a ready-made image. If you prefer t
 | Windows | .exe from 9M2PJU | [14.4](#hc-14-4) |
 | Mac | HamClock Launcher | [14.5](#hc-14-5) |
 | Android, Fire | The app | [14.6](#hc-14-6) |
+
+<div class="dm-box dm-why" markdown="1">
+<p class="dm-box-label">Before you start: resolution and cable</p>
+HamClock comes in four fixed sizes: 800×480, 1600×960, 2400×1440 and 3200×1920 pixels. A normal Full HD screen (1920×1080) is best served with **1600×960**. That is a little smaller than the screen, so in full screen mode you get a narrow black border. That is not a fault.
+
+A Raspberry Pi 4 or 5 has a micro-HDMI port: you need a micro-HDMI to HDMI cable. A normal HDMI cable does not fit.
+</div>
 
 <h3 id="hc-14-1">14.1 Raspberry Pi with a ready-made image</h3>
 

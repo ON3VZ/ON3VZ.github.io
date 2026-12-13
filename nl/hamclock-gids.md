@@ -173,12 +173,12 @@ keywords: "HamClock, WB0OEW, Elwood Downey, OpenHamClock, propagatie, ruimteweer
 
 <p class="hc-lang"><a href="/2026/11/14/hamclock-for-beginners-complete-guide/" hreflang="en" lang="en">🇬🇧 Read this guide in English</a></p>
 
-<p class="dm-lead">Een HamClock zet alles wat een radioamateur wil weten over de banden, de zon en de wereld op één scherm: UTC, de grey line, bandcondities, ruimteweer, live spots, contesten, satellieten en de maan. In januari 2026 overleed de maker en ging de oorspronkelijke server offline. De gemeenschap nam het over. Deze gids legt uit wat een HamClock is, hoe je hem aansluit en leest, hoe je hem instelt, en hoe je hem in 2026 en daarna draaiende houdt.</p>
+<p class="dm-lead">Een HamClock zet alles wat een radioamateur wil weten over de banden, de zon en de wereld op één scherm: UTC, de grey line, bandcondities, ruimteweer, live spots, contesten, satellieten en de maan. In januari 2026 overleed de maker en ging de oorspronkelijke server offline. De community nam het over. Deze gids legt uit wat een HamClock is, hoe je hem aansluit en leest, hoe je hem instelt, en hoe je hem in 2026 en daarna draaiende houdt.</p>
 <p class="dm-byline">ON3VZ Kristof Cornelis · november 2026, bijgewerkt december 2026 · HamClock versie 4.34</p>
 
 <figure class="dm-fig"><img src="/assets/images/hamclock/hc-real-shack.jpg" alt="Mijn shack: de HamClock op een scherm op een plank boven het station, eronder Log4OM op een monitor en de IC-7300 MK II op een groot scherm afgestemd op 7,144 MHz LSB" loading="lazy"><figcaption>Mijn HamClock op de plank boven het station, december 2026: versie 4.34 op de Open HamClock Backend. Eronder het logboek en de IC-7300 MK II. Eén blik omhoog en ik weet wat de zon en de banden doen.</figcaption></figure>
 
-Dit is bewust een lange gids. Sinds 2026 zit veel kennis over HamClock verspreid over forumberichten, video's en handleidingen die niet meer kloppen met de werkelijkheid. Ik wilde één plek die alles uitlegt, voor iemand die van nul begint. Je hoeft hem niet in één keer te lezen. De schema's zijn in het Engels gebleven, net als de teksten op het scherm van HamClock zelf. Dezelfde gekleurde kaders als in de rest van mijn blog:
+Dit is bewust een lange gids. Sinds 2026 zit veel kennis over HamClock verspreid over forumberichten, video's en handleidingen die niet altijd meer volledig kloppen. Ik wilde één plek die alles uitlegt, voor iemand die van nul begint. Je hoeft hem niet in één keer te lezen. De schema's staan in het Engels, net als de teksten op het scherm van HamClock zelf. Dezelfde gekleurde kaders als in de rest van mijn blog:
 
 <div class="dm-legend"><span class="l-what">Situatie of wat het is</span><span class="l-why">Waarom of achtergrond</span><span class="l-mean">Wat het betekent</span><span class="l-steps">Stappenplan</span><span class="l-warn">Opgelet</span></div>
 
@@ -196,7 +196,7 @@ Wil je er zelf een bouwen? Ga naar [hoofdstuk 14](#hc-14). Onbekende woorden sta
 
 Via Filip, ON4RF, kon ik een van de laatste kant-en-klare HamClocks op de kop tikken die hij nog had: een klein kastje, nieuw in de doos, dat je met een HDMI-kabel op een scherm aansluit. Filip stelt het vooraf in met je roepnaam en locator.
 
-Toen ik me erin begon in te lezen, liep ik tegen twee problemen aan. De meeste uitleg gaat ervan uit dat je al weet wat SFI, Kp of VOACAP betekenen. En sinds begin 2026 is er veel veranderd: de maker van HamClock overleed, de oorspronkelijke server ging offline en de gemeenschap nam het over. Veel handleidingen op het internet kloppen daardoor niet meer.
+Toen ik me erin begon in te lezen, liep ik tegen twee problemen aan. De meeste uitleg gaat ervan uit dat je al weet wat SFI, Kp of VOACAP betekenen. En sinds begin 2026 is er veel veranderd: de maker van HamClock overleed, de oorspronkelijke server ging offline en de community nam het over. Veel handleidingen op het internet kloppen daardoor niet meer.
 
 Deze gids brengt alles samen wat ik vond: de officiële handleiding van het nieuwe team, de websites van de verschillende projecten, de presentatie en demo van Filip, en de ervaring van andere amateurs. De bronnen staan op het einde. Waar iets afhangt van je eigen klok of land, zeg ik dat, zodat je het zelf kan nakijken.
 
@@ -209,7 +209,7 @@ Voor een nieuwe amateur is propagatie het moeilijkste om gevoel voor te krijgen.
 
 Drie dingen maken het de moeite om dit nu op te schrijven:
 
-- **Het verdween bijna.** De maker overleed, de server waarvan alles afhing zou offline gaan, en een paar maanden wist niemand of de klokken zouden blijven werken. Ze werken nog, omdat een gemeenschap insprong. Maar net die geschiedenis is het soort kennis dat vervaagt: over een jaar weten weinig nieuwe eigenaars nog waarom er twee backends zijn, wat `-b` betekent of waarom een oude truc met het hosts-bestand nu een slecht idee is.
+- **Het verdween bijna.** De maker overleed, de server waarvan alles afhing zou offline gaan, en een paar maanden wist niemand of de klokken zouden blijven werken. Ze werken nog, omdat de community insprong. Maar net die geschiedenis is het soort kennis dat vervaagt: over een jaar weten weinig nieuwe eigenaars nog waarom er twee backends zijn, wat `-b` betekent of waarom een oude truc met het hosts-bestand nu een slecht idee is.
 - **De informatie is verspreid en deels verouderd.** Er bestaat goede uitleg in forumberichten, video's, pdf's en blogs, maar veel daarvan is van voor 2026. Sommige beschrijven een server die niet meer bestaat. Een nieuwkomer kan niet zien welk advies nog geldt.
 - **Twee gelijkaardige namen zorgen voor verwarring.** "HamClock", "Open HamClock", "OpenHamClock", "hamclock.com" en "hamclock.co.uk" zijn verschillende dingen. Deze gids houdt ze uit elkaar.
 
@@ -221,7 +221,7 @@ Ik schreef dit als naslagwerk waar je naar kan terugkeren: een verslag van wat H
 | Wie onderhoudt HamClock nu? | [Hoofdstuk 3](#hc-3) |
 | Mijn HamClock bevroor of toont oude gegevens. Wat nu? | [Hoofdstuk 13](#hc-13) en [hoofdstuk 15](#hc-15) |
 | Hoe schakel ik over naar een nieuwe backend (OHB of hamclock.com)? | [Hoofdstuk 13](#hc-13) |
-| Wat moet ik kopen of bouwen om er een te hebben? | [Hoofdstuk 6](#hc-6) en [hoofdstuk 14](#hc-14) |
+| Wat moet ik kopen of bouwen om er een te hebben? | [Hoofdstuk 6](#hc-6) |
 | Hoe sluit ik hem aan, en wat zit er in het kastje? | [Hoofdstuk 2.1](#hc-2-1) en [hoofdstuk 2.3](#hc-2-3) |
 | Hoe lees ik de ruimteweercijfers? | [Hoofdstuk 8](#hc-8) en het aparte artikel [Je HamClock lezen](/nl/hamclock-scherm-lezen/) |
 | Is er een alternatief in de browser, zonder iets te installeren? | [Hoofdstuk 16](#hc-16) |
@@ -239,7 +239,7 @@ HamClock verandert snel; om de paar weken verschijnt er een nieuwe versie. Waar 
 
 **Heb ik een tv nodig?** Nee, maar je hebt een scherm met een HDMI-ingang nodig: een oude tv, een computerscherm, om het even wat. Wil je geen vast scherm, dan kan je de klok ook alleen in de browser van je pc, tablet of gsm bekijken ([11.6](#hc-11-6)). Of een kastje goed draait zonder aangesloten scherm, hangt af van het toestel; sommige minipc's willen bij het opstarten een scherm zien, dus test het of vraag het aan je leverancier.
 
-**Heb ik een aanraakscherm nodig?** Nee. Een gewone muis volstaat, en die heb je alleen nodig voor de eerste instelling. Daarna kan je hem weghalen. Een aanraakscherm werkt ook, maar is optioneel ([2.2](#hc-2-2)).
+**Heb ik een touchscreen nodig?** Nee. Een gewone muis volstaat, en die heb je alleen nodig voor de eerste instelling. Daarna kan je hem weghalen. Een touchscreen werkt ook, maar is optioneel ([2.2](#hc-2-2)).
 
 **Kan ik hem vanaf mijn pc bedienen?** Ja, volledig, de instellingen inbegrepen. Open `http://IP-van-je-klok:8081/live.html` in de browser van een computer in hetzelfde netwerk. Je ziet precies hetzelfde scherm en kan alles aanklikken. Om alleen te kijken, gebruik je poort 8082. Details staan in [hoofdstuk 2.2](#hc-2-2) en [hoofdstuk 11.6](#hc-11-6).
 </div>
@@ -388,7 +388,7 @@ Niets daarvan is nodig om te beginnen. De basisset is: het kastje, een voeding, 
 
 <div class="dm-box" markdown="1">
 <p class="dm-box-label">Kort</p>
-HamClock is het werk van één man, Elwood Downey, WB0OEW. Sinds zijn overlijden in januari 2026 zet de radioamateurgemeenschap het verder.
+HamClock is het werk van één man, Elwood Downey, WB0OEW. Sinds zijn overlijden in januari 2026 zet de radioamateur-community het verder.
 </div>
 
 ### De maker
@@ -410,7 +410,7 @@ HamClock bestaat uit twee delen. Het programma op je toestel (de **client**) was
 Er was één meevaller. In zijn laatste versie, 4.22, had Elwood de optie **-b** ingebouwd, waarmee een klok naar een andere backend kan wijzen. Precies dat maakte het mogelijk dat anderen zijn werk overnamen.
 </div>
 
-### De gemeenschap neemt het over
+### De community neemt het over
 
 Binnen een paar weken werkten verschillende groepen aan een oplossing:
 
@@ -419,7 +419,7 @@ Binnen een paar weken werkten verschillende groepen aan een oplossing:
 - **OpenHamClock**: een volledig nieuw programma van Chris Hetherington, K0CJH, dat in een webbrowser draait ([hoofdstuk 16](#hc-16)).
 - Handleidingen en scripts van onder meer Keith Maton, G6NHU (QSO365), en een Mac-versie van Hubert, KF0VWD.
 
-In België meldde de UBA op 26 februari 2026 dat er een backend van de gemeenschap beschikbaar was. Op dat moment draaiden er gemiddeld ongeveer 1 600 HamClocks tegelijk.
+In België meldde de UBA op 26 februari 2026 dat er een community-backend beschikbaar was. Op dat moment draaiden er gemiddeld ongeveer 1 600 HamClocks tegelijk.
 
 <figure class="dm-fig"><img src="/assets/images/hamclock/hc-timeline.svg" alt="Tijdlijn van 1974 tot november 2026: vergunning, QST-artikel, versie 4.22, Elwood SK, start van OHB en OpenHamClock, publieke OHB-server, versie 4.24, Clear Sky-server offline, versie 4.32, versie 4.33" loading="lazy"><figcaption>HamClock in tien momenten.</figcaption></figure>
 
@@ -518,7 +518,7 @@ Beide werkende backends doen hun werk. Kies er een en blijf erbij. Mijn klok van
 
 De webversies werken alleen zolang het HamClock-programma op het toestel draait.
 
-<h2 id="hc-6">6. Wat heb je nodig? De mogelijke routes</h2>
+<h2 id="hc-6">6. Welke route is de jouwe?</h2>
 
 <div class="dm-box" markdown="1">
 <p class="dm-box-label">Kort</p>
@@ -527,33 +527,14 @@ De makkelijkste route is een kant-en-klaar kastje. Wil je gewoon eens proeven zo
 
 <figure class="dm-fig"><img src="/assets/images/hamclock/hc-decision.svg" alt="Beslissingsboom: heb je een HamClock; toont hij een nieuwe server en versie 4.24 of hoger; wil je iets installeren; welk toestel" loading="lazy"><figcaption>Welke route is de jouwe?</figcaption></figure>
 
-Alle routes, van makkelijk naar moeilijk:
+| Jouw situatie | Route | Ga naar |
+|---|---|---|
+| Je kocht een kant-en-klaar kastje (bijvoorbeeld bij ON4RF, of een Inovato Quadra of N0LSR HK1RBOX uit de VS) | Aansluiten en instellen | [Hoofdstuk 9](#hc-9) en [hoofdstuk 10](#hc-10) |
+| Je hebt een oudere klok die bevriest of oude gegevens toont | Overzetten naar een nieuwe server | [Hoofdstuk 13](#hc-13) |
+| Je wil er zelf een bouwen: Raspberry Pi, Linux-pc, Windows, Mac, Android of Fire | Van nul installeren | [Hoofdstuk 14](#hc-14) |
+| Je wil eerst proeven, zonder iets te installeren | OpenHamClock in je browser | [Hoofdstuk 16](#hc-16) |
 
-| Route | Wat je nodig hebt | Moeilijkheid | Opmerkingen |
-|---|---|---|---|
-| Kant-en-klaar kastje (bijvoorbeeld ON4RF) | Het kastje, een HDMI-scherm, internet | Heel makkelijk | Vooraf ingesteld; levering in Europa; persoonlijke hulp |
-| Kant-en-klaar kastje uit de VS (Inovato Quadra, N0LSR HK1RBOX) | Hetzelfde | Heel makkelijk | Inovato levert niet buiten de VS |
-| Raspberry Pi met een kant-en-klare image | Pi 3, 4 of 5, SD-kaart, voeding, scherm | Makkelijk | Image wegschrijven, opstarten, roepnaam invullen |
-| Raspberry Pi of Linux-pc, zelf bouwen | Hetzelfde, plus wat geduld | Gemiddeld | Een script doet het meeste werk |
-| Windows-pc | Windows 10 of 11 | Makkelijk tot moeilijk | Eigen programma van 9M2PJU, of de omweg via WSL |
-| Mac | macOS | Makkelijk | HamClock Launcher van KF0VWD |
-| Android, Fire-tablet, Fire TV | Een toestel met de app | Makkelijk | Kijk na of de app in de appwinkel van jouw land staat |
-| OpenHamClock in plaats van HamClock | Een webbrowser | Heel makkelijk | Een ander programma, zie [hoofdstuk 16](#hc-16) |
-
-### Het kastje van ON4RF
-
-Filip, ON4RF, bouwt zijn HamClocks op een kleine tv-box; de mijne is een HK1 RBOX met een Linux-bureaublad, een USB-Wi-Fi-stick en de nieuwste HamClock ([2.3](#hc-2-3)). Hij stelt je roepnaam en locator in en zet al een paar vakken klaar, zodat de klok meteen iets nuttigs toont. Het is echt een kleine computer: je kan hem ook voor andere dingen gebruiken. Hij levert in heel Europa en helpt je persoonlijk als er iets misloopt.
-
-### Wat je bijna altijd nodig hebt
-
-- **Een scherm met een HDMI-ingang.** Een oude flatscreen-tv werkt prima en krijgt een tweede leven in de shack.
-- **Een stabiele internetverbinding**, liefst met een netwerkkabel (UTP). Wi-Fi werkt ook, maar een kabel is betrouwbaarder.
-- **Tijdelijk een muis en een toetsenbord**, voor de eerste instelling. Daarna kan alles vanuit de browser.
-- **Voor een Raspberry Pi 4 of 5:** een kabel micro-HDMI naar HDMI. Een gewone HDMI-kabel past niet.
-
-### Welke resolutie?
-
-HamClock bestaat in vier vaste formaten: 800×480, 1600×960, 2400×1440 en 3200×1920 pixels. Een gewoon Full HD-scherm (1920×1080) is het best gediend met **1600×960**. Dat is iets kleiner dan het scherm, dus op volledig scherm krijg je een smalle zwarte rand. Dat is geen fout.
+Twijfel je? Een kant-en-klaar kastje is de makkelijkste start. Filip, ON4RF, levert in heel Europa, stelt je roepnaam en locator vooraf in en helpt je persoonlijk ([2.3](#hc-2-3)). Inovato levert niet buiten de VS.
 
 <h2 id="hc-7">7. Een rondleiding langs het scherm</h2>
 
@@ -2290,6 +2271,13 @@ De makkelijkste doe-het-zelfroute is een Raspberry Pi met een kant-en-klare imag
 | Mac | HamClock Launcher | [14.5](#hc-14-5) |
 | Android, Fire | De app | [14.6](#hc-14-6) |
 
+<div class="dm-box dm-why" markdown="1">
+<p class="dm-box-label">Voor je begint: resolutie en kabel</p>
+HamClock bestaat in vier vaste formaten: 800×480, 1600×960, 2400×1440 en 3200×1920 pixels. Een gewoon Full HD-scherm (1920×1080) is het best gediend met **1600×960**. Dat is iets kleiner dan het scherm, dus op volledig scherm krijg je een smalle zwarte rand. Dat is geen fout.
+
+Een Raspberry Pi 4 of 5 heeft een micro-HDMI-poort: je hebt een kabel micro-HDMI naar HDMI nodig. Een gewone HDMI-kabel past niet.
+</div>
+
 <h3 id="hc-14-1">14.1 Raspberry Pi met een kant-en-klare image</h3>
 
 hamclock.com biedt images aan voor de Raspberry Pi 3, 4 en 5 op 1600×960, ingesteld op hamclock.com. Sommige zijn gemarkeerd als Tested (uitgeprobeerd op echte hardware), andere als Experimental. Het OHB-team verwijst ook naar kant-en-klare Pi-images (Desktop, Web en Framebuffer) via [github.com/openhamclock/hamclock](https://github.com/openhamclock/hamclock).
@@ -2550,7 +2538,7 @@ Let op: voor de klassieke HamClock raad ik Bookworm aan, voor OpenHamClock werkt
 
 | | HamClock (klassiek) | OpenHamClock |
 |---|---|---|
-| Wat | Elwoods programma, onderhouden door de gemeenschap | Een volledig nieuw programma van K0CJH |
+| Wat | Elwoods programma, onderhouden door de community | Een volledig nieuw programma van K0CJH |
 | Gegevens via | Een backend (OHB of hamclock.com) | Een eigen server, of openhamclock.com |
 | Uitproberen zonder installeren | Nee | Ja, in de browser |
 | Toestellen | Pi, Linux, kant-en-klaar kastje, Mac, Windows, Android | Elke browser, Pi in kioskmodus, Windows, Mac, Linux |
