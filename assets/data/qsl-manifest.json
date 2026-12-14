@@ -659,5 +659,33 @@
     "band": "20m",
     "mode": "SSB",
     "rst": "59"
+  },
+  {
+    "id": "em35uarl-2026-12-14",
+    "image": "/assets/images/qsl/em35uarl-2026-12-14.jpg",
+    "fromCall": "EM35UARL",
+    "fromName": "Special Event Station",
+    "country": "Ukraine",
+    "continent": "Europe",
+    "date": "2026-12-14",
+    "time": "22:04z",
+    "band": "40m",
+    "mode": "CW",
+    "freq": "7.009",
+    "rst": "599"
+  },
+  {
+    "id": "en35uarl-2026-12-12",
+    "image": "/assets/images/qsl/en35uarl-2026-12-12.jpg",
+    "fromCall": "EN35UARL",
+    "fromName": "Special Event Station",
+    "country": "Ukraine",
+    "continent": "Europe",
+    "date": "2026-12-12",
+    "time": "13:18z",
+    "band": "20m",
+    "mode": "SSB",
+    "freq": "14.202",
+    "rst": "59"
   }
 ]
