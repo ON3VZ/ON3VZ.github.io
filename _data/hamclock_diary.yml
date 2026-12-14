@@ -1,0 +1,198 @@
+# HAMCLOCK-DIARY 2026-12-14: entries of the HamClock Diary tracker (EN + NL).
+# One entry per HamClock photo. Add new entries at the bottom; the pages show the newest first.
+# Times are UTC, taken from the clock on the photo. log_from / log_to (YYYYMMDDHHMM, UTC) set the
+# window in which the page looks for my own QSOs in the logbook. spots_mode: distance (max km) or counts.
+# Revert: delete this file together with tracker-hamclock-diary.html, nl/hamclock-dagboek.html,
+# _includes/hamclock-diary.html, css/hamclock-diary.css, js/hamclock-diary.js and assets/images/hamclock/diary/.
+
+entries:
+
+  - id: HC-001
+    date: "2026-12-11"
+    weekday_en: Friday
+    weekday_nl: vrijdag
+    date_en: "11 December 2026"
+    date_nl: "11 december 2026"
+    time_utc: "11:48"
+    time_local: "12:48"
+    log_from: "202612111048"
+    log_to: "202612111548"
+    images:
+      - src: /assets/images/hamclock/hc-real-layout.jpg
+        alt: "HamClock on Friday 11 December 2026 at 11:48 UTC: SSN 66, SFI 119, Kp 0.7, DRAP 2, Live Spots in counts mode, HF Bands, cluster and the world map"
+    sfi: 119
+    ssn: 66
+    kp: "0.7"
+    drap: 2
+    a_index: 9
+    spots_mode: counts
+    spots: { "160m": 0, "80m": 0, "60m": 0, "40m": 554, "30m": 61, "20m": 494, "17m": 443, "15m": 144, "12m": 172, "10m": 85, "6m": 0, "2m": 53 }
+    hfbands_en: "Day: 80-40 Good, 30-20 Good, 17-15 Fair, 12-10 Poor"
+    hfbands_nl: "Dag: 80-40 Good, 30-20 Good, 17-15 Fair, 12-10 Poor"
+    cluster_en: "Mixed: 30 m and 20 m, some 10 m and 40 m, two US stations spotted on 6 m"
+    cluster_nl: "Gemengd: 30 m en 20 m, wat 10 m en 40 m, twee Amerikaanse stations gespot op 6 m"
+    map_en: "Daylight over Europe and Africa, many lines from Europe to North America, Asia and Australia"
+    map_nl: "Daglicht over Europa en Afrika, veel lijnen van Europa naar Noord-Amerika, Azie en Australie"
+    meaning_en:
+      - "SFI 119 and SSN 66: a good flux for December. Enough to open 15 m and sometimes 12 m and 10 m by day."
+      - "Kp 0.7 and A 9: a very quiet magnetic field. No storm, stable paths."
+      - "DRAP 2: hardly any extra absorption. No flare is damping the low bands."
+      - "Live Spots in counts mode: 40 m (554), 20 m (494) and 17 m (443) are the busiest bands around JO21."
+      - "12 m shows 172 spots while HF Bands says 12-10 Poor. The measurement beats the general forecast."
+      - "80 m and 160 m at 0: normal at midday, the low bands only wake up after dark."
+    meaning_nl:
+      - "SFI 119 en SSN 66: een goede flux voor december. Genoeg om overdag 15 m en soms 12 m en 10 m te openen."
+      - "Kp 0.7 en A 9: een heel rustig magneetveld. Geen storm, stabiele paden."
+      - "DRAP 2: nauwelijks extra absorptie. Geen uitbarsting die de lage banden dempt."
+      - "Live Spots in de telmodus: 40 m (554), 20 m (494) en 17 m (443) zijn de drukste banden rond JO21."
+      - "12 m toont 172 spots terwijl HF Bands 12-10 Poor zegt. De meting wint van de algemene voorspelling."
+      - "80 m en 160 m op 0: normaal rond de middag, de lage banden worden pas wakker na het donker."
+    todo_en:
+      - "40 m: nearby Europe and Belgian parks (POTA, WWFF). Look in the On The Air pane for an ON park and tune to its frequency."
+      - "20 m and 17 m for DX: open WSJT-X on 14.074 or 18.100 MHz, or listen around the cluster spots in SSB."
+      - "Try 15 m and 12 m even though HF Bands says Poor: switch to 21.074 or 24.915 MHz FT8 and watch two cycles."
+      - "Leave 80 m and 160 m alone until sunset."
+    todo_nl:
+      - "40 m: Europa dichtbij en Belgische parken (POTA, WWFF). Zoek in het vak On The Air een ON-park en stem af op die frequentie."
+      - "20 m en 17 m voor DX: open WSJT-X op 14.074 of 18.100 MHz, of luister in SSB rond de clusterspots."
+      - "Probeer 15 m en 12 m ook al zegt HF Bands Poor: ga naar 21.074 of 24.915 MHz FT8 en kijk twee cycli."
+      - "Laat 80 m en 160 m liggen tot zonsondergang."
+    expect_en:
+      - "From about 14:00 UTC: 20 m and 15 m turn towards North America as the US wakes up."
+      - "Around 15:35 UTC: sunset in Antwerp. 40 m then shifts from Europe to longer paths."
+      - "After dark: 80 m opens, 15 m and higher close within a few hours."
+    expect_nl:
+      - "Vanaf ongeveer 14:00 UTC: 20 m en 15 m draaien naar Noord-Amerika, de VS wordt wakker."
+      - "Rond 15:35 UTC: zonsondergang in Antwerpen. 40 m schuift dan van Europa naar langere paden."
+      - "Na het donker: 80 m gaat open, 15 m en hoger sluiten binnen enkele uren."
+    lesson_en: "When the forecast (HF Bands) and the measurement (Live Spots) disagree, believe the measurement."
+    lesson_nl: "Als de voorspelling (HF Bands) en de meting (Live Spots) verschillen, geloof dan de meting."
+
+  - id: HC-002
+    date: "2026-12-12"
+    weekday_en: Saturday
+    weekday_nl: zaterdag
+    date_en: "12 December 2026"
+    date_nl: "12 december 2026"
+    time_utc: "13:34"
+    time_local: "14:34"
+    log_from: "202612121234"
+    log_to: "202612121734"
+    images:
+      - src: /assets/images/hamclock/hc-read-spacewx.jpg
+        alt: "Space weather column on 12 December 2026 at 13:34 UTC: SSN 64, SFI 111, Kp 1.7, DRAP 1"
+      - src: /assets/images/hamclock/hc-read-livespots.jpg
+        alt: "Live Spots of JO21 in max distance mode on 12 December 2026: 20 m 18796 km, 17 m 16955 km, 15 m 16985 km, 10 m 9827 km"
+    sfi: 111
+    ssn: 64
+    kp: "1.7"
+    drap: 1
+    a_index: 15
+    spots_mode: distance
+    spots: { "160m": 0, "80m": 0, "60m": 0, "40m": 2896, "30m": 2929, "20m": 18796, "17m": 16955, "15m": 16985, "12m": 2920, "10m": 9827, "6m": 0, "2m": 491 }
+    hfbands_en: "Day: 80-40 Fair, 30-20 Good, 17-15 Fair, 12-10 Poor"
+    hfbands_nl: "Dag: 80-40 Fair, 30-20 Good, 17-15 Fair, 12-10 Poor"
+    cluster_en: "Full of 10 m spots from North and South America: the ARRL 10-Meter Contest"
+    cluster_nl: "Vol 10 m-spots uit Noord- en Zuid-Amerika: de ARRL 10-Meter Contest"
+    map_en: "Pink 10 m lines across the Atlantic, yellow 20 m and green 17 m lines to Indonesia and Tasmania"
+    map_nl: "Roze 10 m-lijnen over de Atlantische Oceaan, gele 20 m- en groene 17 m-lijnen naar Indonesie en Tasmanie"
+    meaning_en:
+      - "SFI 111 and SSN 64: still a decent flux, a little lower than the day before."
+      - "Kp 1.7 now, but A 15: the night behind us was slightly unsettled. Calm again now."
+      - "DRAP 1: no absorption worth mentioning."
+      - "20 m, 17 m and 15 m reach about 17 000 to 19 000 km: Australia and Oceania are in reach."
+      - "10 m reaches 9827 km: the Americas. HF Bands says 12-10 Poor, the measurement says open."
+      - "40 m and 30 m only about 2900 km: by day they are short-range bands."
+    meaning_nl:
+      - "SFI 111 en SSN 64: nog altijd een degelijke flux, iets lager dan de dag ervoor."
+      - "Kp 1.7 nu, maar A 15: de nacht ervoor was licht onrustig. Nu weer kalm."
+      - "DRAP 1: geen absorptie van betekenis."
+      - "20 m, 17 m en 15 m halen ongeveer 17 000 tot 19 000 km: Australie en Oceanie zijn bereikbaar."
+      - "10 m haalt 9827 km: de Amerika's. HF Bands zegt 12-10 Poor, de meting zegt open."
+      - "40 m en 30 m maar ongeveer 2900 km: overdag zijn dat banden voor korte afstand."
+    todo_en:
+      - "10 m SSB towards North and South America while the contest runs: tune 28.300 to 28.600 MHz, answer a CQ with your call, give signal report and your country. Quick exchanges, new countries."
+      - "For Australia: 20 m FT8 on 14.074 MHz with 25 W. Watch for VK and YC callsigns in Band Activity and call when they are -15 dB or better."
+      - "17 m and 15 m FT8 as a second choice towards the far east."
+    todo_nl:
+      - "10 m SSB richting Noord- en Zuid-Amerika zolang de contest loopt: stem af tussen 28.300 en 28.600 MHz, beantwoord een CQ met je call, geef rapport en je land. Korte uitwisselingen, nieuwe landen."
+      - "Voor Australie: 20 m FT8 op 14.074 MHz met 25 W. Zoek in Band Activity naar VK- en YC-calls en roep aan vanaf -15 dB of beter."
+      - "17 m en 15 m FT8 als tweede keuze richting het verre oosten."
+    expect_en:
+      - "10 m stays open towards the Americas until about sunset (15:35 UTC), then closes quickly."
+      - "20 m stays usable into the evening, towards the west."
+      - "After dark: 40 m and 80 m take over."
+    expect_nl:
+      - "10 m blijft open richting de Amerika's tot ongeveer zonsondergang (15:35 UTC), daarna sluit de band snel."
+      - "20 m blijft bruikbaar tot in de avond, richting het westen."
+      - "Na het donker: 40 m en 80 m nemen over."
+    lesson_en: "A contest in the cluster is a free opening map: the spots show exactly where a band goes."
+    lesson_nl: "Een contest in de cluster is een gratis openingskaart: de spots tonen precies waar een band naartoe gaat."
+
+  - id: HC-003
+    date: "2026-12-14"
+    weekday_en: Monday
+    weekday_nl: maandag
+    date_en: "14 December 2026"
+    date_nl: "14 december 2026"
+    time_utc: "21:38"
+    time_local: "22:38"
+    log_from: "202612142038"
+    log_to: "202612150138"
+    images:
+      - src: /assets/images/hamclock/diary/hc-diary-2026-12-14-2138.jpg
+        alt: "HamClock on Monday 14 December 2026 at 21:38 UTC: SSN 42, SFI 105, Kp 2.3, DRAP 2, Live Spots in max distance mode, VOACAP to J69, a cluster full of 40 m spots and a night map"
+    sfi: 105
+    ssn: 42
+    kp: "2.3"
+    drap: 2
+    spots_mode: distance
+    spots: { "160m": 6870, "80m": 15932, "60m": 1138, "40m": 16990, "30m": 6284, "20m": 1162, "17m": 0, "15m": 0, "12m": 0, "10m": 0, "6m": 1390, "2m": 1447 }
+    voacap_en: "Target J69 (Saint Lucia), set to 50 W SSB, short path: poor on 40 m right now"
+    voacap_nl: "Doel J69 (Saint Lucia), ingesteld op 50 W SSB, kort pad: nu zwak op 40 m"
+    cluster_en: "All spots on 40 m: J69KZ, VK5AR, VK7, HZ1TT, 9K2WA, EG40RKV"
+    cluster_nl: "Alle spots op 40 m: J69KZ, VK5AR, VK7, HZ1TT, 9K2WA, EG40RKV"
+    map_en: "Europe in darkness, the sun over the Pacific, lines from Europe to the Caribbean, the Gulf and Australia"
+    map_nl: "Europa in het donker, de zon boven de Stille Oceaan, lijnen van Europa naar de Caraiben, de Golf en Australie"
+    meaning_en:
+      - "SFI 105 and SSN 42: a moderate flux, lower than on 11 December (119 and 66). By day still enough for 20 m and 15 m, at night it hardly matters."
+      - "Kp 2.3: a quiet magnetic field. Good news for the low bands."
+      - "DRAP 2: hardly any absorption. No flare is closing the bands."
+      - "40 m (16 990 km) and 80 m (15 932 km) reach Australia. 160 m reaches almost 6900 km."
+      - "20 m only 1162 km, 17 m to 10 m at 0: the high bands are closed. A classic winter night."
+      - "6 m 1390 km and 2 m 1447 km: unusual in December. Possibly meteor scatter, the Geminids peaked on 14 December at 05:44 UTC."
+      - "VOACAP is set to 50 W SSB. My station runs 25 W, so its prediction is a little optimistic for me."
+    meaning_nl:
+      - "SFI 105 en SSN 42: een matige flux, lager dan op 11 december (119 en 66). Overdag nog genoeg voor 20 m en 15 m, 's nachts speelt het nauwelijks."
+      - "Kp 2.3: een rustig magneetveld. Goed nieuws voor de lage banden."
+      - "DRAP 2: nauwelijks absorptie. Geen uitbarsting die de banden dichtgooit."
+      - "40 m (16 990 km) en 80 m (15 932 km) halen Australie. 160 m haalt bijna 6900 km."
+      - "20 m maar 1162 km, 17 m tot 10 m op 0: de hoge banden zijn dicht. Een klassieke winternacht."
+      - "6 m 1390 km en 2 m 1447 km: opvallend in december. Mogelijk meteorscatter, de Geminiden piekten op 14 december om 05:44 UTC."
+      - "VOACAP staat op 50 W SSB. Mijn station werkt met 25 W, dus de voorspelling is voor mij iets te optimistisch."
+    todo_en:
+      - "40 m FT8 on 7.074 MHz (USB-D on the IC-7300). Let WSJT-X run 2 to 3 cycles first, then call distant stations that come in at -15 dB or better."
+      - "Check your own reach: call CQ for a few cycles, then open pskreporter.info/pskmap, enter ON3VZ and choose the last 15 minutes."
+      - "Later in the night: 80 m FT8 on 3.573 MHz."
+      - "J69KZ is in SSB on 7.155 MHz, but VOACAP says SSB is poor on this path right now. FT8 has a much better chance."
+      - "Skip 20 m and higher."
+      - "Optional: 6 m MSK144 on 50.280 MHz for meteor scatter, if the antenna covers 6 m."
+    todo_nl:
+      - "40 m FT8 op 7.074 MHz (USB-D op de IC-7300). Laat WSJT-X eerst 2 tot 3 cycli lopen, roep daarna verre stations aan die binnenkomen op -15 dB of beter."
+      - "Controleer je eigen bereik: roep enkele cycli CQ, open daarna pskreporter.info/pskmap, vul ON3VZ in en kies de laatste 15 minuten."
+      - "Later op de nacht: 80 m FT8 op 3.573 MHz."
+      - "J69KZ zit in SSB op 7.155 MHz, maar VOACAP zegt dat SSB op dit pad nu zwak is. FT8 maakt veel meer kans."
+      - "Sla 20 m en hoger over."
+      - "Optioneel: 6 m MSK144 op 50.280 MHz voor meteorscatter, als de antenne 6 m dekt."
+    expect_en:
+      - "Rest of the night: 40 m, 80 m and 160 m stay open. 80 m improves towards North America after midnight."
+      - "Around 07:15 to 08:00 UTC (sunrise in Antwerp): the grey line, the best chance for VK and ZL on 40 m."
+      - "Tuesday by day: 20 m opens from about 08:30 to 09:00 UTC, 15 m around midday towards the south, 12 m and 10 m marginal at best."
+      - "If Kp rises above 4: the northern paths on the low bands get weaker."
+    expect_nl:
+      - "Rest van de nacht: 40 m, 80 m en 160 m blijven open. 80 m wordt na middernacht beter richting Noord-Amerika."
+      - "Rond 07:15 tot 08:00 UTC (zonsopgang in Antwerpen): de greyline, de beste kans op VK en ZL op 40 m."
+      - "Dinsdag overdag: 20 m gaat open vanaf ongeveer 08:30 tot 09:00 UTC, 15 m rond de middag richting zuid, 12 m en 10 m hooguit marginaal."
+      - "Stijgt de Kp boven 4: dan worden de noordelijke paden op de lage banden zwakker."
+    lesson_en: "Check which power VOACAP uses. A prediction for 50 W SSB is not a prediction for 25 W."
+    lesson_nl: "Kijk met welk vermogen VOACAP rekent. Een voorspelling voor 50 W SSB is geen voorspelling voor 25 W."

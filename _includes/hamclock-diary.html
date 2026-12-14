@@ -1,0 +1,199 @@
+{%- comment -%}
+HAMCLOCK-DIARY 2026-12-14: shared body of the HamClock Diary tracker, used by
+tracker-hamclock-diary.html (lang=en) and nl/hamclock-dagboek.html (lang=nl).
+Entries come from _data/hamclock_diary.yml, newest first. Revert: delete this file (see the data file for the full list).
+{%- endcomment -%}
+{%- assign L = include.lang | default: 'en' -%}
+{%- assign entries = site.data.hamclock_diary.entries | reverse -%}
+{%- assign bands = "160m,80m,60m,40m,30m,20m,17m,15m,12m,10m,6m,2m" | split: "," -%}
+{%- if L == 'nl' -%}
+  {%- assign t_back = "← Alle trackers" -%}
+  {%- assign t_title = "HamClock Dagboek" -%}
+  {%- assign t_sub = "Wat mijn HamClock toont, wat het betekent, wat ik doe, en wat mijn logboek met 25 W daarna laat zien." -%}
+  {%- assign t_lang = "Read this page in English" -%}
+  {%- assign t_lang_url = "/trackers/hamclock-diary/" -%}
+  {%- assign t_entries = "Entries" -%}
+  {%- assign t_latest = "Laatste" -%}
+  {%- assign t_index = "Alle entries" -%}
+  {%- assign t_index_note = "Nieuwste bovenaan. Alle tijden in UTC, van de klok op de foto. De lokale tijd (CET) staat tussen haakjes." -%}
+  {%- assign t_date = "Datum" -%}
+  {%- assign t_time = "Tijd (UTC)" -%}
+  {%- assign t_solar = "SFI / Kp" -%}
+  {%- assign t_log = "Logboek" -%}
+  {%- assign t_how = "Hoe dit dagboek werkt" -%}
+  {%- assign t_how_1 = "Bij elke foto van mijn HamClock beantwoord ik vier vragen: wat zie ik, wat betekenen de cijfers, wat moet ik doen en wat mag ik verwachten." -%}
+  {%- assign t_how_2 = "Daarna kijkt deze pagina zelf in mijn logboek welke verbindingen ik in de uren rond de foto echt gemaakt heb met 25 W. Zo staat de voorspelling naast de praktijk. Om fraude met QSL-bevestigingen te vermijden toont de pagina alleen totalen per band, geen callsigns met tijdstip." -%}
+  {%- assign t_how_3 = "Geen QSO betekent niet dat een band dicht was. Misschien zat ik er gewoon niet op." -%}
+  {%- assign t_analysis = "Lopende analyse" -%}
+  {%- assign t_analysis_note = "Per band, over alle entries: hoe vaak HamClock de band open zag, hoe vaak ik er met 25 W een QSO maakte, en mijn verste verbinding. Echte conclusies volgen na een twintigtal entries." -%}
+  {%- assign t_local = "lokaal" -%}
+  {%- assign t_b1 = "1. Wat zie ik" -%}
+  {%- assign t_b2 = "2. Wat betekenen de cijfers" -%}
+  {%- assign t_b3 = "3. Wat moet ik doen" -%}
+  {%- assign t_b4 = "4. Wat mag ik verwachten" -%}
+  {%- assign t_fu = "Opvolging: wat mijn logboek toont" -%}
+  {%- assign t_window = "Venster" -%}
+  {%- assign t_lesson = "Leerpunt" -%}
+  {%- assign t_space = "Ruimteweer" -%}
+  {%- assign t_spots_d = "Live Spots JO21, PSK 15 min, max afstand (km)" -%}
+  {%- assign t_spots_c = "Live Spots JO21, PSK 15 min, aantal spots" -%}
+  {%- assign t_hf = "HF Bands" -%}
+  {%- assign t_voacap = "VOACAP" -%}
+  {%- assign t_cluster = "Cluster" -%}
+  {%- assign t_map = "Kaart" -%}
+  {%- assign t_loading = "Logboek wordt geladen..." -%}
+  {%- assign t_foot = "Ik vul dit dagboek regelmatig aan. Vragen of correcties? Gebruik de contactpagina. 73 de ON3VZ" -%}
+  {%- assign t_read = "Hoe lees je een HamClock? Zie" -%}
+  {%- assign t_read_link = "/nl/hamclock-scherm-lezen/" -%}
+  {%- assign t_read_title = "Je HamClock lezen" -%}
+{%- else -%}
+  {%- assign t_back = "← All trackers" -%}
+  {%- assign t_title = "HamClock Diary" -%}
+  {%- assign t_sub = "What my HamClock shows, what it means, what I do, and what my 25 W logbook shows afterwards." -%}
+  {%- assign t_lang = "🇧🇪 Lees deze pagina in het Nederlands" -%}
+  {%- assign t_lang_url = "/nl/hamclock-dagboek/" -%}
+  {%- assign t_entries = "Entries" -%}
+  {%- assign t_latest = "Latest" -%}
+  {%- assign t_index = "All entries" -%}
+  {%- assign t_index_note = "Newest first. All times in UTC, taken from the clock on the photo. Local time (CET) in brackets." -%}
+  {%- assign t_date = "Date" -%}
+  {%- assign t_time = "Time (UTC)" -%}
+  {%- assign t_solar = "SFI / Kp" -%}
+  {%- assign t_log = "Log" -%}
+  {%- assign t_how = "How this diary works" -%}
+  {%- assign t_how_1 = "For every photo of my HamClock I answer four questions: what do I see, what do the numbers mean, what should I do and what can I expect." -%}
+  {%- assign t_how_2 = "Then this page looks in my logbook by itself and shows which contacts I really made with 25 W in the hours around the photo. That puts the prediction next to practice. To prevent fraudulent QSL confirmations it only shows totals per band, never callsigns with times." -%}
+  {%- assign t_how_3 = "No QSO does not mean a band was closed. Maybe I simply was not on it." -%}
+  {%- assign t_analysis = "Running analysis" -%}
+  {%- assign t_analysis_note = "Per band, over all entries: how often HamClock saw the band open, how often I made a 25 W QSO on it, and my farthest contact. Real conclusions follow after about twenty entries." -%}
+  {%- assign t_local = "local" -%}
+  {%- assign t_b1 = "1. What I see" -%}
+  {%- assign t_b2 = "2. What the numbers mean" -%}
+  {%- assign t_b3 = "3. What to do" -%}
+  {%- assign t_b4 = "4. What to expect" -%}
+  {%- assign t_fu = "Follow-up: what my log shows" -%}
+  {%- assign t_window = "Window" -%}
+  {%- assign t_lesson = "Lesson" -%}
+  {%- assign t_space = "Space weather" -%}
+  {%- assign t_spots_d = "Live Spots JO21, PSK 15 min, max distance (km)" -%}
+  {%- assign t_spots_c = "Live Spots JO21, PSK 15 min, number of spots" -%}
+  {%- assign t_hf = "HF Bands" -%}
+  {%- assign t_voacap = "VOACAP" -%}
+  {%- assign t_cluster = "Cluster" -%}
+  {%- assign t_map = "Map" -%}
+  {%- assign t_loading = "Loading the logbook..." -%}
+  {%- assign t_foot = "I add to this diary regularly. Questions or corrections? Use the contact page. 73 de ON3VZ" -%}
+  {%- assign t_read = "How to read a HamClock? See" -%}
+  {%- assign t_read_link = "/2026/12/12/how-to-read-your-hamclock-screen/" -%}
+  {%- assign t_read_title = "How to Read Your HamClock" -%}
+{%- endif -%}
+<div class="hcd-page" data-lang="{{ L }}">
+
+  <header class="hcd-hero">
+    <div class="container">
+      <a class="hcd-back" href="/trackers/">{{ t_back }}</a>
+      <div class="hcd-hero-top">
+        <div class="hcd-badge" aria-hidden="true">HC</div>
+        <div>
+          <h1 class="hcd-hero-title">{{ t_title }}</h1>
+          <p class="hcd-hero-sub">{{ t_sub }}</p>
+        </div>
+      </div>
+      <p class="hcd-lang"><a href="{{ t_lang_url }}" hreflang="{% if L == 'nl' %}en{% else %}nl{% endif %}">{{ t_lang }}</a></p>
+      {%- assign latest = entries | first %}
+      <dl class="hcd-facts">
+        <div><dt>{{ t_entries }}</dt><dd>{{ entries.size }}</dd></div>
+        <div><dt>{{ t_latest }}</dt><dd>{% if L == 'nl' %}{{ latest.date_nl }}{% else %}{{ latest.date_en }}{% endif %}</dd></div>
+        <div><dt>UTC</dt><dd>{{ latest.time_utc }}</dd></div>
+        <div><dt>SFI / Kp</dt><dd>{{ latest.sfi }} / {{ latest.kp }}</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <section class="hcd-block">
+      <h2 class="hcd-h">{{ t_how }}</h2>
+      <p class="hcd-note">{{ t_how_1 }}</p>
+      <p class="hcd-note">{{ t_how_2 }}</p>
+      <p class="hcd-note">{{ t_how_3 }} {{ t_read }} <a href="{{ t_read_link }}">{{ t_read_title }}</a>.</p>
+    </section>
+
+    <section class="hcd-block">
+      <h2 class="hcd-h">{{ t_index }}</h2>
+      <p class="hcd-note">{{ t_index_note }}</p>
+      <div class="hcd-scroll">
+        <table class="hcd-table hcd-index">
+          <thead><tr><th>ID</th><th>{{ t_date }}</th><th>{{ t_time }}</th><th>{{ t_solar }}</th><th>{{ t_log }}</th></tr></thead>
+          <tbody>
+          {%- for e in entries %}
+            <tr>
+              <td><a href="#{{ e.id | downcase }}">{{ e.id }}</a></td>
+              <td>{% if L == 'nl' %}{{ e.weekday_nl }} {{ e.date_nl }}{% else %}{{ e.weekday_en }} {{ e.date_en }}{% endif %}</td>
+              <td>{{ e.time_utc }} <span class="hcd-dim">({{ e.time_local }} {{ t_local }})</span></td>
+              <td>{{ e.sfi }} / {{ e.kp }}</td>
+              <td class="hcd-logsum" data-from="{{ e.log_from }}" data-to="{{ e.log_to }}">…</td>
+            </tr>
+          {%- endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="hcd-block">
+      <h2 class="hcd-h">{{ t_analysis }}</h2>
+      <p class="hcd-note">{{ t_analysis_note }}</p>
+      <div class="hcd-scroll"><table class="hcd-table" id="hcdAnalysis"><tbody><tr><td>{{ t_loading }}</td></tr></tbody></table></div>
+    </section>
+
+    {%- for e in entries %}
+    <article class="hcd-entry" id="{{ e.id | downcase }}">
+      <header class="hcd-entry-head">
+        <span class="hcd-id">{{ e.id }}</span>
+        <h2 class="hcd-entry-title">{% if L == 'nl' %}{{ e.weekday_nl | capitalize }} {{ e.date_nl }}{% else %}{{ e.weekday_en }} {{ e.date_en }}{% endif %}, {{ e.time_utc }} UTC <span class="hcd-dim">({{ e.time_local }} {{ t_local }})</span></h2>
+      </header>
+
+      <div class="hcd-figs{% if e.images.size > 1 %} hcd-figs--pair{% endif %}">
+        {%- for im in e.images %}
+        <a href="{{ im.src }}" target="_blank" rel="noopener"><img src="{{ im.src }}" alt="{{ im.alt }}" loading="lazy"></a>
+        {%- endfor %}
+      </div>
+
+      <h3 class="hcd-bh hcd-b1">{{ t_b1 }}</h3>
+      <div class="hcd-scroll">
+        <table class="hcd-table hcd-snap">
+          <tbody>
+            <tr><th>{{ t_space }}</th><td>SFI {{ e.sfi }} · SSN {{ e.ssn }} · Kp {{ e.kp }}{% if e.a_index %} · A {{ e.a_index }}{% endif %} · DRAP {{ e.drap }}</td></tr>
+            <tr><th>{% if e.spots_mode == 'counts' %}{{ t_spots_c }}{% else %}{{ t_spots_d }}{% endif %}</th>
+              <td><div class="hcd-bands">{% for b in bands %}{% assign v = e.spots[b] %}<span class="hcd-band{% if v == 0 %} is-zero{% endif %}"><b>{{ b }}</b>{{ v }}</span>{% endfor %}</div></td></tr>
+            {%- if e.hfbands_en %}<tr><th>{{ t_hf }}</th><td>{% if L == 'nl' %}{{ e.hfbands_nl }}{% else %}{{ e.hfbands_en }}{% endif %}</td></tr>{% endif %}
+            {%- if e.voacap_en %}<tr><th>{{ t_voacap }}</th><td>{% if L == 'nl' %}{{ e.voacap_nl }}{% else %}{{ e.voacap_en }}{% endif %}</td></tr>{% endif %}
+            <tr><th>{{ t_cluster }}</th><td>{% if L == 'nl' %}{{ e.cluster_nl }}{% else %}{{ e.cluster_en }}{% endif %}</td></tr>
+            <tr><th>{{ t_map }}</th><td>{% if L == 'nl' %}{{ e.map_nl }}{% else %}{{ e.map_en }}{% endif %}</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="hcd-bh hcd-b2">{{ t_b2 }}</h3>
+      <ul class="hcd-list">{% if L == 'nl' %}{% for x in e.meaning_nl %}<li>{{ x }}</li>{% endfor %}{% else %}{% for x in e.meaning_en %}<li>{{ x }}</li>{% endfor %}{% endif %}</ul>
+
+      <h3 class="hcd-bh hcd-b3">{{ t_b3 }}</h3>
+      <ol class="hcd-list">{% if L == 'nl' %}{% for x in e.todo_nl %}<li>{{ x }}</li>{% endfor %}{% else %}{% for x in e.todo_en %}<li>{{ x }}</li>{% endfor %}{% endif %}</ol>
+
+      <h3 class="hcd-bh hcd-b4">{{ t_b4 }}</h3>
+      <ul class="hcd-list">{% if L == 'nl' %}{% for x in e.expect_nl %}<li>{{ x }}</li>{% endfor %}{% else %}{% for x in e.expect_en %}<li>{{ x }}</li>{% endfor %}{% endif %}</ul>
+
+      <div class="hcd-fu">
+        <p class="hcd-fu-label">{{ t_fu }}</p>
+        <div class="hcd-log" data-from="{{ e.log_from }}" data-to="{{ e.log_to }}" data-mode="{{ e.spots_mode }}" data-spots='{ {%- for b in bands -%}"{{ b }}":{{ e.spots[b] | default: 0 }}{% unless forloop.last %},{% endunless %}{%- endfor -%} }'>{{ t_loading }}</div>
+      </div>
+
+      {%- if e.lesson_en %}
+      <p class="hcd-lesson"><b>{{ t_lesson }}:</b> {% if L == 'nl' %}{{ e.lesson_nl }}{% else %}{{ e.lesson_en }}{% endif %}</p>
+      {%- endif %}
+    </article>
+    {%- endfor %}
+
+    <p class="hcd-note hcd-foot">{{ t_foot }}</p>
+  </div>
+</div>
