@@ -1,7 +1,7 @@
 /* HAMCLOCK-DIARY 2026-12-14: HamClock Diary tracker. Remove together with the files listed in _data/hamclock_diary.yml.
    Follows the site tokens (--c-*, --f-*, light/dark). The hero is always dark, in HamClock colours. */
 
-.hcd-page { --hcd-cyan: #19D3C5; --hcd-amber: #F0B323; --hcd-green: #2FBF71; --hcd-violet: #8A6BC8; --hcd-red: #D9534F; padding-bottom: 5rem; }
+.hcd-page { --hcd-cyan2: #1E6BA8; --hcd-cyan: #19D3C5; --hcd-amber: #F0B323; --hcd-green: #2FBF71; --hcd-violet: #8A6BC8; --hcd-red: #D9534F; padding-bottom: 5rem; }
 
 /* HERO */
 .hcd-hero { position: relative; overflow: hidden; color: var(--fx-head-text, #DCE8F3); background: linear-gradient(160deg, var(--fx-head-1, #08131E), var(--fx-head-2, #0F2436)); padding: 2.2rem 0 2.4rem; }
@@ -66,7 +66,52 @@
 .hcd-log .hcd-scroll { margin-top: .5rem; }
 .hcd-lesson { margin: 1.2rem 0 .2rem; padding: .7rem 1rem; border-radius: 8px; background: var(--c-surface-2); border-left: 4px solid var(--hcd-amber); font-size: .93rem; color: var(--c-text); }
 
+/* COMPACT ENTRIES 2026-12-14 */
+.hcd-preview { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 1rem; align-items: start; }
+.hcd-thumb img { display: block; width: 100%; height: auto; max-height: 170px; object-fit: cover; object-position: center top; border-radius: 6px; border: 1px solid var(--c-border); }
+.hcd-chips { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .6rem; }
+.hcd-chip { font-family: var(--f-mono); font-size: .76rem; padding: .15rem .5rem; border-radius: 999px; border: 1px solid var(--c-border); background: var(--c-surface-2); color: var(--c-text); }
+.hcd-chip--open { border-color: var(--hcd-green); }
+.hcd-chip--log { border-style: dashed; }
+.hcd-pv { margin: .3rem 0; font-size: .92rem; line-height: 1.5; color: var(--c-text); }
+.hcd-entry:has(.hcd-more[open]) .hcd-thumb, .hcd-entry:has(.hcd-more[open]) .hcd-pv { display: none; }
+.hcd-entry:has(.hcd-more[open]) .hcd-preview { display: block; }
+.hcd-more { margin-top: 1rem; }
+.hcd-more > summary { cursor: pointer; list-style: none; display: inline-block; padding: .35rem .9rem; border-radius: 999px; border: 1px solid var(--hcd-cyan2); font-size: .85rem; font-weight: 600; color: var(--c-text); margin-bottom: .6rem; }
+.hcd-more > summary::-webkit-details-marker { display: none; }
+.hcd-more > summary:hover { background: var(--c-surface-2); }
+.hcd-more-hide { display: none; } .hcd-more[open] .hcd-more-show { display: none; } .hcd-more[open] .hcd-more-hide { display: inline; }
+
+/* CALENDAR */
+.hcd-cal { max-width: 360px; border: 1px solid var(--c-border); border-radius: 10px; background: var(--c-surface); padding: .8rem; }
+.hcd-cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: .5rem; color: var(--c-text); }
+.hcd-cal-head button { border: 1px solid var(--c-border); background: var(--c-surface-2); color: var(--c-text); border-radius: 6px; width: 2rem; height: 2rem; cursor: pointer; font-size: 1.1rem; }
+.hcd-cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: .25rem; text-align: center; }
+.hcd-cal-wd { font-family: var(--f-mono); font-size: .7rem; color: var(--c-text-3); padding-bottom: .2rem; }
+.hcd-cal-day { position: relative; display: block; padding: .4rem 0 .55rem; font-size: .85rem; color: var(--c-text-3); border-radius: 6px; border: 1px solid transparent; background: none; font-family: inherit; }
+.hcd-cal-day.has { color: var(--c-text); font-weight: 700; border-color: var(--hcd-cyan2); background: var(--c-surface-2); cursor: pointer; }
+.hcd-cal-day.has:hover { background: var(--hcd-cyan2); color: #fff; }
+.hcd-cal-day i { position: absolute; left: 50%; bottom: .18rem; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: var(--hcd-green); }
+
+/* TRENDS */
+.hcd-sub { font-size: 1rem; font-weight: 600; color: var(--c-text); margin: 1.6rem 0 .5rem; }
+.hcd-heat { border-collapse: separate; border-spacing: 2px; font-size: .72rem; }
+.hcd-heat th { font-family: var(--f-mono); font-weight: 500; color: var(--c-text-3); padding: .15rem .25rem; text-align: center; }
+.hcd-heat tbody th { text-align: right; padding-right: .5rem; color: var(--c-text); }
+.hcd-heat td { width: 1.55rem; min-width: 1.2rem; height: 1.3rem; border-radius: 3px; background: var(--c-surface-2); }
+.hcd-heat-note { padding: 0 .8rem .6rem; margin: .3rem 0 0; }
+.hcd-chart { border: 1px solid var(--c-border); border-radius: 8px; background: var(--c-surface); padding: .6rem; }
+.hcd-chart svg, .hcd-wx svg { display: block; width: 100%; height: auto; }
+.hcd-axis { stroke: var(--c-border); stroke-width: 1; }
+.hcd-svgt { font-family: var(--f-mono); font-size: 11px; fill: var(--c-text); }
+.hcd-svgt--dim { fill: var(--c-text-3); font-size: 10px; }
+.hcd-wx { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.hcd-wx figure { margin: 0; border: 1px solid var(--c-border); border-radius: 8px; background: var(--c-surface); padding: .6rem; }
+.hcd-wx figcaption { font-size: .82rem; color: var(--c-text-2); margin-bottom: .3rem; }
+
 @media (max-width: 760px) {
+  .hcd-preview { grid-template-columns: 1fr; }
+  .hcd-wx { grid-template-columns: 1fr; }
   .hcd-entry { padding: 1.1rem .9rem .9rem; }
   .hcd-figs--pair { grid-template-columns: 1fr; }
   .hcd-table thead th.num { font-family: inherit; }

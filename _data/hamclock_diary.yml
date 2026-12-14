@@ -2,6 +2,7 @@
 # One entry per HamClock photo. Add new entries at the bottom; the pages show the newest first.
 # Times are UTC, taken from the clock on the photo. log_from / log_to (YYYYMMDDHHMM, UTC) set the
 # window in which the page looks for my own QSOs in the logbook. spots_mode: distance (max km) or counts.
+# thumb (optional): image for the compact preview, default the first image.
 # Revert: delete this file together with tracker-hamclock-diary.html, nl/hamclock-dagboek.html,
 # _includes/hamclock-diary.html, css/hamclock-diary.css, js/hamclock-diary.js and assets/images/hamclock/diary/.
 
@@ -78,6 +79,7 @@ entries:
     time_local: "14:34"
     log_from: "202612121234"
     log_to: "202612121734"
+    thumb: /assets/images/hamclock/hc-read-livespots.jpg
     images:
       - src: /assets/images/hamclock/hc-read-spacewx.jpg
         alt: "Space weather column on 12 December 2026 at 13:34 UTC: SSN 64, SFI 111, Kp 1.7, DRAP 1"
