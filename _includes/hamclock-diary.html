@@ -182,7 +182,7 @@ Entries come from _data/hamclock_diary.yml, newest first. Revert: delete this fi
         <a class="hcd-thumb" href="#{{ e.id | downcase }}" data-open="{{ e.id | downcase }}"><img src="{{ e.thumb | default: e.images[0].src }}" alt="{{ e.images[0].alt }}" loading="lazy"></a>
         <div>
           <div class="hcd-chips">
-            <span class="hcd-chip">SFI {{ e.sfi }}</span><span class="hcd-chip">Kp {{ e.kp }}</span><span class="hcd-chip">DRAP {{ e.drap }}</span>
+            {% include hamclock-scale.html k="sfi" v=e.sfi lang=L mode="chip" %}{% include hamclock-scale.html k="kp" v=e.kp lang=L mode="chip" %}{% include hamclock-scale.html k="drap" v=e.drap lang=L mode="chip" %}
             <span class="hcd-chip hcd-chip--open">{{ t_open }}:{% for b in bands %}{% if e.spots[b] > 0 %} {{ b }}{% endif %}{% endfor %}</span>
             <span class="hcd-chip hcd-chip--log hcd-logsum" data-from="{{ e.log_from }}" data-to="{{ e.log_to }}">…</span>
           </div>
@@ -204,7 +204,11 @@ Entries come from _data/hamclock_diary.yml, newest first. Revert: delete this fi
       <div class="hcd-scroll">
         <table class="hcd-table hcd-snap">
           <tbody>
-            <tr><th>{{ t_space }}</th><td>SFI {{ e.sfi }} · SSN {{ e.ssn }} · Kp {{ e.kp }}{% if e.a_index %} · A {{ e.a_index }}{% endif %} · DRAP {{ e.drap }}</td></tr>
+            {% include hamclock-scale.html k="sfi" v=e.sfi lang=L %}
+            {% include hamclock-scale.html k="ssn" v=e.ssn lang=L %}
+            {% include hamclock-scale.html k="kp" v=e.kp lang=L %}
+            {%- if e.a_index %}{% include hamclock-scale.html k="a" v=e.a_index lang=L %}{% endif %}
+            {% include hamclock-scale.html k="drap" v=e.drap lang=L %}
             <tr><th>{% if e.spots_mode == 'counts' %}{{ t_spots_c }}{% else %}{{ t_spots_d }}{% endif %}</th>
               <td><div class="hcd-bands">{% for b in bands %}{% assign v = e.spots[b] %}<span class="hcd-band{% if v == 0 %} is-zero{% endif %}"><b>{{ b }}</b>{{ v }}</span>{% endfor %}</div></td></tr>
             {%- if e.hfbands_en %}<tr><th>{{ t_hf }}</th><td>{% if L == 'nl' %}{{ e.hfbands_nl }}{% else %}{{ e.hfbands_en }}{% endif %}</td></tr>{% endif %}

@@ -1,0 +1,68 @@
+{%- comment -%}
+HAMCLOCK-DIARY 2026-12-14: verdict and scale for one space weather value.
+Params: k (sfi|ssn|kp|a|drap), v (value), lang (en|nl), mode (row|chip).
+Thresholds follow NOAA (Kp, G scale) and the cheat sheet in "How to Read Your HamClock". Revert: delete this file.
+{%- endcomment -%}
+{%- assign v = include.v | plus: 0 -%}
+{%- assign nl = false -%}{%- if include.lang == 'nl' -%}{%- assign nl = true -%}{%- endif -%}
+{%- if include.k == 'sfi' -%}
+  {%- if nl -%}{%- assign what = "Solar Flux Index: hoeveel radiostraling de zon uitzendt. Hoe hoger, hoe sterker de ionosfeer en hoe hogere banden opengaan." -%}{%- else -%}{%- assign what = "Solar Flux Index: how much radio energy the sun sends out. The higher it is, the stronger the ionosphere and the higher the bands that open." -%}{%- endif -%}
+  {%- assign name = "SFI" -%}{%- assign max = 200 -%}
+  {%- if v < 70 -%}{%- assign c = "bad" -%}{%- if nl -%}{%- assign verdict = "Zeer laag" -%}{%- assign why = "Alleen 80 en 40 m betrouwbaar, 20 m zwak, hogere banden dicht." -%}{%- else -%}{%- assign verdict = "Very low" -%}{%- assign why = "Only 80 and 40 m are reliable, 20 m weak, higher bands closed." -%}{%- endif -%}
+  {%- elsif v < 90 -%}{%- assign c = "warn" -%}{%- if nl -%}{%- assign verdict = "Laag" -%}{%- assign why = "Blijf op 20 m en lager. 17 en 15 m hooguit kort open." -%}{%- else -%}{%- assign verdict = "Low" -%}{%- assign why = "Stay on 20 m and lower. 17 and 15 m open briefly at best." -%}{%- endif -%}
+  {%- elsif v < 120 -%}{%- assign c = "ok" -%}{%- if nl -%}{%- assign verdict = "Matig, bruikbaar" -%}{%- assign why = "Overdag open tot 15 m, 12 en 10 m soms." -%}{%- else -%}{%- assign verdict = "Moderate, usable" -%}{%- assign why = "By day open up to 15 m, 12 and 10 m sometimes." -%}{%- endif -%}
+  {%- elsif v < 150 -%}{%- assign c = "good" -%}{%- if nl -%}{%- assign verdict = "Goed" -%}{%- assign why = "Overdag gaan 12 en 10 m open, DX op de hoge banden." -%}{%- else -%}{%- assign verdict = "Good" -%}{%- assign why = "By day 12 and 10 m open, DX on the high bands." -%}{%- endif -%}
+  {%- else -%}{%- assign c = "good" -%}{%- if nl -%}{%- assign verdict = "Uitstekend" -%}{%- assign why = "10 m wereldwijd open, kans op 6 m via de F2-laag." -%}{%- else -%}{%- assign verdict = "Excellent" -%}{%- assign why = "10 m open worldwide, chance of 6 m via the F2 layer." -%}{%- endif -%}
+  {%- endif -%}
+  {%- if nl -%}{%- assign scale = "onder 70 zeer laag · 70 tot 90 laag · 90 tot 120 matig · 120 tot 150 goed · boven 150 uitstekend" -%}{%- else -%}{%- assign scale = "below 70 very low · 70 to 90 low · 90 to 120 moderate · 120 to 150 good · above 150 excellent" -%}{%- endif -%}
+{%- elsif include.k == 'ssn' -%}
+  {%- if nl -%}{%- assign what = "Sunspot Number: het aantal zonnevlekken." -%}{%- else -%}{%- assign what = "Sunspot Number: the number of sunspots." -%}{%- endif -%}
+  {%- assign name = "SSN" -%}{%- assign max = 200 -%}
+  {%- if v < 25 -%}{%- assign c = "bad" -%}{%- if nl -%}{%- assign verdict = "Zeer laag" -%}{%- else -%}{%- assign verdict = "Very low" -%}{%- endif -%}
+  {%- elsif v < 50 -%}{%- assign c = "warn" -%}{%- if nl -%}{%- assign verdict = "Laag" -%}{%- else -%}{%- assign verdict = "Low" -%}{%- endif -%}
+  {%- elsif v < 100 -%}{%- assign c = "ok" -%}{%- if nl -%}{%- assign verdict = "Matig" -%}{%- else -%}{%- assign verdict = "Moderate" -%}{%- endif -%}
+  {%- else -%}{%- assign c = "good" -%}{%- if nl -%}{%- assign verdict = "Hoog" -%}{%- else -%}{%- assign verdict = "High" -%}{%- endif -%}
+  {%- endif -%}
+  {%- if v < 25 -%}{%- if nl -%}{%- assign why = "Weinig zonnevlekken: de hoge banden (15 tot 10 m) gaan zelden open." -%}{%- else -%}{%- assign why = "Few sunspots: the high bands (15 to 10 m) rarely open." -%}{%- endif -%}
+  {%- elsif v < 50 -%}{%- if nl -%}{%- assign why = "Aan de lage kant: 15 m en hoger gaan minder vaak en korter open." -%}{%- else -%}{%- assign why = "On the low side: 15 m and up open less often and for shorter times." -%}{%- endif -%}
+  {%- elsif v < 100 -%}{%- if nl -%}{%- assign why = "Gemiddeld: overdag zijn 15 m en soms 10 m bruikbaar." -%}{%- else -%}{%- assign why = "Average: by day 15 m and sometimes 10 m are usable." -%}{%- endif -%}
+  {%- else -%}{%- if nl -%}{%- assign why = "Veel zonnevlekken: goede kansen op 12 en 10 m." -%}{%- else -%}{%- assign why = "Many sunspots: good chances on 12 and 10 m." -%}{%- endif -%}{%- endif -%}
+  {%- if nl -%}{%- assign what = "Sunspot Number: het aantal zonnevlekken. Volgt meestal de SFI: hoger is beter voor de hoge banden." -%}{%- assign scale = "onder 25 zeer laag · 25 tot 50 laag · 50 tot 100 matig · boven 100 hoog" -%}{%- else -%}{%- assign what = "Sunspot Number: the number of sunspots. Usually follows the SFI: higher is better for the high bands." -%}{%- assign scale = "below 25 very low · 25 to 50 low · 50 to 100 moderate · above 100 high" -%}{%- endif -%}
+{%- elsif include.k == 'kp' -%}
+  {%- if nl -%}{%- assign what = "Kp-index: hoe onrustig het magneetveld van de aarde nu is, van 0 tot 9. Laag is goed." -%}{%- else -%}{%- assign what = "Kp index: how disturbed the earth's magnetic field is right now, from 0 to 9. Low is good." -%}{%- endif -%}
+  {%- assign name = "Kp" -%}{%- assign max = 9 -%}
+  {%- if v < 3 -%}{%- assign c = "good" -%}{%- if nl -%}{%- assign verdict = "Rustig, ideaal" -%}{%- assign why = "Stabiele paden op alle banden, ideaal voor 80 en 160 m." -%}{%- else -%}{%- assign verdict = "Quiet, ideal" -%}{%- assign why = "Stable paths on all bands, ideal for 80 and 160 m." -%}{%- endif -%}
+  {%- elsif v < 4 -%}{%- assign c = "ok" -%}{%- if nl -%}{%- assign verdict = "Licht onrustig, prima" -%}{%- assign why = "Nog goed werkbaar, iets meer fading op lange paden." -%}{%- else -%}{%- assign verdict = "Unsettled, fine" -%}{%- assign why = "Still good, a little more fading on long paths." -%}{%- endif -%}
+  {%- elsif v < 5 -%}{%- assign c = "warn" -%}{%- if nl -%}{%- assign verdict = "Actief, opletten" -%}{%- assign why = "Paden over de pool (Japan, westkust VS) worden zwakker, meer ruis. Kies zuidelijke paden." -%}{%- else -%}{%- assign verdict = "Active, watch out" -%}{%- assign why = "Polar paths (Japan, US west coast) get weaker, more noise. Choose southern paths." -%}{%- endif -%}
+  {%- elsif v < 7 -%}{%- assign c = "bad" -%}{%- if nl -%}{%- assign verdict = "Storm (G1 tot G2), slecht" -%}{%- assign why = "Noordelijke en lange paden slecht, lage banden rumoerig. Wel kans op aurora op 6 en 2 m." -%}{%- else -%}{%- assign verdict = "Storm (G1 to G2), poor" -%}{%- assign why = "Northern and long paths poor, low bands noisy. Chance of aurora on 6 and 2 m." -%}{%- endif -%}
+  {%- else -%}{%- assign c = "bad" -%}{%- if nl -%}{%- assign verdict = "Zware storm (G3+), nauwelijks werkbaar" -%}{%- assign why = "HF kan grotendeels wegvallen, vooral op noordelijke paden." -%}{%- else -%}{%- assign verdict = "Severe storm (G3+), hardly workable" -%}{%- assign why = "HF can largely collapse, especially on northern paths." -%}{%- endif -%}
+  {%- endif -%}
+  {%- if nl -%}{%- assign scale = "0 tot 2 ideaal · 3 prima · 4 opletten · 5 tot 6 storm, slecht · 7 en hoger nauwelijks werkbaar" -%}{%- else -%}{%- assign scale = "0 to 2 ideal · 3 fine · 4 watch out · 5 to 6 storm, poor · 7 and up hardly workable" -%}{%- endif -%}
+{%- elsif include.k == 'a' -%}
+  {%- if nl -%}{%- assign what = "A-index: hetzelfde als Kp, maar als gemiddelde over de voorbije dag. Laag is goed." -%}{%- else -%}{%- assign what = "A index: the same as Kp, but averaged over the past day. Low is good." -%}{%- endif -%}
+  {%- assign name = "A" -%}{%- assign max = 60 -%}
+  {%- if v < 8 -%}{%- assign c = "good" -%}{%- if nl -%}{%- assign verdict = "Rustig" -%}{%- else -%}{%- assign verdict = "Quiet" -%}{%- endif -%}
+  {%- elsif v < 16 -%}{%- assign c = "ok" -%}{%- if nl -%}{%- assign verdict = "Licht onrustig, prima" -%}{%- else -%}{%- assign verdict = "Unsettled, fine" -%}{%- endif -%}
+  {%- elsif v < 30 -%}{%- assign c = "warn" -%}{%- if nl -%}{%- assign verdict = "Actief" -%}{%- else -%}{%- assign verdict = "Active" -%}{%- endif -%}
+  {%- else -%}{%- assign c = "bad" -%}{%- if nl -%}{%- assign verdict = "Storm" -%}{%- else -%}{%- assign verdict = "Storm" -%}{%- endif -%}
+  {%- endif -%}
+  {%- if nl -%}{%- assign why = "Het gemiddelde van de voorbije dag. Zegt hoe onrustig de laatste 24 uur waren." -%}{%- assign scale = "onder 8 rustig · 8 tot 15 prima · 16 tot 29 actief · 30 en hoger storm" -%}{%- else -%}{%- assign why = "The average of the past day. Tells how unsettled the last 24 hours were." -%}{%- assign scale = "below 8 quiet · 8 to 15 fine · 16 to 29 active · 30 and up storm" -%}{%- endif -%}
+{%- elsif include.k == 'drap' -%}
+  {%- if nl -%}{%- assign what = "DRAP: demping door de D-laag na een zonne-uitbarsting, overdag. Het getal is de hoogste frequentie in MHz die merkbaar gedempt wordt. Laag is goed." -%}{%- else -%}{%- assign what = "DRAP: damping by the D layer after a solar flare, by day. The number is the highest frequency in MHz that is noticeably damped. Low is good." -%}{%- endif -%}
+  {%- assign name = "DRAP" -%}{%- assign max = 30 -%}
+  {%- if v < 1 -%}{%- assign c = "good" -%}{%- if nl -%}{%- assign verdict = "Geen absorptie" -%}{%- assign why = "Niets dempt de banden." -%}{%- else -%}{%- assign verdict = "No absorption" -%}{%- assign why = "Nothing is damping the bands." -%}{%- endif -%}
+  {%- elsif v < 6 -%}{%- assign c = "good" -%}{%- if nl -%}{%- assign verdict = "Weinig, geen probleem" -%}{%- assign why = "Hooguit 160 en 80 m overdag iets gedempt." -%}{%- else -%}{%- assign verdict = "Little, no problem" -%}{%- assign why = "At most 160 and 80 m slightly damped by day." -%}{%- endif -%}
+  {%- elsif v < 10 -%}{%- assign c = "warn" -%}{%- if nl -%}{%- assign verdict = "Matig, opletten" -%}{%- assign why = "80 en 40 m overdag gedempt. Ga hoger in frequentie." -%}{%- else -%}{%- assign verdict = "Moderate, watch out" -%}{%- assign why = "80 and 40 m damped by day. Move higher in frequency." -%}{%- endif -%}
+  {%- elsif v < 20 -%}{%- assign c = "bad" -%}{%- if nl -%}{%- assign verdict = "Sterk, slecht" -%}{%- assign why = "Zonne-uitbarsting: tot 20 m gedempt aan de dagkant. Wacht tot het zakt." -%}{%- else -%}{%- assign verdict = "Strong, poor" -%}{%- assign why = "Solar flare: up to 20 m damped on the day side. Wait until it drops." -%}{%- endif -%}
+  {%- else -%}{%- assign c = "bad" -%}{%- if nl -%}{%- assign verdict = "Blackout" -%}{%- assign why = "HF aan de dagkant grotendeels weg. Probeer later of via het nachtpad." -%}{%- else -%}{%- assign verdict = "Blackout" -%}{%- assign why = "HF on the day side largely gone. Try later or via the night path." -%}{%- endif -%}
+  {%- endif -%}
+  {%- if nl -%}{%- assign scale = "hoogste frequentie (MHz) met merkbare absorptie: 0 tot 5 geen probleem · 5 tot 10 opletten · 10 tot 20 slecht · boven 20 blackout" -%}{%- else -%}{%- assign scale = "highest frequency (MHz) with noticeable absorption: 0 to 5 no problem · 5 to 10 watch out · 10 to 20 poor · above 20 blackout" -%}{%- endif -%}
+{%- endif -%}
+{%- assign pos = v | times: 100 | divided_by: max -%}{%- if pos > 100 -%}{%- assign pos = 100 -%}{%- endif -%}
+{%- if include.mode == 'chip' -%}
+<span class="hcd-chip hcd-st hcd-st--{{ c }}" title="{{ verdict }}: {{ why }}">{{ name }} {{ include.v }} · {{ verdict }}</span>
+{%- else -%}
+<tr><th>{{ name }}</th><td><span class="hcd-val">{{ include.v }}</span> <span class="hcd-st hcd-st--{{ c }}">{{ verdict }}</span>
+<div class="hcd-scale hcd-scale--{{ include.k }}" aria-hidden="true"><i style="left:{{ pos }}%"></i></div>
+<div class="hcd-what">{{ what }}</div><div class="hcd-why"><b>{% if nl %}Nu:{% else %}Now:{% endif %}</b> {{ why }}</div><div class="hcd-scale-txt">{{ scale }}</div></td></tr>
+{%- endif -%}

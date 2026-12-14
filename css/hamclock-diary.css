@@ -82,6 +82,25 @@
 .hcd-more > summary:hover { background: var(--c-surface-2); }
 .hcd-more-hide { display: none; } .hcd-more[open] .hcd-more-show { display: none; } .hcd-more[open] .hcd-more-hide { display: inline; }
 
+/* SCALES 2026-12-14: verdict per value, with the zones it is judged on (label text always next to the colour) */
+.hcd-val { font-family: var(--f-display); font-size: 1.25rem; font-weight: 700; color: var(--c-text); margin-right: .3rem; }
+.hcd-st { display: inline-block; font-size: .78rem; font-weight: 600; padding: .1rem .55rem; border-radius: 999px; border: 1px solid; vertical-align: middle; }
+.hcd-st--good { border-color: #2FBF71; background: rgba(47,191,113,.14); }
+.hcd-st--ok { border-color: #1E6BA8; background: rgba(30,107,168,.12); }
+.hcd-st--warn { border-color: #F0B323; background: rgba(240,179,35,.18); }
+.hcd-st--bad { border-color: #D9534F; background: rgba(217,83,79,.14); }
+.hcd-chip.hcd-st { font-family: var(--f-mono); font-weight: 500; color: var(--c-text); }
+.hcd-scale { position: relative; height: 8px; border-radius: 4px; margin: .55rem 0 .45rem; max-width: 420px; }
+.hcd-scale i { position: absolute; top: -4px; width: 4px; height: 16px; margin-left: -2px; border-radius: 2px; background: var(--c-text); box-shadow: 0 0 0 2px var(--c-surface); }
+.hcd-scale--sfi { background: linear-gradient(90deg, #D9534F 0 35%, #F0B323 35% 45%, #1E6BA8 45% 60%, #2FBF71 60% 100%); }
+.hcd-scale--ssn { background: linear-gradient(90deg, #D9534F 0 12.5%, #F0B323 12.5% 25%, #1E6BA8 25% 50%, #2FBF71 50% 100%); }
+.hcd-scale--kp { background: linear-gradient(90deg, #2FBF71 0 33.3%, #1E6BA8 33.3% 44.4%, #F0B323 44.4% 55.6%, #D9534F 55.6% 100%); }
+.hcd-scale--a { background: linear-gradient(90deg, #2FBF71 0 13.3%, #1E6BA8 13.3% 26.7%, #F0B323 26.7% 50%, #D9534F 50% 100%); }
+.hcd-scale--drap { background: linear-gradient(90deg, #2FBF71 0 20%, #F0B323 20% 33.3%, #D9534F 33.3% 100%); }
+.hcd-what { font-size: .85rem; color: var(--c-text-2); margin-bottom: .2rem; }
+.hcd-why { font-size: .9rem; color: var(--c-text); }
+.hcd-scale-txt { font-family: var(--f-mono); font-size: .72rem; color: var(--c-text-3); margin-top: .25rem; }
+
 /* CALENDAR */
 .hcd-cal { max-width: 360px; border: 1px solid var(--c-border); border-radius: 10px; background: var(--c-surface); padding: .8rem; }
 .hcd-cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: .5rem; color: var(--c-text); }
