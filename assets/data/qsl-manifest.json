@@ -687,5 +687,19 @@
     "mode": "SSB",
     "freq": "14.202",
     "rst": "59"
+  },
+  {
+    "id": "sp5bb-2026-12-14",
+    "image": "/assets/images/qsl/sp5bb-2026-12-14.jpg",
+    "fromCall": "SP5BB",
+    "fromName": "Robert",
+    "qth": "Ruda Tarnowska, KO01RS",
+    "country": "Poland",
+    "continent": "Europe",
+    "date": "2026-12-14",
+    "time": "21:54z",
+    "band": "40m",
+    "mode": "MFSK",
+    "rst": "-05"
   }
 ]
