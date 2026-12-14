@@ -59,6 +59,13 @@ Entries come from _data/hamclock_diary.yml, newest first. Revert: delete this fi
   {%- assign t_do = "Doen" -%}
   {%- assign t_exp = "Verwachten" -%}
   {%- assign t_open = "Open" -%}
+  {%- assign t_vc = "VOACAP uitgelezen" -%}
+  {%- assign t_vc_how = "Zo lees je het" -%}
+  {%- assign t_vc_target = "Doel" -%}
+  {%- assign t_vc_set = "Instellingen" -%}
+  {%- assign t_vc_when = "Wanneer (UTC)" -%}
+  {%- assign t_vc_learn = "Wat het me vertelt" -%}
+  {%- assign t_vc_do = "Wat ik ermee doe" -%}
 {%- else -%}
   {%- assign t_back = "← All trackers" -%}
   {%- assign t_title = "HamClock Diary" -%}
@@ -112,6 +119,13 @@ Entries come from _data/hamclock_diary.yml, newest first. Revert: delete this fi
   {%- assign t_do = "Do" -%}
   {%- assign t_exp = "Expect" -%}
   {%- assign t_open = "Open" -%}
+  {%- assign t_vc = "VOACAP read out" -%}
+  {%- assign t_vc_how = "How to read it" -%}
+  {%- assign t_vc_target = "Target" -%}
+  {%- assign t_vc_set = "Settings" -%}
+  {%- assign t_vc_when = "When (UTC)" -%}
+  {%- assign t_vc_learn = "What it tells me" -%}
+  {%- assign t_vc_do = "What I do with it" -%}
 {%- endif -%}
 <div class="hcd-page" data-lang="{{ L }}">
 
@@ -218,6 +232,55 @@ Entries come from _data/hamclock_diary.yml, newest first. Revert: delete this fi
           </tbody>
         </table>
       </div>
+
+
+      {%- if e.voacap %}{% assign vc = e.voacap %}
+      <div class="hcd-vc">
+        <p class="hcd-vc-label">{{ t_vc }}</p>
+        <div class="hcd-vc-grid">
+          <a href="{{ vc.img }}" target="_blank" rel="noopener"><img src="{{ vc.img }}" alt="{{ vc.alt }}" loading="lazy"></a>
+          <div>
+            <p class="hcd-pv"><b>{{ t_vc_target }}:</b> {% if L == 'nl' %}{{ vc.target_nl }}{% else %}{{ vc.target_en }}{% endif %}</p>
+            <p class="hcd-pv"><b>{{ t_vc_set }}:</b> <code>{{ vc.settings }}</code></p>
+            <details class="hcd-vc-how">
+              <summary>{{ t_vc_how }}</summary>
+              {%- if L == 'nl' %}
+              <ul class="hcd-list">
+                <li>VOACAP voorspelt hoe groot de kans is op een verbinding van jou (DE) naar één doel (DX), het groene merkteken op de kaart.</li>
+                <li>Elke rij is een band (10 m bovenaan, 80 m onderaan). Elke kolom is een uur, de komende 24 uur. <b>Nu staat altijd links</b>, bij het driehoekje.</li>
+                <li>De oranje uren onderaan zijn lokale tijd. Trek er in de winter 1 af voor UTC.</li>
+                <li><span class="hcd-vk hcd-vk--g"></span> groen: meer dan 66 % kans · <span class="hcd-vk hcd-vk--y"></span> geel: 33 tot 66 % · <span class="hcd-vk hcd-vk--r"></span> rood: 10 tot 33 % · <span class="hcd-vk hcd-vk--n"></span> leeg: minder dan 10 %.</li>
+                <li>De onderste regel geeft de instellingen: vermogen, mode (SSB, CW of digitaal), TOA (minimale vertrekhoek), SP of LP (kort of lang pad) en S (het zonnevlekkengetal in de berekening).</li>
+                <li>Lees een rij van links naar rechts om te zien wanneer een band opengaat. Lees een kolom van boven naar onder om te zien welke band op dat uur het best is.</li>
+              </ul>
+              {%- else %}
+              <ul class="hcd-list">
+                <li>VOACAP predicts how likely a contact is from you (DE) to one target (DX), the green marker on the map.</li>
+                <li>Each row is a band (10 m at the top, 80 m at the bottom). Each column is one hour, the next 24 hours. <b>Now is always on the left</b>, at the small triangle.</li>
+                <li>The orange hours at the bottom are local time. In winter, subtract 1 for UTC.</li>
+                <li><span class="hcd-vk hcd-vk--g"></span> green: more than 66 % chance · <span class="hcd-vk hcd-vk--y"></span> yellow: 33 to 66 % · <span class="hcd-vk hcd-vk--r"></span> red: 10 to 33 % · <span class="hcd-vk hcd-vk--n"></span> empty: less than 10 %.</li>
+                <li>The bottom line gives the settings: power, mode (SSB, CW or digital), TOA (minimum take-off angle), SP or LP (short or long path) and S (the sunspot number used).</li>
+                <li>Read a row from left to right to see when a band opens. Read a column from top to bottom to see which band is best at that hour.</li>
+              </ul>
+              {%- endif %}
+            </details>
+          </div>
+        </div>
+        <div class="hcd-scroll">
+          <table class="hcd-table">
+            <thead><tr><th>Band</th><th>{{ t_vc_when }}</th></tr></thead>
+            <tbody>
+            {%- for r in vc.rows %}
+              <tr><td><span class="hcd-vk hcd-vk--{{ r.c }}"></span> {{ r.band }}</td><td>{% if L == 'nl' %}{{ r.nl }}{% else %}{{ r.en }}{% endif %}</td></tr>
+            {%- endfor %}
+            </tbody>
+          </table>
+        </div>
+        <p class="hcd-vc-sub">{{ t_vc_learn }}</p>
+        <ul class="hcd-list">{% if L == 'nl' %}{% for x in vc.read_nl %}<li>{{ x }}</li>{% endfor %}{% else %}{% for x in vc.read_en %}<li>{{ x }}</li>{% endfor %}{% endif %}</ul>
+        <p class="hcd-pv"><b>{{ t_vc_do }}:</b> {% if L == 'nl' %}{{ vc.do_nl }}{% else %}{{ vc.do_en }}{% endif %}</p>
+      </div>
+      {%- endif %}
 
       <h3 class="hcd-bh hcd-b2">{{ t_b2 }}</h3>
       <ul class="hcd-list">{% if L == 'nl' %}{% for x in e.meaning_nl %}<li>{{ x }}</li>{% endfor %}{% else %}{% for x in e.meaning_en %}<li>{{ x }}</li>{% endfor %}{% endif %}</ul>
