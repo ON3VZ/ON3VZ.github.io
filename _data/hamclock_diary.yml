@@ -540,6 +540,11 @@ entries:
     nl: 'PSKreporter (80 m, laatste 15 minuten, 25 W): 295 ontvangstrapporten. Heel Europa, IJsland, de Canarische Eilanden, meerdere stations aan de oostkust van Noord-Amerika en rond Newfoundland, een in Siberië en een in het oosten van China. Mijn beste 80 m-nacht tot nu toe.'
     short_en: '80 m PSKreporter: 295 reports, North America, Siberia, China'
     short_nl: '80 m PSKreporter: 295 rapporten, Noord-Amerika, Siberië, China'
+  - time: '23:25'
+    en: 'Second China QSO, again 80 m FT8 with 25 W: a station in north-west China (grid NN24, Xinjiang), 5747 km away. Reports: I received him at -03 dB, he received me at -21 dB, so a weaker path than the first one. This one stays within the 5943 km that Live Spots showed for 80 m. It is about 05:00 local solar time there, still fully dark. Two Chinese stations on 80 m in half an hour: the path towards East and Central Asia was clearly open this night.'
+    nl: 'Tweede QSO met China, opnieuw 80 m FT8 met 25 W: een station in het noordwesten van China (locator NN24, Xinjiang), op 5747 km. Rapporten: ik ontving hem op -03 dB, hij ontving mij op -21 dB, dus een zwakker pad dan het eerste. Deze blijft binnen de 5943 km die Live Spots voor 80 m toonde. Daar is het ongeveer 05:00 zonnetijd, nog volledig donker. Twee Chinese stations op 80 m in een half uur: het pad naar Oost- en Centraal-Azië stond deze nacht duidelijk open.'
+    short_en: '80 m FT8, 25 W: second China QSO (NN24, Xinjiang), 5747 km, -03 / -21'
+    short_nl: '80 m FT8, 25 W: tweede QSO met China (NN24, Xinjiang), 5747 km, -03 / -21'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m.jpg
     alt: 'PSKreporter map on 15 December 2026, 80 m FT8, last 15 minutes: reception reports of ON3VZ all over Europe, one in north-eastern North America and one near the Canary Islands'
@@ -561,8 +566,8 @@ entries:
     alt: 'PSKreporter map on 15 December 2026 around 23:07 UTC, 80 m FT8, last 15 minutes: 295 reception reports of ON3VZ in Europe, Iceland, the Canary Islands, the North American east coast, Siberia and eastern China'
   lesson_en: 'Live Spots and PSKreporter measure, VOACAP calculates. An empty SSB graph does not mean FT8 is impossible: VOACAP gave 80 m no chance, and that night 25 W of FT8 on 80 m reached China.'
   lesson_nl: 'Live Spots en PSKreporter meten, VOACAP rekent. Een leeg SSB-rooster betekent niet dat FT8 onmogelijk is: VOACAP gaf 80 m geen kans, en die nacht haalde 25 W FT8 op 80 m China.'
-  conclusion_en: Quiet, clean night on a falling flux (98). 80, 40 and 30 m carry the DX. VOACAP gave SSB no chance, but FT8 with 20 to 25 W reached China on 80 m.
-  conclusion_nl: Rustige, schone nacht bij een dalende flux (98). 80, 40 en 30 m dragen de DX. VOACAP gaf SSB geen kans, maar FT8 met 20 tot 25 W haalde China op 80 m.
+  conclusion_en: Quiet, clean night on a falling flux (98). 80, 40 and 30 m carry the DX. VOACAP gave SSB no chance, but FT8 with 20 to 25 W reached China twice on 80 m.
+  conclusion_nl: Rustige, schone nacht bij een dalende flux (98). 80, 40 en 30 m dragen de DX. VOACAP gaf SSB geen kans, maar FT8 met 20 tot 25 W haalde China twee keer op 80 m.
   do_short_en:
   - 80 m FT8 on 3.573 for North America and Asia
   - 40 m FT8 on 7.074, watch for VK
