@@ -282,11 +282,11 @@ entries:
         - { band: "12 + 10 m", c: n, en: "Empty", nl: "Leeg" }
       read_en:
         - "An almost empty graph: with 50 W SSB, VOACAP gives a contact with the US east coast very little chance on any band, any hour."
-        - "80 m is completely empty. Yet my 25 W FT8 signal on 80 m was heard in North America that same evening (see the follow-up). VOACAP calculates for SSB, which needs a much stronger signal than FT8."
+        - "80 m is completely empty. Yet my 20 W FT8 signal on 80 m was heard in North America that same evening (see the follow-up). VOACAP calculates for SSB, which needs a much stronger signal than FT8."
         - "The only yellow hours: 40 m around 08 UTC (sunrise here) and 17 and 15 m around 13 UTC."
       read_nl:
         - "Een bijna leeg rooster: met 50 W SSB geeft VOACAP een verbinding met de oostkust van de VS op geen enkele band en geen enkel uur veel kans."
-        - "80 m is volledig leeg. Toch werd mijn FT8-signaal van 25 W op 80 m die avond in Noord-Amerika gehoord (zie de opvolging). VOACAP rekent voor SSB, en SSB heeft een veel sterker signaal nodig dan FT8."
+        - "80 m is volledig leeg. Toch werd mijn FT8-signaal van 20 W op 80 m die avond in Noord-Amerika gehoord (zie de opvolging). VOACAP rekent voor SSB, en SSB heeft een veel sterker signaal nodig dan FT8."
         - "De enige gele uren: 40 m rond 08 UTC (zonsopgang hier) en 17 en 15 m rond 13 UTC."
       do_en: "Read an empty SSB graph as 'SSB will be hard', not as 'nothing is possible'. For FT8 or CW, set the mode at the bottom of the pane (tap SSB) and VOACAP becomes far more optimistic, and far more realistic for my station."
       do_nl: "Lees een leeg SSB-rooster als 'SSB wordt moeilijk', niet als 'er kan niets'. Voor FT8 of CW zet je de mode onderaan het vak juist (tik op SSB). Dan wordt VOACAP veel optimistischer, en veel realistischer voor mijn station."
@@ -330,8 +330,8 @@ entries:
       - "Woensdag overdag: met SFI 98 zijn 20 m en 17 m de hoofdbanden. 15 m gaat rond de middag maar kort open, 12 m en 10 m blijven waarschijnlijk dicht."
     followup:
       - time: "21:45 - 22:00"
-        en: "80 m FT8 on 3.573 MHz with 25 W, calling CQ. PSKreporter (80 m, last 15 minutes): heard all over Europe, from Iceland and Scandinavia to the Mediterranean, plus one station in north-eastern North America and one around the Canary Islands. Examples: 9A4NZ in Croatia, 1052 km at -12 dB, and EA5W in Spain, 1530 km at -18 dB."
-        nl: "80 m FT8 op 3.573 MHz met 25 W, CQ roepen. PSKreporter (80 m, laatste 15 minuten): gehoord in heel Europa, van IJsland en Scandinavie tot de Middellandse Zee, plus een station in het noordoosten van Noord-Amerika en een rond de Canarische Eilanden. Voorbeelden: 9A4NZ in Kroatie, 1052 km op -12 dB, en EA5W in Spanje, 1530 km op -18 dB."
+        en: "80 m FT8 on 3.573 MHz with 20 W, calling CQ. PSKreporter (80 m, last 15 minutes): heard all over Europe, from Iceland and Scandinavia to the Mediterranean, plus one station in north-eastern North America and one around the Canary Islands. Examples: 9A4NZ in Croatia, 1052 km at -12 dB, and EA5W in Spain, 1530 km at -18 dB."
+        nl: "80 m FT8 op 3.573 MHz met 20 W, CQ roepen. PSKreporter (80 m, laatste 15 minuten): gehoord in heel Europa, van IJsland en Scandinavie tot de Middellandse Zee, plus een station in het noordoosten van Noord-Amerika en een rond de Canarische Eilanden. Voorbeelden: 9A4NZ in Kroatie, 1052 km op -12 dB, en EA5W in Spanje, 1530 km op -18 dB."
       - time: "22:05"
         en: "Zoomed out on the world map: one more report, from eastern Siberia, about 7000 km away (my estimate from the map). That is further than the 6342 km HamClock showed for 80 m."
         nl: "Uitgezoomd op de wereldkaart: nog een rapport, uit Oost-Siberie, ongeveer 7000 km ver (mijn schatting van op de kaart). Dat is verder dan de 6342 km die HamClock voor 80 m toonde."
@@ -339,11 +339,11 @@ entries:
         en: "Comparison: HamClock's 80 m figure held, my signal even went a little further. VOACAP's empty 80 m row for SSB did not apply to FT8."
         nl: "Vergelijking: het 80 m-getal van HamClock klopte, mijn signaal ging zelfs iets verder. De lege 80 m-rij van VOACAP voor SSB gold niet voor FT8."
       - time: "21:45 - 22:05"
-        en: "The IC-7300 MK II while transmitting: USB-D, RF power 20 % (about 25 W), drain current about 6 A, no ALC bar (the thin red line is only the ALC zone marking on the scale), SWR close to 1.0, compressor not in use. Dial 3.572.50 MHz: WSJT-X 'Fake It' split moves the dial in 500 Hz steps so the audio tone stays clean, which is why PSKreporter shows 3.574 MHz."
-        nl: "De IC-7300 MK II tijdens het zenden: USB-D, RF-vermogen 20 % (ongeveer 25 W), stroom ongeveer 6 A, geen ALC-uitslag (de dunne rode lijn is alleen de markering van de ALC-zone op de schaal), SWR bijna 1.0, compressor niet in gebruik. Display 3.572.50 MHz: de 'Fake It'-split van WSJT-X verschuift de VFO in stappen van 500 Hz zodat de audiotoon zuiver blijft, daarom toont PSKreporter 3.574 MHz."
+        en: "The IC-7300 MK II while transmitting: USB-D, RF power 20 %, which is 20 W, drain current about 6 A, no ALC bar (the thin red line is only the ALC zone marking on the scale), SWR close to 1.0, compressor not in use. Dial 3.572.50 MHz: WSJT-X 'Fake It' split moves the dial in 500 Hz steps so the audio tone stays clean, which is why PSKreporter shows 3.574 MHz."
+        nl: "De IC-7300 MK II tijdens het zenden: USB-D, RF-vermogen 20 %, dus 20 W, stroom ongeveer 6 A, geen ALC-uitslag (de dunne rode lijn is alleen de markering van de ALC-zone op de schaal), SWR bijna 1.0, compressor niet in gebruik. Display 3.572.50 MHz: de 'Fake It'-split van WSJT-X verschuift de VFO in stappen van 500 Hz zodat de audiotoon zuiver blijft, daarom toont PSKreporter 3.574 MHz."
     followup_imgs:
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-ic7300-80m-tx.jpg
-        alt: "Icom IC-7300 MK II transmitting FT8 on 80 m: USB-D, FIL2, 3.572.50 MHz, RF power 20 %, no ALC, SWR near 1.0, drain current about 6 A"
+        alt: "Icom IC-7300 MK II transmitting FT8 on 80 m: USB-D, FIL2, 3.572.50 MHz, RF power 20 % (20 W), no ALC, SWR near 1.0, drain current about 6 A"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m.jpg
         alt: "PSKreporter map on 15 December 2026, 80 m FT8, last 15 minutes: reception reports of ON3VZ all over Europe, one in north-eastern North America and one near the Canary Islands"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m-world.jpg
