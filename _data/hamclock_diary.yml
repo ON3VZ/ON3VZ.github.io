@@ -50,14 +50,14 @@ entries:
       - "80 m en 160 m op 0: normaal rond de middag, de lage banden worden pas wakker na het donker."
     todo_en:
       - "40 m: nearby Europe and Belgian parks (POTA, WWFF). Look in the On The Air pane for an ON park and tune to its frequency."
-      - "20 m and 17 m for DX: open WSJT-X on 14.074 or 18.100 MHz, or listen around the cluster spots in SSB."
-      - "Try 15 m and 12 m even though HF Bands says Poor: switch to 21.074 or 24.915 MHz FT8 and watch two cycles."
-      - "Leave 80 m and 160 m alone until sunset."
+      - "20 m for DX: open WSJT-X on 14.074 MHz, or listen around the cluster spots in SSB. (17 m is busy too, but not allowed with an ON3 licence.)"
+      - "Try 15 m and 10 m even though HF Bands says Poor: switch to 21.074 or 28.074 MHz FT8 and watch two cycles. (12 m is not allowed with an ON3 licence.)"
+      - "Leave 80 m alone until sunset."
     todo_nl:
       - "40 m: Europa dichtbij en Belgische parken (POTA, WWFF). Zoek in het vak On The Air een ON-park en stem af op die frequentie."
-      - "20 m en 17 m voor DX: open WSJT-X op 14.074 of 18.100 MHz, of luister in SSB rond de clusterspots."
-      - "Probeer 15 m en 12 m ook al zegt HF Bands Poor: ga naar 21.074 of 24.915 MHz FT8 en kijk twee cycli."
-      - "Laat 80 m en 160 m liggen tot zonsondergang."
+      - "20 m voor DX: open WSJT-X op 14.074 MHz, of luister in SSB rond de clusterspots. (17 m is ook druk, maar niet toegelaten met een ON3-vergunning.)"
+      - "Probeer 15 m en 10 m ook al zegt HF Bands Poor: ga naar 21.074 of 28.074 MHz FT8 en kijk twee cycli. (12 m is niet toegelaten met een ON3-vergunning.)"
+      - "Laat 80 m liggen tot zonsondergang."
     expect_en:
       - "From about 14:00 UTC: 20 m and 15 m turn towards North America as the US wakes up."
       - "Around 15:35 UTC: sunset in Antwerp. 40 m then shifts from Europe to longer paths."
@@ -137,11 +137,11 @@ entries:
     todo_en:
       - "10 m SSB towards North and South America while the contest runs: tune 28.300 to 28.600 MHz, answer a CQ with your call, give signal report and your country. Quick exchanges, new countries."
       - "For Australia: 20 m FT8 on 14.074 MHz with 25 W. Watch for VK and YC callsigns in Band Activity and call when they are -15 dB or better."
-      - "17 m and 15 m FT8 as a second choice towards the far east."
+      - "15 m FT8 on 21.074 MHz as a second choice towards the far east. (17 m is open too, but not allowed with an ON3 licence.)"
     todo_nl:
       - "10 m SSB richting Noord- en Zuid-Amerika zolang de contest loopt: stem af tussen 28.300 en 28.600 MHz, beantwoord een CQ met je call, geef rapport en je land. Korte uitwisselingen, nieuwe landen."
       - "Voor Australie: 20 m FT8 op 14.074 MHz met 25 W. Zoek in Band Activity naar VK- en YC-calls en roep aan vanaf -15 dB of beter."
-      - "17 m en 15 m FT8 als tweede keuze richting het verre oosten."
+      - "15 m FT8 op 21.074 MHz als tweede keuze richting het verre oosten. (17 m is ook open, maar niet toegelaten met een ON3-vergunning.)"
     expect_en:
       - "10 m stays open towards the Americas until about sunset (15:35 UTC), then closes quickly."
       - "20 m stays usable into the evening, towards the west."
@@ -196,8 +196,8 @@ entries:
         - "Voor J69KZ is FT8 dus de juiste mode en SSB niet: FT8 decodeert nog signalen die veel te zwak zijn om in SSB te horen."
         - "Het beste moment op 40 m is rond 07 tot 08 UTC, als hier de zon opkomt (de greyline)."
         - "De schuine trap in de ochtend: de beste band schuift van 30 naar 20 naar 17 naar 15 m naarmate de zon stijgt. Je ziet de bruikbare frequentie meestijgen met de zon."
-      do_en: "Set VOACAP to 25 W so it matches the station (tap 50W at the bottom of the pane). For J69 try 40 m FT8 now, again around 07 to 08 UTC, and 20 to 15 m FT8 between 09 and 12 UTC."
-      do_nl: "Zet VOACAP op 25 W zodat het klopt met het station (tik op 50W onderaan het vak). Voor J69: nu 40 m FT8, opnieuw rond 07 tot 08 UTC, en 20 tot 15 m FT8 tussen 09 en 12 UTC."
+      do_en: "Set VOACAP to 25 W so it matches the station (tap 50W at the bottom of the pane). For J69 try 40 m FT8 now, again around 07 to 08 UTC, and 20 m or 15 m FT8 between 09 and 12 UTC."
+      do_nl: "Zet VOACAP op 25 W zodat het klopt met het station (tik op 50W onderaan het vak). Voor J69: nu 40 m FT8, opnieuw rond 07 tot 08 UTC, en 20 m of 15 m FT8 tussen 09 en 12 UTC."
     voacap_en: "Target J69 (Saint Lucia), set to 50 W SSB, short path: poor on 40 m right now"
     voacap_nl: "Doel J69 (Saint Lucia), ingesteld op 50 W SSB, kort pad: nu zwak op 40 m"
     cluster_en: "All spots on 40 m: J69KZ, VK5AR, VK7, HZ1TT, 9K2WA, EG40RKV"
@@ -226,21 +226,19 @@ entries:
       - "Later in the night: 80 m FT8 on 3.573 MHz."
       - "J69KZ is in SSB on 7.155 MHz, but VOACAP says SSB is poor on this path right now. FT8 has a much better chance."
       - "Skip 20 m and higher."
-      - "Optional: 6 m MSK144 on 50.280 MHz for meteor scatter, if the antenna covers 6 m."
     todo_nl:
       - "40 m FT8 op 7.074 MHz (USB-D op de IC-7300). Laat WSJT-X eerst 2 tot 3 cycli lopen, roep daarna verre stations aan die binnenkomen op -15 dB of beter."
       - "Controleer je eigen bereik: roep enkele cycli CQ, open daarna pskreporter.info/pskmap, vul ON3VZ in en kies de laatste 15 minuten."
       - "Later op de nacht: 80 m FT8 op 3.573 MHz."
       - "J69KZ zit in SSB op 7.155 MHz, maar VOACAP zegt dat SSB op dit pad nu zwak is. FT8 maakt veel meer kans."
       - "Sla 20 m en hoger over."
-      - "Optioneel: 6 m MSK144 op 50.280 MHz voor meteorscatter, als de antenne 6 m dekt."
     expect_en:
-      - "Rest of the night: 40 m, 80 m and 160 m stay open. 80 m improves towards North America after midnight."
+      - "Rest of the night: 40 m and 80 m stay open (160 m too, but that band is not allowed with an ON3 licence). 80 m improves towards North America after midnight."
       - "Around 07:15 to 08:00 UTC (sunrise in Antwerp): the grey line, the best chance for VK and ZL on 40 m."
       - "Tuesday by day: 20 m opens from about 08:30 to 09:00 UTC, 15 m around midday towards the south, 12 m and 10 m marginal at best."
       - "If Kp rises above 4: the northern paths on the low bands get weaker."
     expect_nl:
-      - "Rest van de nacht: 40 m, 80 m en 160 m blijven open. 80 m wordt na middernacht beter richting Noord-Amerika."
+      - "Rest van de nacht: 40 m en 80 m blijven open (160 m ook, maar die band is niet toegelaten met een ON3-vergunning). 80 m wordt na middernacht beter richting Noord-Amerika."
       - "Rond 07:15 tot 08:00 UTC (zonsopgang in Antwerpen): de greyline, de beste kans op VK en ZL op 40 m."
       - "Dinsdag overdag: 20 m gaat open vanaf ongeveer 08:30 tot 09:00 UTC, 15 m rond de middag richting zuid, 12 m en 10 m hooguit marginaal."
       - "Stijgt de Kp boven 4: dan worden de noordelijke paden op de lage banden zwakker."
@@ -295,14 +293,14 @@ entries:
     map_en: "Europe in darkness, the sun over the Pacific. Orange 40 m lines to North America, Western Australia and Tasmania, a yellow 20 m line to Uruguay (CX7)"
     map_nl: "Europa in het donker, de zon boven de Stille Oceaan. Oranje 40 m-lijnen naar Noord-Amerika, West-Australie en Tasmanie, een gele 20 m-lijn naar Uruguay (CX7)"
     meaning_en:
-      - "SFI 98 and SSN 38: just below 100, the lowest of this diary so far (119, 111, 105, now 98). By day 20 m and 17 m become the main DX bands, 15 m only briefly."
+      - "SFI 98 and SSN 38: just below 100, the lowest of this diary so far (119, 111, 105, now 98). By day 20 m becomes the main DX band for an ON3 licence, 15 m only briefly."
       - "Kp 2.0: quiet. DRAP 0: no absorption at all. Clean conditions for the low bands."
       - "40 m (16 992 km) and 30 m (15 925 km) reach Australia."
       - "20 m still reaches 11 290 km at night: South America (the yellow line to Uruguay). Yesterday at the same hour 20 m only reached 1162 km. Same season, same hour, very different night."
       - "80 m 6342 km and 60 m 9359 km: across the Atlantic. 160 m shows 0: no spots, so the band is not proven open."
       - "17 m to 6 m at 0, 2 m only 545 km: no meteor scatter left now that the Geminids are fading."
     meaning_nl:
-      - "SFI 98 en SSN 38: net onder 100, het laagste tot nu toe in dit dagboek (119, 111, 105, nu 98). Overdag worden 20 m en 17 m de belangrijkste DX-banden, 15 m maar kort."
+      - "SFI 98 en SSN 38: net onder 100, het laagste tot nu toe in dit dagboek (119, 111, 105, nu 98). Overdag wordt 20 m de belangrijkste DX-band voor een ON3-vergunning, 15 m maar kort."
       - "Kp 2.0: rustig. DRAP 0: helemaal geen absorptie. Schone omstandigheden voor de lage banden."
       - "40 m (16 992 km) en 30 m (15 925 km) halen Australie."
       - "20 m haalt 's nachts nog 11 290 km: Zuid-Amerika (de gele lijn naar Uruguay). Gisteren op hetzelfde uur haalde 20 m maar 1162 km. Zelfde seizoen, zelfde uur, heel andere nacht."
@@ -323,11 +321,11 @@ entries:
     expect_en:
       - "In the next hours: 20 m to South America usually fades after midnight UTC. 80 m towards North America improves from midnight to about 06 UTC."
       - "Wednesday 16 December around 07:15 to 08:00 UTC (sunrise in Antwerp): the grey line, 40 m towards VK and ZL. VOACAP also gives 40 m yellow to the US east coast around 08 UTC."
-      - "Wednesday by day: with SFI 98, 20 m and 17 m are the main bands. 15 m opens only briefly around midday, 12 m and 10 m probably stay closed."
+      - "Wednesday by day: with SFI 98, 20 m is the main band. 15 m opens only briefly around midday, 10 m probably stays closed."
     expect_nl:
       - "De komende uren: 20 m naar Zuid-Amerika valt meestal weg na middernacht UTC. 80 m richting Noord-Amerika wordt beter van middernacht tot ongeveer 06 UTC."
       - "Woensdag 16 december rond 07:15 tot 08:00 UTC (zonsopgang in Antwerpen): de greyline, 40 m richting VK en ZL. VOACAP geeft rond 08 UTC ook 40 m geel naar de oostkust van de VS."
-      - "Woensdag overdag: met SFI 98 zijn 20 m en 17 m de hoofdbanden. 15 m gaat rond de middag maar kort open, 12 m en 10 m blijven waarschijnlijk dicht."
+      - "Woensdag overdag: met SFI 98 is 20 m de hoofdband. 15 m gaat rond de middag maar kort open, 10 m blijft waarschijnlijk dicht."
     followup:
       - time: "21:45 - 22:00"
         en: "80 m FT8 on 3.573 MHz with 20 W, calling CQ. PSKreporter (80 m, last 15 minutes): heard all over Europe, from Iceland and Scandinavia to the Mediterranean, plus one station in north-eastern North America and one around the Canary Islands. Examples: 9A4NZ in Croatia, 1052 km at -12 dB, and EA5W in Spain, 1530 km at -18 dB."
@@ -345,8 +343,11 @@ entries:
         en: "Filter check: in USB-D the IC-7300 uses narrow filters by default (FIL1 1.2 kHz, FIL2 500 Hz, FIL3 250 Hz), which hide part of the FT8 waterfall. Now set to FIL1 with a bandwidth of 3.00 kHz, from 0 to 3000 Hz, so WSJT-X sees the whole FT8 segment. How: hold the FIL key on the screen, turn MULTI to BW 3.00k, then EXIT."
         nl: "Filtercontrole: in USB-D gebruikt de IC-7300 standaard smalle filters (FIL1 1,2 kHz, FIL2 500 Hz, FIL3 250 Hz), die een deel van de FT8-waterval verbergen. Nu ingesteld op FIL1 met een bandbreedte van 3,00 kHz, van 0 tot 3000 Hz, zodat WSJT-X het hele FT8-segment ziet. Hoe: houd de FIL-toets op het scherm ingedrukt, draai MULTI naar BW 3.00k en druk op EXIT."
       - time: "22:28"
-        en: "New HamClock screen during my QSOs (photo below): 160 m now open to 9229 km (it was 0 at 21:42), 80 m up from 6342 to 7326 km, 20 m up from 11 290 to 14 171 km, 15 m 880 km (Europe). SFI dropped from 98 to 93. HF Bands now replaces VOACAP: by night 80-40 Good, 30-20 Good, 17-15 Fair, 12-10 Poor. The cluster shows HF0PAS on 20 m (Arctowski base, South Shetland Islands, Antarctica) and North America on 40 m. The cluster bulletin line says K3 A13 while the Kp pane says 2.0: two sources, measured at different moments. Both are still in the quiet to fine range. My QSOs of this session appear in the logbook block below after my next upload."
-        nl: "Nieuw HamClock-scherm tijdens mijn QSO's (foto hieronder): 160 m nu open tot 9229 km (om 21:42 nog 0), 80 m van 6342 naar 7326 km, 20 m van 11 290 naar 14 171 km, 15 m 880 km (Europa). De SFI zakte van 98 naar 93. HF Bands vervangt nu VOACAP: 's nachts 80-40 Good, 30-20 Good, 17-15 Fair, 12-10 Poor. De cluster toont HF0PAS op 20 m (basis Arctowski, Zuidelijke Shetlandeilanden, Antarctica) en Noord-Amerika op 40 m. De bulletinregel van de cluster zegt K3 A13, het Kp-vak zegt 2.0: twee bronnen, op verschillende momenten gemeten. Beide liggen nog in het gebied rustig tot prima. Mijn QSO's van deze sessie verschijnen in het logboekblok hieronder na mijn volgende upload."
+        en: "New HamClock screen during my QSOs (photo below): 160 m now open to 9229 km (it was 0 at 21:42; not allowed with an ON3 licence, so for reference only), 80 m up from 6342 to 7326 km, 20 m up from 11 290 to 14 171 km, 15 m 880 km (Europe). SFI dropped from 98 to 93. HF Bands now replaces VOACAP: by night 80-40 Good, 30-20 Good, 17-15 Fair, 12-10 Poor. The cluster shows HF0PAS on 20 m (Arctowski base, South Shetland Islands, Antarctica) and North America on 40 m. The cluster bulletin line says K3 A13 while the Kp pane says 2.0: two sources, measured at different moments. Both are still in the quiet to fine range. My QSOs of this session appear in the logbook block below after my next upload."
+        nl: "Nieuw HamClock-scherm tijdens mijn QSO's (foto hieronder): 160 m nu open tot 9229 km (om 21:42 nog 0; niet toegelaten met een ON3-vergunning, dus alleen ter info), 80 m van 6342 naar 7326 km, 20 m van 11 290 naar 14 171 km, 15 m 880 km (Europa). De SFI zakte van 98 naar 93. HF Bands vervangt nu VOACAP: 's nachts 80-40 Good, 30-20 Good, 17-15 Fair, 12-10 Poor. De cluster toont HF0PAS op 20 m (basis Arctowski, Zuidelijke Shetlandeilanden, Antarctica) en Noord-Amerika op 40 m. De bulletinregel van de cluster zegt K3 A13, het Kp-vak zegt 2.0: twee bronnen, op verschillende momenten gemeten. Beide liggen nog in het gebied rustig tot prima. Mijn QSO's van deze sessie verschijnen in het logboekblok hieronder na mijn volgende upload."
+      - time: "after 22:28"
+        en: "On 20 m I hear nothing by ear, although Live Spots shows 20 m reaching 14 171 km. Lesson: in max distance mode Live Spots shows only the single farthest spot of the last 15 minutes, not how busy a band is. At night in winter 20 m opens only to a few very distant paths (South America, Antarctica, Australia) and the skip zone hides all of Europe, so the band sounds empty in SSB. FT8 in WSJT-X can still decode signals down to about -20 dB that you cannot hear."
+        nl: "Op 20 m hoor ik met het oor niets, terwijl Live Spots 20 m tot 14 171 km toont. Leerpunt: in de modus max distance toont Live Spots alleen de ene verste spot van de laatste 15 minuten, niet hoe druk een band is. 's Nachts in de winter gaat 20 m maar naar enkele heel verre paden open (Zuid-Amerika, Antarctica, Australie) en de skip zone verbergt heel Europa, dus de band klinkt leeg in SSB. FT8 in WSJT-X decodeert nog signalen tot ongeveer -20 dB die je niet hoort."
     followup_imgs:
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-ic7300-80m-tx.jpg
         alt: "Icom IC-7300 MK II transmitting FT8 on 80 m: USB-D, FIL2, 3.572.50 MHz, RF power 20 % (20 W), no ALC, SWR near 1.0, drain current about 6 A"

@@ -24,6 +24,7 @@ Entries come from _data/hamclock_diary.yml, newest first. Revert: delete this fi
   {%- assign t_how_1 = "Bij elke foto van mijn HamClock beantwoord ik vier vragen: wat zie ik, wat betekenen de cijfers, wat moet ik doen en wat mag ik verwachten." -%}
   {%- assign t_how_2 = "Daarna kijkt deze pagina zelf in mijn logboek welke verbindingen ik in de uren rond de foto echt gemaakt heb met 25 W. Zo staat de voorspelling naast de praktijk. Om fraude met QSL-bevestigingen te vermijden toont de pagina alleen totalen per band, geen callsigns met tijdstip." -%}
   {%- assign t_how_3 = "Geen QSO betekent niet dat een band dicht was. Misschien zat ik er gewoon niet op." -%}
+  {%- assign t_lic = "Mijn vergunning: ON3 (klasse C), maximaal 25 W. Op HF mag ik 80, 40, 30, 20, 15 en 10 m gebruiken. HamClock toont ook 160, 60, 17 en 12 m: die banden staan hier alleen ter info, ik mag er niet zenden." -%}
   {%- assign t_analysis = "Lopende analyse" -%}
   {%- assign t_analysis_note = "Per band, over alle entries: hoe vaak HamClock de band open zag, hoe vaak ik er met 25 W een QSO maakte, en mijn verste verbinding. Echte conclusies volgen na een twintigtal entries." -%}
   {%- assign t_local = "lokaal" -%}
@@ -84,6 +85,7 @@ Entries come from _data/hamclock_diary.yml, newest first. Revert: delete this fi
   {%- assign t_how_1 = "For every photo of my HamClock I answer four questions: what do I see, what do the numbers mean, what should I do and what can I expect." -%}
   {%- assign t_how_2 = "Then this page looks in my logbook by itself and shows which contacts I really made with 25 W in the hours around the photo. That puts the prediction next to practice. To prevent fraudulent QSL confirmations it only shows totals per band, never callsigns with times." -%}
   {%- assign t_how_3 = "No QSO does not mean a band was closed. Maybe I simply was not on it." -%}
+  {%- assign t_lic = "My licence: ON3 (class C), 25 W maximum. On HF I may use 80, 40, 30, 20, 15 and 10 m. HamClock also shows 160, 60, 17 and 12 m: those bands are listed here for reference only, I may not transmit on them." -%}
   {%- assign t_analysis = "Running analysis" -%}
   {%- assign t_analysis_note = "Per band, over all entries: how often HamClock saw the band open, how often I made a 25 W QSO on it, and my farthest contact. Real conclusions follow after about twenty entries." -%}
   {%- assign t_local = "local" -%}
@@ -156,6 +158,7 @@ Entries come from _data/hamclock_diary.yml, newest first. Revert: delete this fi
       <h2 class="hcd-h">{{ t_how }}</h2>
       <p class="hcd-note">{{ t_how_1 }}</p>
       <p class="hcd-note">{{ t_how_2 }}</p>
+      <p class="hcd-note"><b>{{ t_lic }}</b></p>
       <p class="hcd-note">{{ t_how_3 }} {{ t_read }} <a href="{{ t_read_link }}">{{ t_read_title }}</a>.</p>
     </section>
 
