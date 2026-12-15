@@ -338,7 +338,12 @@ entries:
       - time: "22:05"
         en: "Comparison: HamClock's 80 m figure held, my signal even went a little further. VOACAP's empty 80 m row for SSB did not apply to FT8."
         nl: "Vergelijking: het 80 m-getal van HamClock klopte, mijn signaal ging zelfs iets verder. De lege 80 m-rij van VOACAP voor SSB gold niet voor FT8."
+      - time: "21:45 - 22:05"
+        en: "The IC-7300 MK II while transmitting: USB-D, RF power 20 % (about 25 W), drain current about 6 A, no ALC bar (the thin red line is only the ALC zone marking on the scale), SWR close to 1.0, compressor not in use. Dial 3.572.50 MHz: WSJT-X 'Fake It' split moves the dial in 500 Hz steps so the audio tone stays clean, which is why PSKreporter shows 3.574 MHz."
+        nl: "De IC-7300 MK II tijdens het zenden: USB-D, RF-vermogen 20 % (ongeveer 25 W), stroom ongeveer 6 A, geen ALC-uitslag (de dunne rode lijn is alleen de markering van de ALC-zone op de schaal), SWR bijna 1.0, compressor niet in gebruik. Display 3.572.50 MHz: de 'Fake It'-split van WSJT-X verschuift de VFO in stappen van 500 Hz zodat de audiotoon zuiver blijft, daarom toont PSKreporter 3.574 MHz."
     followup_imgs:
+      - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-ic7300-80m-tx.jpg
+        alt: "Icom IC-7300 MK II transmitting FT8 on 80 m: USB-D, FIL2, 3.572.50 MHz, RF power 20 %, no ALC, SWR near 1.0, drain current about 6 A"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m.jpg
         alt: "PSKreporter map on 15 December 2026, 80 m FT8, last 15 minutes: reception reports of ON3VZ all over Europe, one in north-eastern North America and one near the Canary Islands"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m-world.jpg
