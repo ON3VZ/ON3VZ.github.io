@@ -41,7 +41,7 @@ Twee eerlijke kanttekeningen:
 
 - **HC-001, vrijdag 11 december 2026, 11:48 UTC:** een rustig scherm overdag, met meer leven op 12 m dan de voorspelling zei.
 - **HC-002, zaterdag 12 december 2026, 13:34 UTC:** de ARRL 10-Meter Contest, 10 m open richting de Amerika's.
-- **HC-003, maandag 14 december 2026, 21:38 UTC:** een winternacht, 40 m en 80 m tot Australie, alles boven 20 m dicht.
+- **HC-003, maandag 14 december 2026, 21:38 UTC:** een winternacht, 40 m en 80 m tot Australië, alles boven 20 m dicht.
 
 <p style="margin:1.6rem 0;"><a class="btn btn-primary" href="/nl/hamclock-dagboek/">Open het HamClock Dagboek →</a></p>
 

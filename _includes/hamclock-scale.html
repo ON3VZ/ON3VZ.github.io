@@ -59,7 +59,9 @@ Thresholds follow NOAA (Kp, G scale) and the cheat sheet in "How to Read Your Ha
   {%- if nl -%}{%- assign scale = "hoogste frequentie (MHz) met merkbare absorptie: 0 tot 5 geen probleem · 5 tot 10 opletten · 10 tot 20 slecht · boven 20 blackout" -%}{%- else -%}{%- assign scale = "highest frequency (MHz) with noticeable absorption: 0 to 5 no problem · 5 to 10 watch out · 10 to 20 poor · above 20 blackout" -%}{%- endif -%}
 {%- endif -%}
 {%- assign pos = v | times: 100 | divided_by: max -%}{%- if pos > 100 -%}{%- assign pos = 100 -%}{%- endif -%}
-{%- if include.mode == 'chip' -%}
+{%- if include.mode == 'v' -%}
+<span class="hcd-chip hcd-st hcd-st--{{ c }}" title="{{ why }}">{{ verdict }}</span>
+{%- elsif include.mode == 'chip' -%}
 <span class="hcd-chip hcd-st hcd-st--{{ c }}" title="{{ verdict }}: {{ why }}">{{ name }} {{ include.v }} · {{ verdict }}</span>
 {%- else -%}
 <tr><th>{{ name }}</th><td><span class="hcd-val">{{ include.v }}</span> <span class="hcd-st hcd-st--{{ c }}">{{ verdict }}</span>

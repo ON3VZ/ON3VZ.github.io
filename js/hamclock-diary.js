@@ -16,7 +16,7 @@
       win: 'Window', to: 'to', none: 'No QSOs in my log in this window. That does not mean the bands were closed, I may simply not have been on the air.',
       notyet: 'My logbook upload does not cover this window yet. This block fills in by itself after the next upload.',
       err: 'The logbook could not be loaded right now.', loading: 'Loading the logbook...',
-      logL: 'Log 25 W', mon: ['January','February','March','April','May','June','July','August','September','October','November','December'], wd: ['Mo','Tu','We','Th','Fr','Sa','Su'], hour: 'UTC hour', qsos: 'QSOs', week: 'Week of', month: 'Month', sfiT: 'SFI (solar flux)', kpT: 'Kp (geomagnetic)', heatNote: 'Darker = more QSOs. Hover a cell for the number.', prev: 'Previous month', next: 'Next month',
+      me: 'me', notOn3: 'not for ON3', spots: 'spots', logL: 'Log 25 W', mon: ['January','February','March','April','May','June','July','August','September','October','November','December'], wd: ['Mo','Tu','We','Th','Fr','Sa','Su'], hour: 'UTC hour', qsos: 'QSOs', week: 'Week of', month: 'Month', sfiT: 'SFI (solar flux)', kpT: 'Kp (geomagnetic)', heatNote: 'Darker = more QSOs. Hover a cell for the number.', prev: 'Previous month', next: 'Next month',
       sumQ: 'QSOs', sumB: 'bands', sumMax: 'max', sumNone: 'no QSOs', sumNot: 'not uploaded yet',
       aOpen: 'HamClock saw it open', aMine: 'I made a 25 W QSO', aFar: 'Farthest 25 W QSO', aEntries: 'entries',
       aEmpty: 'No entries with a logbook upload yet.', aNote: 'Counted over entries whose window is covered by my logbook upload.'
@@ -26,7 +26,7 @@
       win: 'Venster', to: 'tot', none: 'Geen QSO\'s in mijn logboek in dit venster. Dat betekent niet dat de banden dicht waren, misschien zat ik gewoon niet in de lucht.',
       notyet: 'Mijn logboekupload dekt dit venster nog niet. Dit blok vult zichzelf aan na de volgende upload.',
       err: 'Het logboek kon nu niet geladen worden.', loading: 'Logboek wordt geladen...',
-      logL: 'Log 25 W', mon: ['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'], wd: ['ma','di','wo','do','vr','za','zo'], hour: 'UTC-uur', qsos: 'QSO\'s', week: 'Week van', month: 'Maand', sfiT: 'SFI (zonneflux)', kpT: 'Kp (magneetveld)', heatNote: 'Donkerder = meer QSO\'s. Ga met de muis op een vakje voor het aantal.', prev: 'Vorige maand', next: 'Volgende maand',
+      me: 'ik', notOn3: 'niet voor ON3', spots: 'spots', logL: 'Log 25 W', mon: ['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'], wd: ['ma','di','wo','do','vr','za','zo'], hour: 'UTC-uur', qsos: 'QSO\'s', week: 'Week van', month: 'Maand', sfiT: 'SFI (zonneflux)', kpT: 'Kp (magneetveld)', heatNote: 'Donkerder = meer QSO\'s. Ga met de muis op een vakje voor het aantal.', prev: 'Vorige maand', next: 'Volgende maand',
       sumQ: 'QSO\'s', sumB: 'banden', sumMax: 'max', sumNone: 'geen QSO\'s', sumNot: 'nog niet geüpload',
       aOpen: 'HamClock zag de band open', aMine: 'Ik maakte een QSO met 25 W', aFar: 'Verste QSO met 25 W', aEntries: 'entries',
       aEmpty: 'Nog geen entries met een logboekupload.', aNote: 'Geteld over de entries waarvan het venster door mijn logboekupload gedekt wordt.'
@@ -122,6 +122,7 @@
     });
 
     trends(t, all);
+    bandbars(lang, inWin);
     var tbl = document.getElementById('hcdAnalysis');
     if (!tbl) return;
     if (!covered) { tbl.innerHTML = '<tbody><tr><td>' + t.aEmpty + '</td></tr></tbody>'; return; }
@@ -140,11 +141,93 @@
   }
 
 
+
+  /* ── REDESIGN 2026-12-16: gauges, band bars, lightbox ── */
+  var ZONES = {
+    sfi:  { max: 200, z: [[0, 70, 'bad'], [70, 90, 'warn'], [90, 120, 'ok'], [120, 200, 'good']] },
+    ssn:  { max: 200, z: [[0, 25, 'bad'], [25, 50, 'warn'], [50, 100, 'ok'], [100, 200, 'good']] },
+    kp:   { max: 9,   z: [[0, 3, 'good'], [3, 4, 'ok'], [4, 5, 'warn'], [5, 9, 'bad']] },
+    a:    { max: 60,  z: [[0, 8, 'good'], [8, 16, 'ok'], [16, 30, 'warn'], [30, 60, 'bad']] },
+    drap: { max: 30,  z: [[0, 6, 'good'], [6, 10, 'warn'], [10, 30, 'bad']] }
+  };
+  var ZC = { good: '#2FBF71', ok: '#1E6BA8', warn: '#F0B323', bad: '#D9534F' };
+  var NAMES = { sfi: 'SFI', ssn: 'SSN', kp: 'Kp', a: 'A', drap: 'DRAP' };
+
+  function gauges() {
+    document.querySelectorAll('.hcd-gauge').forEach(function (el) {
+      var k = el.getAttribute('data-k'), v = parseFloat(el.getAttribute('data-v')), Z = ZONES[k];
+      if (!Z || isNaN(v)) return;
+      var cx = 60, cy = 60, r = 46;
+      function pt(val, rad) { var a = Math.PI * (1 - Math.min(Math.max(val, 0), Z.max) / Z.max); return [cx + rad * Math.cos(a), cy - rad * Math.sin(a)]; }
+      var svg = '<svg viewBox="0 0 120 74" role="img" aria-label="' + NAMES[k] + ' ' + v + '">';
+      Z.z.forEach(function (z) {
+        var p1 = pt(z[0], r), p2 = pt(z[1], r);
+        svg += '<path d="M' + p1[0].toFixed(1) + ' ' + p1[1].toFixed(1) + ' A' + r + ' ' + r + ' 0 0 1 ' + p2[0].toFixed(1) + ' ' + p2[1].toFixed(1) + '" stroke="' + ZC[z[2]] + '" stroke-width="10" fill="none"/>';
+      });
+      var n = pt(v, r - 4);
+      svg += '<line x1="' + cx + '" y1="' + cy + '" x2="' + n[0].toFixed(1) + '" y2="' + n[1].toFixed(1) + '" class="hcd-needle" stroke-width="3" stroke-linecap="round"/>' +
+        '<circle cx="' + cx + '" cy="' + cy + '" r="5" class="hcd-needle-hub"/>' +
+        '<text x="6" y="72" class="hcd-gl">0</text><text x="114" y="72" text-anchor="end" class="hcd-gl">' + Z.max + '</text></svg>' +
+        '<div class="hcd-gn">' + NAMES[k] + ' <b class="hcd-gv2">' + el.getAttribute('data-v') + '</b></div>';
+      el.innerHTML = svg;
+    });
+  }
+
+  var HF = ['160m', '80m', '60m', '40m', '30m', '20m', '17m', '15m', '12m', '10m'];
+  var NOT_ON3 = { '160m': 1, '60m': 1, '17m': 1, '12m': 1 };
+  function bandbars(lang, logIn) {
+    var t = T[lang] || T.en;
+    document.querySelectorAll('.hcd-bandbar').forEach(function (el) {
+      var spots = {}, reach = [];
+      try { spots = JSON.parse(el.getAttribute('data-spots')); } catch (e) {}
+      try { reach = JSON.parse(el.getAttribute('data-reach')); } catch (e) {}
+      var counts = el.getAttribute('data-mode') === 'counts';
+      var mine = {};
+      reach.forEach(function (r) { mine[r.b] = { km: r.km, est: r.est }; });
+      if (logIn) {
+        var st = bandStats(logIn(el.getAttribute('data-from'), el.getAttribute('data-to')));
+        Object.keys(st).forEach(function (b) { if (!mine[b] || st[b].km > mine[b].km) mine[b] = { km: st[b].km, est: false }; });
+      }
+      var maxC = 1; HF.forEach(function (b) { if ((spots[b] || 0) > maxC) maxC = spots[b]; });
+      var h = '';
+      HF.forEach(function (b) {
+        var v = spots[b] || 0, lock = NOT_ON3[b], m = mine[b];
+        var w = counts ? v / maxC * 100 : Math.min(v, 20000) / 200;
+        var cls = lock ? 'is-lock' : (v ? (counts ? 'is-on' : (v >= 9000 ? 'is-far' : v >= 3000 ? 'is-mid' : 'is-near')) : 'is-off');
+        h += '<div class="hcd-bb-row ' + (lock ? 'lock' : '') + '"><span class="hcd-bb-b">' + b + '</span><span class="hcd-bb-track"><span class="hcd-bb-fill ' + cls + '" style="width:' + w.toFixed(1) + '%"></span>';
+        if (m && !counts) h += '<span class="hcd-bb-me" style="left:' + (Math.min(m.km, 20000) / 200).toFixed(1) + '%" title="' + t.me + ': ' + (m.est ? '~' : '') + fmtKm(m.km) + ' km"></span>';
+        h += '</span><span class="hcd-bb-v">' + (lock ? t.notOn3 : (counts ? v + ' ' + t.spots : (v ? fmtKm(v) + ' km' : '0'))) +
+          (m ? ' <b class="hcd-bb-mine">' + t.me + ' ' + (m.est ? '~' : '') + fmtKm(m.km) + ' km</b>' : '') + '</span></div>';
+      });
+      el.innerHTML = h;
+    });
+  }
+
+  function lightbox() {
+    var ov = document.createElement('div');
+    ov.className = 'hcd-lbox';
+    ov.innerHTML = '<img alt=""><p></p>';
+    document.body.appendChild(ov);
+    function close() { ov.classList.remove('open'); }
+    ov.addEventListener('click', close);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a.hcd-lb');
+      if (!a) return;
+      e.preventDefault();
+      var img = a.querySelector('img');
+      ov.querySelector('img').src = a.getAttribute('href');
+      ov.querySelector('img').alt = img ? img.alt : '';
+      ov.querySelector('p').textContent = img ? img.alt : '';
+      ov.classList.add('open');
+    });
+  }
+
   /* ── ENTRIES: open on demand ── */
   function openEntry(id) {
     var art = document.getElementById(id);
     if (!art) return;
-    var d = art.querySelector('details.hcd-more');
+    var d = art.querySelector('details.hcd-entry-d');
     if (d) d.open = true;
     art.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
@@ -272,6 +355,7 @@
 
   function fail(lang) {
     var t = T[lang] || T.en;
+    bandbars(lang, null);
     document.querySelectorAll('.hcd-log').forEach(function (el) { el.textContent = t.err; });
     document.querySelectorAll('.hcd-logsum').forEach(function (el) { el.textContent = ''; });
     var tbl = document.getElementById('hcdAnalysis');
@@ -286,9 +370,11 @@
     var lang = page.getAttribute('data-lang') || 'en';
     var entries = [];
     try { entries = JSON.parse(document.getElementById('hcdData').textContent); } catch (e) {}
+    gauges();
+    bandbars(lang, null);
+    lightbox();
     calendar(T[lang] || T.en, entries);
     spaceWx(T[lang] || T.en, entries);
-    page.addEventListener('click', function (e) { var a = e.target.closest('[data-open]'); if (a) { e.preventDefault(); openEntry(a.getAttribute('data-open')); } });
     if (location.hash && /^#hc-\d+$/.test(location.hash)) openEntry(location.hash.slice(1));
     var ts = '?t=' + Date.now();
     fetch(DIR + 'manifest.json' + ts)
