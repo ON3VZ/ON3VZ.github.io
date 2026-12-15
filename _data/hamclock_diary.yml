@@ -348,6 +348,9 @@ entries:
       - time: "after 22:28"
         en: "On 20 m I hear nothing by ear, although Live Spots shows 20 m reaching 14 171 km. Lesson: in max distance mode Live Spots shows only the single farthest spot of the last 15 minutes, not how busy a band is. At night in winter 20 m opens only to a few very distant paths (South America, Antarctica, Australia) and the skip zone hides all of Europe, so the band sounds empty in SSB. FT8 in WSJT-X can still decode signals down to about -20 dB that you cannot hear."
         nl: "Op 20 m hoor ik met het oor niets, terwijl Live Spots 20 m tot 14 171 km toont. Leerpunt: in de modus max distance toont Live Spots alleen de ene verste spot van de laatste 15 minuten, niet hoe druk een band is. 's Nachts in de winter gaat 20 m maar naar enkele heel verre paden open (Zuid-Amerika, Antarctica, Australie) en de skip zone verbergt heel Europa, dus de band klinkt leeg in SSB. FT8 in WSJT-X decodeert nog signalen tot ongeveer -20 dB die je niet hoort."
+      - time: "22:38"
+        en: "40 m FT8 with 20 W. PSKreporter (40 m, last 15 minutes): 83 reception reports. All over Europe, the Canary Islands, one in Central Asia or Siberia (about 5000 km) and one in South-East Asia (about 9000 km), both distances estimated from the map. No reports from North America or Australia this time, although HamClock showed 40 m reaching 15 922 km. Those long paths exist, but not every night for 20 W."
+        nl: "40 m FT8 met 20 W. PSKreporter (40 m, laatste 15 minuten): 83 ontvangstrapporten. Heel Europa, de Canarische Eilanden, een in Centraal-Azie of Siberie (ongeveer 5000 km) en een in Zuidoost-Azie (ongeveer 9000 km), beide afstanden geschat van op de kaart. Deze keer geen rapporten uit Noord-Amerika of Australie, terwijl HamClock 40 m tot 15 922 km toonde. Die lange paden bestaan, maar niet elke nacht voor 20 W."
     followup_imgs:
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-ic7300-80m-tx.jpg
         alt: "Icom IC-7300 MK II transmitting FT8 on 80 m: USB-D, FIL2, 3.572.50 MHz, RF power 20 % (20 W), no ALC, SWR near 1.0, drain current about 6 A"
@@ -355,6 +358,8 @@ entries:
         alt: "Icom IC-7300 MK II filter screen in SSB-D: FIL1 with a bandwidth of 3.00 kHz, from 0 to 3000 Hz, shift 0, passband tuning centred"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-2228.jpg
         alt: "HamClock on 15 December 2026 at 22:28 UTC during the QSO session: SSN 38, SFI 93, Kp 2.0, DRAP 0, Live Spots with 160 m 9229 km and 20 m 14171 km, HF Bands by night 80-40 Good, 30-20 Good, 17-15 Fair, 12-10 Poor, and HF0PAS in the cluster"
+      - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-40m.jpg
+        alt: "PSKreporter map on 15 December 2026 around 22:38 UTC, 40 m FT8, last 15 minutes: 83 reception reports of ON3VZ, all over Europe, the Canary Islands, one in Central Asia and one in South-East Asia"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m.jpg
         alt: "PSKreporter map on 15 December 2026, 80 m FT8, last 15 minutes: reception reports of ON3VZ all over Europe, one in north-eastern North America and one near the Canary Islands"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m-world.jpg
