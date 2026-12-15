@@ -1,0 +1,63 @@
+---
+layout: default
+title: Manuals & How-tos
+permalink: /manuals/
+extra_css: ["/css/manuals.css"]
+description: "ON3VZ manuals and how-tos for radio amateurs: first steps, logging and QSL, HF transceivers, FM, DMR and digital voice, FT8, HamClock, antennas and EMC, portable and WWFF."
+---
+<!-- MANUALS 2026-12-16: how-to posts grouped by category, data in _data/manuals.yml.
+     Revert: delete this file, css/manuals.css and _data/manuals.yml, and restore the Blog menu links in _layouts/default.html. -->
+<section class="man-list">
+  <div class="container">
+    <div class="section-label">Blog</div>
+    <h1 class="section-title">Manuals &amp; How-tos</h1>
+    <p class="section-sub">The practical posts from my blog, grouped by what you want to do. Pick a category, start at the top and work your way down.</p>
+
+    <nav class="man-jump" aria-label="Jump to a category">
+      {% for cat in site.data.manuals %}<a href="#{{ cat.id }}">{{ cat.title }}<span class="n">{{ cat.items.size }}</span></a>{% endfor %}
+    </nav>
+
+    {% for cat in site.data.manuals %}
+    <section class="man-cat" id="{{ cat.id }}">
+      <h2 class="man-cat__title">{{ cat.title }}</h2>
+      <p class="man-cat__intro">{{ cat.intro }}</p>
+      <ol class="man-items">
+        {% for item in cat.items %}
+          {% if item.series %}
+          {% assign first = site.posts | where: "slug", item.parts[0] | first %}
+          <li class="man-item man-item--series">
+            <div class="man-item__head">
+              {% if first %}<a class="man-item__title" href="{{ first.url | relative_url }}">{{ item.series }}</a>{% else %}<span class="man-item__title">{{ item.series }}</span>{% endif %}
+              <span class="man-item__badge">Series · {{ item.parts.size }} parts</span>
+            </div>
+            <p class="man-item__note">{{ item.note }}</p>
+            <ol class="man-parts">
+              {% for s in item.parts %}{% assign p = site.posts | where: "slug", s | first %}{% if p %}
+              <li><a href="{{ p.url | relative_url }}">{{ p.title | split: " · " | last }}</a></li>{% endif %}{% endfor %}
+            </ol>
+          </li>
+          {% elsif item.url %}
+          <li class="man-item">
+            <div class="man-item__head">
+              <a class="man-item__title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+              <span class="man-item__badge">Page</span>
+            </div>
+            <p class="man-item__note">{{ item.note }}</p>
+          </li>
+          {% else %}
+          {% assign p = site.posts | where: "slug", item.slug | first %}{% if p %}
+          <li class="man-item">
+            <div class="man-item__head">
+              <a class="man-item__title" href="{{ p.url | relative_url }}">{{ p.title }}</a>
+            </div>
+            <p class="man-item__note">{{ item.note }}</p>
+          </li>
+          {% endif %}
+          {% endif %}
+        {% endfor %}
+      </ol>
+      <a class="man-top" href="#">Back to top ↑</a>
+    </section>
+    {% endfor %}
+  </div>
+</section>

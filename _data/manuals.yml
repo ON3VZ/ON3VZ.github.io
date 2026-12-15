@@ -1,0 +1,156 @@
+# MANUALS 2026-12-16: data for /manuals/ (manuals.html) and the "Part of the manual" link in _layouts/post.html.
+# Revert: delete this file, manuals.html and css/manuals.css, and git revert the commit that added them.
+#
+# Each category has an id (anchor), a title, a short intro and a list of items in reading order.
+# An item is either:
+#   - a single post:  { slug: <post filename without date and .md>, note: "..." }
+#   - a series:       { series: "Name", note: "...", parts: [slug, slug, ...] }
+#   - a site page:    { url: /path/, title: "...", note: "..." }
+
+- id: first-steps
+  title: First Steps
+  intro: "Just licensed? Start here: bands, decibels, radio weather and building a station that works."
+  items:
+    - slug: band-reference-first-steps
+      note: "Which HF band opens when, the IARU band plan and the Class C limits."
+    - slug: decibels-for-radio-amateurs
+      note: "dB and dBm from zero, with a cheat sheet."
+    - slug: propagation-terms-for-beginners
+      note: "Solar flux, K index, MUF and grey line in plain language."
+    - slug: hf-station-build
+      note: "Transceiver, antennas, noise and grounding on 25 watts."
+
+- id: logging-qsl
+  title: Logging & QSL
+  intro: "From the first contact in your log to a confirmed card on the wall."
+  items:
+    - slug: from-first-qso-to-first-qsl-card
+      note: "The complete guide: UTC, ADIF, Log4OM, LoTW, Club Log, eQSL and QRZ.com."
+    - slug: qsl-cards-via-the-uba-bureau
+      note: "Paper cards via the UBA bureau, filled out and sorted step by step."
+    - slug: uba-qsl-sorter
+      note: "Turn a list of callsigns into bureau-ready packets."
+    - slug: qsobridge-log-converter
+      note: "Convert, edit and validate ADIF, Cabrillo and CSV logs."
+
+- id: hf-transceivers
+  title: HF Transceivers
+  intro: "Settings, menus and accessories for the HF radios in my shack and in the field."
+  items:
+    - slug: ic-7300-mk2-settings-for-every-situation
+      note: "Which IC-7300 MkII function to use when, and how."
+    - series: "Yaesu FT-450D in the Field"
+      note: "Six parts: menu, logging, FT8, coming from the Icom, hidden features and operating without a waterfall."
+      parts:
+        - ft-450d-part-1-front-panel-menu-first-settings
+        - ft-450d-part-2-logging-log4om-scu-17-polo
+        - ft-450d-part-3-ft8-wsjt-x-scu-17
+        - ft-450d-part-4-from-ic-7300-where-is-everything
+        - ft-450d-part-5-what-the-yaesu-does-that-the-icom-does-not
+        - ft-450d-part-6-operating-without-a-waterfall
+    - slug: rf-guru-vfo-knob-ic-7300-mk2-first-impressions
+      note: "Connecting the RF.Guru VFO-Knob to an IC-7300 MK2 over LAN, step by step."
+
+- id: fm-vhf-uhf
+  title: FM on VHF/UHF
+  intro: "Programming handhelds, the mobile and the shack radio for Belgian FM repeaters."
+  items:
+    - series: "Yaesu FT-65E From Scratch"
+      note: "Three parts: 10 banks and a file to download, every setting, and daily use."
+      parts:
+        - ft-65-part-1-banks-and-download
+        - ft-65-part-2-every-setting-explained
+        - ft-65-part-3-daily-use-when-and-how
+    - series: "Yaesu FTM-510DE ASP"
+      note: "Backup, firmware and settings; repeaters and zones; APRS; Group Monitor and the hidden extras. C4FM is under Digital Voice."
+      parts:
+        - ftm-510de-part-1-backup-firmware-every-setting
+        - ftm-510de-part-2-repeaters-channels-zones
+        - ftm-510de-part-4-aprs-from-zero
+        - ftm-510de-part-5-gm-mobile-hidden-features
+    - slug: half-a-year-in-shack-vhf-uhf-maas-amt-920-uv
+      note: "A new channel list, scan groups and settings for the shack radio."
+    - slug: flemish-friends-nets-weekly-planner
+      note: "Who is on the air when, and how to check in."
+
+- id: dmr-digital-voice
+  title: DMR & Digital Voice
+  intro: "From what digital voice is to a working codeplug, a hotspot and DMR on your phone."
+  items:
+    - slug: digital-voice-modes-on4pn-wld
+      note: "The introduction: D-STAR, System Fusion, DMR and FreeDV explained."
+    - series: "Baofeng DM-1801 Pro"
+      note: "Two parts: DMR ID, codeplug and hotspot; then daily use, zones and talkgroups."
+      parts:
+        - dm1801pro-part-1-setup
+        - dm1801pro-part-2-daily-use
+    - slug: retevis-ailunce-hd1-setup-codeplug-daily-use
+      note: "A 635 channel Belgian codeplug, hotspot and daily use."
+    - slug: dmr-on-the-smartphone-droidstar
+      note: "DMR on an Android phone with DroidStar on BrandMeister."
+    - slug: qso-one-dmr-echolink-without-a-radio
+      note: "No radio yet? DMR and EchoLink on your phone or PC."
+    - slug: ftm-510de-part-3-c4fm-digital-wires-x
+      note: "C4FM, AMS, DG-ID and WIRES-X on the Yaesu FTM-510DE."
+
+- id: ft8-digital
+  title: FT8 & Digital Modes
+  intro: "WSJT-X, FT8 and working DXpeditions and pile-ups."
+  items:
+    - slug: first-steps-into-ft8
+      note: "Setting up the IC-7300 and WSJT-X, and how an FT8 QSO works."
+    - slug: working-3x4u-guinea-ft8-fox-and-hound
+      note: "Fox and Hound, split and every WSJT-X setting explained."
+    - slug: ft-450d-part-3-ft8-wsjt-x-scu-17
+      note: "FT8 with the FT-450D and the SCU-17 sound card interface."
+    - slug: my-first-split-qso-iceland-pile-up-40m
+      note: "Why DX stations work split, and how to set it up with VFO B."
+
+- id: propagation-hamclock
+  title: Propagation & HamClock
+  intro: "Reading the bands with HamClock, from setup to daily practice."
+  items:
+    - slug: hamclock-for-beginners-complete-guide
+      note: "What HamClock is, setup and how to keep it running."
+    - slug: how-to-read-your-hamclock-screen
+      note: "Every pane and every number explained with real screens."
+    - slug: hamclock-diary-learning-from-the-screen
+      note: "Real screens read step by step, compared with my logbook."
+
+- id: antennas-measurement-emc
+  title: Antennas, Measurement & EMC
+  intro: "Measuring antennas and keeping the signal and the shack clean."
+  items:
+    - slug: measuring-is-knowing-nanovna-tinysa
+      note: "NanoVNA and tinySA: calibration, SWR, Smith chart and harmonics."
+    - slug: ferrite-mix-43-and-the-49-1-unun
+      note: "Why a beautiful SWR curve is not the whole story."
+    - slug: ironwave-vs-hyendfed-what-each-antenna-does
+      note: "A 1 to 30 MHz sweep: which antenna for which band."
+    - slug: when-theory-meets-practice-clean-25w
+      note: "Chokes, ferrites, return paths and filtering for a clean 25 W."
+    - slug: rf-mains-filter-box-common-mode-chokes
+      note: "Building a mix 31 mains filter against switching power supply noise."
+    - slug: spectrum-analysis-yaesu-ft65
+      note: "Harmonics of a handheld measured with a spectrum analyser."
+
+- id: portable-wwff
+  title: Portable & WWFF
+  intro: "Taking the station into the field for flora and fauna activations."
+  items:
+    - slug: first-qrp-portable-test-setup
+      note: "QMX, Band Hopper IV and safe power in a field."
+    - slug: building-on3vz-p
+      note: "The ON3VZ/P station, accounts, logging and spotting."
+    - url: /on3vz-p-manual/
+      title: "ON3VZ/P Portable Manual"
+      note: "The field reference for the portable station."
+    - series: "Yaesu FT-450D in the Field"
+      note: "The portable HF radio, in six parts (also listed under HF Transceivers)."
+      parts:
+        - ft-450d-part-1-front-panel-menu-first-settings
+        - ft-450d-part-2-logging-log4om-scu-17-polo
+        - ft-450d-part-3-ft8-wsjt-x-scu-17
+        - ft-450d-part-4-from-ic-7300-where-is-everything
+        - ft-450d-part-5-what-the-yaesu-does-that-the-icom-does-not
+        - ft-450d-part-6-operating-without-a-waterfall

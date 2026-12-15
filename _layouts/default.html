@@ -101,7 +101,14 @@
       <!-- Desktop links -->
       <ul class="nav-links">
         <li><a href="/inner/">Home</a></li>
-        <li><a href="/blog/">Blog</a></li>
+        <!-- BLOG DROPDOWN 2026-12-16: revert by restoring <li><a href="/blog/">Blog</a></li> -->
+        <li class="nav-dd">
+          <button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navBlogMenu">Blog<svg class="nav-dd-chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+          <ul class="nav-dd-menu" id="navBlogMenu" hidden>
+            <li><a href="/blog/">All posts</a></li>
+            <li><a href="/manuals/">Manuals</a></li>
+          </ul>
+        </li>
         <li><a href="/shack/">Shack</a></li>
         <li><a href="/mobile/">Mobile</a></li>
         <li><a href="/portable/">Portable</a></li>
@@ -137,7 +144,14 @@
   <div class="nav-drawer" id="drawer">
     <ul>
     <li><a href="/inner/">Home</a></li>
-    <li><a href="/blog/">Blog</a></li>
+    <!-- BLOG DROPDOWN 2026-12-16: revert by restoring <li><a href="/blog/">Blog</a></li> -->
+    <li>
+      <span class="nav-drawer-head">Blog</span>
+      <ul class="nav-drawer-sub">
+        <li><a href="/blog/">All posts</a></li>
+        <li><a href="/manuals/">Manuals</a></li>
+      </ul>
+    </li>
     <li><a href="/shack/">Shack</a></li>
     <li><a href="/mobile/">Mobile</a></li>
     <li><a href="/portable/">Portable</a></li>
