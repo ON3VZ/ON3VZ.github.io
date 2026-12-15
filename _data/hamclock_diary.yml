@@ -341,9 +341,14 @@ entries:
       - time: "21:45 - 22:05"
         en: "The IC-7300 MK II while transmitting: USB-D, RF power 20 %, which is 20 W, drain current about 6 A, no ALC bar (the thin red line is only the ALC zone marking on the scale), SWR close to 1.0, compressor not in use. Dial 3.572.50 MHz: WSJT-X 'Fake It' split moves the dial in 500 Hz steps so the audio tone stays clean, which is why PSKreporter shows 3.574 MHz."
         nl: "De IC-7300 MK II tijdens het zenden: USB-D, RF-vermogen 20 %, dus 20 W, stroom ongeveer 6 A, geen ALC-uitslag (de dunne rode lijn is alleen de markering van de ALC-zone op de schaal), SWR bijna 1.0, compressor niet in gebruik. Display 3.572.50 MHz: de 'Fake It'-split van WSJT-X verschuift de VFO in stappen van 500 Hz zodat de audiotoon zuiver blijft, daarom toont PSKreporter 3.574 MHz."
+      - time: "22:20"
+        en: "Filter check: in USB-D the IC-7300 uses narrow filters by default (FIL1 1.2 kHz, FIL2 500 Hz, FIL3 250 Hz), which hide part of the FT8 waterfall. Now set to FIL1 with a bandwidth of 3.00 kHz, from 0 to 3000 Hz, so WSJT-X sees the whole FT8 segment. How: hold the FIL key on the screen, turn MULTI to BW 3.00k, then EXIT."
+        nl: "Filtercontrole: in USB-D gebruikt de IC-7300 standaard smalle filters (FIL1 1,2 kHz, FIL2 500 Hz, FIL3 250 Hz), die een deel van de FT8-waterval verbergen. Nu ingesteld op FIL1 met een bandbreedte van 3,00 kHz, van 0 tot 3000 Hz, zodat WSJT-X het hele FT8-segment ziet. Hoe: houd de FIL-toets op het scherm ingedrukt, draai MULTI naar BW 3.00k en druk op EXIT."
     followup_imgs:
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-ic7300-80m-tx.jpg
         alt: "Icom IC-7300 MK II transmitting FT8 on 80 m: USB-D, FIL2, 3.572.50 MHz, RF power 20 % (20 W), no ALC, SWR near 1.0, drain current about 6 A"
+      - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-ic7300-filter-3k.jpg
+        alt: "Icom IC-7300 MK II filter screen in SSB-D: FIL1 with a bandwidth of 3.00 kHz, from 0 to 3000 Hz, shift 0, passband tuning centred"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m.jpg
         alt: "PSKreporter map on 15 December 2026, 80 m FT8, last 15 minutes: reception reports of ON3VZ all over Europe, one in north-eastern North America and one near the Canary Islands"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m-world.jpg
