@@ -293,6 +293,17 @@ Entries come from _data/hamclock_diary.yml, newest first. Revert: delete this fi
 
       <div class="hcd-fu">
         <p class="hcd-fu-label">{{ t_fu }}</p>
+        {%- if e.followup %}
+        <div class="hcd-scroll hcd-fu-manual">
+          <table class="hcd-table">
+            <thead><tr><th>{{ t_time }}</th><th>{% if L == 'nl' %}Wat ik deed en wat het gaf{% else %}What I did and what it gave{% endif %}</th></tr></thead>
+            <tbody>{% for f in e.followup %}<tr><td class="num">{{ f.time }}</td><td>{% if L == 'nl' %}{{ f.nl }}{% else %}{{ f.en }}{% endif %}</td></tr>{% endfor %}</tbody>
+          </table>
+        </div>
+        {%- endif %}
+        {%- for im in e.followup_imgs %}
+        <a class="hcd-fu-img" href="{{ im.src }}" target="_blank" rel="noopener"><img src="{{ im.src }}" alt="{{ im.alt }}" loading="lazy"></a>
+        {%- endfor %}
         <div class="hcd-log" data-from="{{ e.log_from }}" data-to="{{ e.log_to }}" data-mode="{{ e.spots_mode }}" data-spots='{ {%- for b in bands -%}"{{ b }}":{{ e.spots[b] | default: 0 }}{% unless forloop.last %},{% endunless %}{%- endfor -%} }'>{{ t_loading }}</div>
       </div>
 

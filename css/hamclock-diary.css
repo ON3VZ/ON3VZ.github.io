@@ -113,6 +113,9 @@
 .hcd-vk { display: inline-block; width: .8rem; height: .8rem; border-radius: 2px; vertical-align: -1px; border: 1px solid var(--c-border); }
 .hcd-vk--g { background: #22C55E; } .hcd-vk--y { background: #E4D00A; } .hcd-vk--r { background: #E53935; } .hcd-vk--n { background: #111; }
 
+.hcd-fu-manual { margin: .2rem 0 .8rem; }
+.hcd-fu-img img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--c-border); margin: 0 0 .8rem; }
+
 /* CALENDAR */
 .hcd-cal { max-width: 360px; border: 1px solid var(--c-border); border-radius: 10px; background: var(--c-surface); padding: .8rem; }
 .hcd-cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: .5rem; color: var(--c-text); }
