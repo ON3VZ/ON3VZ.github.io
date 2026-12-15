@@ -351,6 +351,9 @@ entries:
       - time: "22:38"
         en: "40 m FT8 with 20 W. PSKreporter (40 m, last 15 minutes): 83 reception reports. All over Europe, the Canary Islands, one in Central Asia or Siberia (about 5000 km) and one in South-East Asia (about 9000 km), both distances estimated from the map. No reports from North America or Australia this time, although HamClock showed 40 m reaching 15 922 km. Those long paths exist, but not every night for 20 W."
         nl: "40 m FT8 met 20 W. PSKreporter (40 m, laatste 15 minuten): 83 ontvangstrapporten. Heel Europa, de Canarische Eilanden, een in Centraal-Azie of Siberie (ongeveer 5000 km) en een in Zuidoost-Azie (ongeveer 9000 km), beide afstanden geschat van op de kaart. Deze keer geen rapporten uit Noord-Amerika of Australie, terwijl HamClock 40 m tot 15 922 km toonde. Die lange paden bestaan, maar niet elke nacht voor 20 W."
+      - time: "23:05"
+        en: "Highlight of the night: with 25 W on 80 m I reached China. HamClock at that moment showed 80 m only up to 5943 km, while China is more than 7000 km from Antwerp. Just like the Siberia report earlier, my 80 m signal went further than the Live Spots figure. Why it worked: at 23:05 UTC it is around 07:00 in China, close to sunrise there. The whole path lies in darkness and the far end sits on the grey line, the best moment for the low bands. The cluster confirms the direction: HL2CFY (South Korea) on 40 m FT8 and lines to Japan and Korea on the map."
+        nl: "Hoogtepunt van de nacht: met 25 W op 80 m heb ik China bereikt. HamClock toonde op dat moment 80 m maar tot 5943 km, terwijl China meer dan 7000 km van Antwerpen ligt. Net zoals het rapport uit Siberie eerder, ging mijn 80 m-signaal verder dan het getal van Live Spots. Waarom het lukte: om 23:05 UTC is het in China rond 07:00, vlak voor zonsopgang daar. Het hele pad ligt in het donker en het verre eind zit op de greyline, het beste moment voor de lage banden. De cluster bevestigt de richting: HL2CFY (Zuid-Korea) op 40 m FT8 en lijnen naar Japan en Korea op de kaart."
     followup_imgs:
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-ic7300-80m-tx.jpg
         alt: "Icom IC-7300 MK II transmitting FT8 on 80 m: USB-D, FIL2, 3.572.50 MHz, RF power 20 % (20 W), no ALC, SWR near 1.0, drain current about 6 A"
@@ -360,6 +363,8 @@ entries:
         alt: "HamClock on 15 December 2026 at 22:28 UTC during the QSO session: SSN 38, SFI 93, Kp 2.0, DRAP 0, Live Spots with 160 m 9229 km and 20 m 14171 km, HF Bands by night 80-40 Good, 30-20 Good, 17-15 Fair, 12-10 Poor, and HF0PAS in the cluster"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-40m.jpg
         alt: "PSKreporter map on 15 December 2026 around 22:38 UTC, 40 m FT8, last 15 minutes: 83 reception reports of ON3VZ, all over Europe, the Canary Islands, one in Central Asia and one in South-East Asia"
+      - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-2305.jpg
+        alt: "HamClock on 15 December 2026 at 23:05 UTC: SFI 93, Kp 2.0, DRAP 0, Live Spots with 80 m 5943 km, 40 m 15918 km and 20 m 16975 km, On The Air pane with POTA activations, and HL2CFY (South Korea) on 40 m FT8 in the cluster"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m.jpg
         alt: "PSKreporter map on 15 December 2026, 80 m FT8, last 15 minutes: reception reports of ON3VZ all over Europe, one in north-eastern North America and one near the Canary Islands"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m-world.jpg
