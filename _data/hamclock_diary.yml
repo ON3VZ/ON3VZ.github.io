@@ -545,6 +545,11 @@ entries:
     nl: 'Tweede QSO met China, opnieuw 80 m FT8 met 25 W: een station in het noordwesten van China (locator NN24, Xinjiang), op 5747 km. Rapporten: ik ontving hem op -03 dB, hij ontving mij op -21 dB, dus een zwakker pad dan het eerste. Deze blijft binnen de 5943 km die Live Spots voor 80 m toonde. Daar is het ongeveer 05:00 zonnetijd, nog volledig donker. Twee Chinese stations op 80 m in een half uur: het pad naar Oost- en Centraal-Azië stond deze nacht duidelijk open.'
     short_en: '80 m FT8, 25 W: second China QSO (NN24, Xinjiang), 5747 km, -03 / -21'
     short_nl: '80 m FT8, 25 W: tweede QSO met China (NN24, Xinjiang), 5747 km, -03 / -21'
+  - time: '23:28'
+    en: 'New HamClock screen: 80 m in Live Spots jumped to 8238 km, almost exactly my first China QSO (8217 km). Live Spots counts every spot of a station in JO21, my own included, so this figure is most likely my own signal. Lesson: when you are active, you help write the numbers you read. 40 m 14 260 km, 20 m 12 826 km, 15 m 2902 km (Europe). The cluster shows HF0PAS (Antarctica) now on 40 m SSB. The weather pane shows -999 and ''Too Many Req'': the weather service refused too many requests for a while. That is a data problem, not a radio problem, and it clears by itself.'
+    nl: 'Nieuw HamClock-scherm: 80 m in Live Spots sprong naar 8238 km, bijna exact mijn eerste QSO met China (8217 km). Live Spots telt elke spot van een station in JO21, ook die van mezelf, dus dit getal is hoogstwaarschijnlijk mijn eigen signaal. Leerpunt: als je actief bent, schrijf je mee aan de cijfers die je leest. 40 m 14 260 km, 20 m 12 826 km, 15 m 2902 km (Europa). De cluster toont HF0PAS (Antarctica) nu op 40 m SSB. Het weervak toont -999 en ''Too Many Req'': de weerdienst weigerde een tijd te veel aanvragen. Dat is een dataprobleem, geen radioprobleem, en het lost zichzelf op.'
+    short_en: 'HamClock: 80 m now 8238 km, most likely my own China signal'
+    short_nl: 'HamClock: 80 m nu 8238 km, hoogstwaarschijnlijk mijn eigen signaal naar China'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m.jpg
     alt: 'PSKreporter map on 15 December 2026, 80 m FT8, last 15 minutes: reception reports of ON3VZ all over Europe, one in north-eastern North America and one near the Canary Islands'
@@ -564,6 +569,9 @@ entries:
     hc: true
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m-2307.jpg
     alt: 'PSKreporter map on 15 December 2026 around 23:07 UTC, 80 m FT8, last 15 minutes: 295 reception reports of ON3VZ in Europe, Iceland, the Canary Islands, the North American east coast, Siberia and eastern China'
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-2328.jpg
+    alt: 'HamClock on 15 December 2026 at 23:28 UTC: Live Spots with 80 m 8238 km, 40 m 14260 km and 20 m 12826 km, VOACAP, SFI 93, Kp 2.0, DRAP 0, the weather pane showing -999 and Too Many Req, and HF0PAS in the cluster'
+    hc: true
   lesson_en: 'Live Spots and PSKreporter measure, VOACAP calculates. An empty SSB graph does not mean FT8 is impossible: VOACAP gave 80 m no chance, and that night 25 W of FT8 on 80 m reached China.'
   lesson_nl: 'Live Spots en PSKreporter meten, VOACAP rekent. Een leeg SSB-rooster betekent niet dat FT8 onmogelijk is: VOACAP gaf 80 m geen kans, en die nacht haalde 25 W FT8 op 80 m China.'
   conclusion_en: Quiet, clean night on a falling flux (98). 80, 40 and 30 m carry the DX. VOACAP gave SSB no chance, but FT8 with 20 to 25 W reached China twice on 80 m.
