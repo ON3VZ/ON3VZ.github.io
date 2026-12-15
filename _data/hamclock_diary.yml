@@ -338,17 +338,22 @@ entries:
       - time: "22:05"
         en: "Comparison: HamClock's 80 m figure held, my signal even went a little further. VOACAP's empty 80 m row for SSB did not apply to FT8."
         nl: "Vergelijking: het 80 m-getal van HamClock klopte, mijn signaal ging zelfs iets verder. De lege 80 m-rij van VOACAP voor SSB gold niet voor FT8."
-      - time: "21:45 - 22:05"
+      - time: "22:16"
         en: "The IC-7300 MK II while transmitting: USB-D, RF power 20 %, which is 20 W, drain current about 6 A, no ALC bar (the thin red line is only the ALC zone marking on the scale), SWR close to 1.0, compressor not in use. Dial 3.572.50 MHz: WSJT-X 'Fake It' split moves the dial in 500 Hz steps so the audio tone stays clean, which is why PSKreporter shows 3.574 MHz."
         nl: "De IC-7300 MK II tijdens het zenden: USB-D, RF-vermogen 20 %, dus 20 W, stroom ongeveer 6 A, geen ALC-uitslag (de dunne rode lijn is alleen de markering van de ALC-zone op de schaal), SWR bijna 1.0, compressor niet in gebruik. Display 3.572.50 MHz: de 'Fake It'-split van WSJT-X verschuift de VFO in stappen van 500 Hz zodat de audiotoon zuiver blijft, daarom toont PSKreporter 3.574 MHz."
-      - time: "22:20"
+      - time: "22:21"
         en: "Filter check: in USB-D the IC-7300 uses narrow filters by default (FIL1 1.2 kHz, FIL2 500 Hz, FIL3 250 Hz), which hide part of the FT8 waterfall. Now set to FIL1 with a bandwidth of 3.00 kHz, from 0 to 3000 Hz, so WSJT-X sees the whole FT8 segment. How: hold the FIL key on the screen, turn MULTI to BW 3.00k, then EXIT."
         nl: "Filtercontrole: in USB-D gebruikt de IC-7300 standaard smalle filters (FIL1 1,2 kHz, FIL2 500 Hz, FIL3 250 Hz), die een deel van de FT8-waterval verbergen. Nu ingesteld op FIL1 met een bandbreedte van 3,00 kHz, van 0 tot 3000 Hz, zodat WSJT-X het hele FT8-segment ziet. Hoe: houd de FIL-toets op het scherm ingedrukt, draai MULTI naar BW 3.00k en druk op EXIT."
+      - time: "22:28"
+        en: "New HamClock screen during my QSOs (photo below): 160 m now open to 9229 km (it was 0 at 21:42), 80 m up from 6342 to 7326 km, 20 m up from 11 290 to 14 171 km, 15 m 880 km (Europe). SFI dropped from 98 to 93. HF Bands now replaces VOACAP: by night 80-40 Good, 30-20 Good, 17-15 Fair, 12-10 Poor. The cluster shows HF0PAS on 20 m (Arctowski base, South Shetland Islands, Antarctica) and North America on 40 m. The cluster bulletin line says K3 A13 while the Kp pane says 2.0: two sources, measured at different moments. Both are still in the quiet to fine range. My QSOs of this session appear in the logbook block below after my next upload."
+        nl: "Nieuw HamClock-scherm tijdens mijn QSO's (foto hieronder): 160 m nu open tot 9229 km (om 21:42 nog 0), 80 m van 6342 naar 7326 km, 20 m van 11 290 naar 14 171 km, 15 m 880 km (Europa). De SFI zakte van 98 naar 93. HF Bands vervangt nu VOACAP: 's nachts 80-40 Good, 30-20 Good, 17-15 Fair, 12-10 Poor. De cluster toont HF0PAS op 20 m (basis Arctowski, Zuidelijke Shetlandeilanden, Antarctica) en Noord-Amerika op 40 m. De bulletinregel van de cluster zegt K3 A13, het Kp-vak zegt 2.0: twee bronnen, op verschillende momenten gemeten. Beide liggen nog in het gebied rustig tot prima. Mijn QSO's van deze sessie verschijnen in het logboekblok hieronder na mijn volgende upload."
     followup_imgs:
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-ic7300-80m-tx.jpg
         alt: "Icom IC-7300 MK II transmitting FT8 on 80 m: USB-D, FIL2, 3.572.50 MHz, RF power 20 % (20 W), no ALC, SWR near 1.0, drain current about 6 A"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-ic7300-filter-3k.jpg
         alt: "Icom IC-7300 MK II filter screen in SSB-D: FIL1 with a bandwidth of 3.00 kHz, from 0 to 3000 Hz, shift 0, passband tuning centred"
+      - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-2228.jpg
+        alt: "HamClock on 15 December 2026 at 22:28 UTC during the QSO session: SSN 38, SFI 93, Kp 2.0, DRAP 0, Live Spots with 160 m 9229 km and 20 m 14171 km, HF Bands by night 80-40 Good, 30-20 Good, 17-15 Fair, 12-10 Poor, and HF0PAS in the cluster"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m.jpg
         alt: "PSKreporter map on 15 December 2026, 80 m FT8, last 15 minutes: reception reports of ON3VZ all over Europe, one in north-eastern North America and one near the Canary Islands"
       - src: /assets/images/hamclock/diary/hc-diary-2026-12-15-pskreporter-80m-world.jpg
