@@ -703,6 +703,11 @@ entries:
     nl: 'Nieuw HamClock-scherm. De verwachting klopte: 80 m rekte uit van 1727 km om 17:37 naar 14 125 km nu, 20 m haalt nog Zuid-Amerika (11 608 km, een lijn naar Argentinië). VOACAP wijst nu naar een doel bij de Canarische Eilanden, maar ongeveer 2500 km ver, daarom is het rooster bijna helemaal groen. Op 40 m probeerde ik SSB met 25 W: maar 1 QSO. Veel stations zaten in de ruis en een volle Europese band liet te weinig ruimte voor mijn signaal. Leerpunt: SSB heeft ongeveer 20 dB meer signaal nodig dan FT8, en 25 W tegenover 100 W is maar 6 dB (een S-punt) minder. In SSB met 25 W: kies stations die S7 of sterker binnenkomen, roep meteen na hun vorige QSO en gebruik de spraakcompressor.'
     short_en: '40 m SSB, 25 W: only 1 QSO, stations in the noise; 80 m now 14 125 km'
     short_nl: '40 m SSB, 25 W: maar 1 QSO, stations in de ruis; 80 m nu 14 125 km'
+  - time: '> 20:47'
+    en: 'A bit later, still 40 m SSB with 25 W: a QSO with an Italian station, with a 59+10 report. Suddenly very good. Lesson: 40 m in the evening changes from minute to minute (fading and shifting skip), and a strong, nearby-enough station like Italy (about 1000 to 1500 km) is exactly the kind of contact that works in SSB with 25 W. Keep listening: an hour that starts badly can turn.'
+    nl: 'Iets later, nog altijd 40 m SSB met 25 W: een QSO met een Italiaans station, met een rapport van 59+10. Plots heel goed. Leerpunt: 40 m verandert ''s avonds van minuut tot minuut (fading en een verschuivende skip), en een sterk station op een goede afstand zoals Italië (ongeveer 1000 tot 1500 km) is precies het soort contact dat in SSB met 25 W lukt. Blijf luisteren: een uur dat slecht begint, kan nog keren.'
+    short_en: '40 m SSB, 25 W: QSO with Italy, 59+10, suddenly very good'
+    short_nl: '40 m SSB, 25 W: QSO met Italië, 59+10, plots heel goed'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-pskreporter-40m-1739.jpg
     alt: 'PSKreporter map on 16 December 2026 around 17:39 UTC, 40 m FT8, last 15 minutes: 101 reception reports of ON3VZ in Europe, the Canary Islands and on the North American east coast'
