@@ -698,9 +698,17 @@ entries:
     nl: '40 m FT8 met 25 W. PSKreporter (40 m, laatste 15 minuten): 101 ontvangstrapporten. Heel Europa, de Canarische Eilanden, en twee stations aan de oostkust van Noord-Amerika (New England en rond Newfoundland), ongeveer 4500 tot 5500 km, geschat van op de kaart. Nog geen rapporten uit Nieuw-Zeeland of Australië, terwijl HamClock 40 m tot 18 837 km toonde. Op dit uur is Noord-Amerika bereikbaar op 40 m, de Stille Oceaan nog niet voor 25 W.'
     short_en: '40 m FT8, 25 W: 101 reports, Europe, Canaries, US east coast'
     short_nl: '40 m FT8, 25 W: 101 rapporten, Europa, Canarische Eilanden, oostkust VS'
+  - time: '20:47'
+    en: 'New HamClock screen. The expectation held: 80 m stretched from 1727 km at 17:37 to 14 125 km now, 20 m still reaches South America (11 608 km, a line to Argentina). VOACAP now points at a target near the Canary Islands, only about 2500 km away, which is why its graph is almost all green. On 40 m I tried SSB with 25 W: only 1 QSO. Many stations were in the noise and a crowded European band left too little room for my signal. Lesson: SSB needs roughly 20 dB more signal than FT8, and 25 W against 100 W is only 6 dB (one S-unit) less. In SSB at 25 W: choose stations that are S7 or louder, call right after their previous QSO, and use the speech compressor.'
+    nl: 'Nieuw HamClock-scherm. De verwachting klopte: 80 m rekte uit van 1727 km om 17:37 naar 14 125 km nu, 20 m haalt nog Zuid-Amerika (11 608 km, een lijn naar Argentinië). VOACAP wijst nu naar een doel bij de Canarische Eilanden, maar ongeveer 2500 km ver, daarom is het rooster bijna helemaal groen. Op 40 m probeerde ik SSB met 25 W: maar 1 QSO. Veel stations zaten in de ruis en een volle Europese band liet te weinig ruimte voor mijn signaal. Leerpunt: SSB heeft ongeveer 20 dB meer signaal nodig dan FT8, en 25 W tegenover 100 W is maar 6 dB (een S-punt) minder. In SSB met 25 W: kies stations die S7 of sterker binnenkomen, roep meteen na hun vorige QSO en gebruik de spraakcompressor.'
+    short_en: '40 m SSB, 25 W: only 1 QSO, stations in the noise; 80 m now 14 125 km'
+    short_nl: '40 m SSB, 25 W: maar 1 QSO, stations in de ruis; 80 m nu 14 125 km'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-pskreporter-40m-1739.jpg
     alt: 'PSKreporter map on 16 December 2026 around 17:39 UTC, 40 m FT8, last 15 minutes: 101 reception reports of ON3VZ in Europe, the Canary Islands and on the North American east coast'
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-2047.jpg
+    alt: 'HamClock on 16 December 2026 at 20:47 UTC: Live Spots with 80 m 14125 km, 40 m 17105 km and 20 m 11608 km, VOACAP to a nearby target mostly green, SFI 93, Kp 2.0, DRAP 0, US POTA parks on 20 m and a cluster full of 40 m SSB stations'
+    hc: true
   reach:
   - band: 40m
     km: 5000
