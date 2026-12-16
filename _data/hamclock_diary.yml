@@ -713,11 +713,27 @@ entries:
     nl: 'Nu komen Amerikaanse stations door op 40 m, met hun beam naar Europa gedraaid. Het pad over de Atlantische Oceaan gaat open nu de hele route donker wordt. Let op: hen horen betekent niet dat zij jou horen. Veel Amerikaanse stations werken met een beam en tot 1500 W; tegenover mijn 25 W is dat ongeveer 18 dB verschil, drie S-punten. Beste kans: FT8, of in SSB aanroepen als ze naar Europa vragen en sterk binnenkomen. Werken ze split (luisteren onder 7.200 MHz), gebruik dan SPLIT op de IC-7300.'
     short_en: '40 m: US stations beaming to Europe now audible'
     short_nl: '40 m: Amerikaanse stations met beam naar Europa nu hoorbaar'
+  - time: '21:01'
+    en: 'HamClock: 40 m 17 117 km, 30 m 16 999 km, 20 m 17 003 km, 80 m 14 211 km. The cluster is full of 40 m SSB, now also from far away: JA5WNH (Japan) on 7.168, NY2PO, W4IPC (USA) and VE9CF (Canada). On 20 m: S79VU (Seychelles) on 14.195 SSB. Lines on the map to Japan, Australia and the Seychelles.'
+    nl: 'HamClock: 40 m 17 117 km, 30 m 16 999 km, 20 m 17 003 km, 80 m 14 211 km. De cluster staat vol 40 m SSB, nu ook van ver: JA5WNH (Japan) op 7.168, NY2PO, W4IPC (VS) en VE9CF (Canada). Op 20 m: S79VU (Seychellen) op 14.195 SSB. Lijnen op de kaart naar Japan, Australië en de Seychellen.'
+    short_en: 'HamClock: 40 m to Japan and the US in SSB, S79 (Seychelles) on 20 m'
+    short_nl: 'HamClock: 40 m naar Japan en de VS in SSB, S79 (Seychellen) op 20 m'
+  - time: '21:12'
+    en: 'Now 40 m works within Europe, but with a lot of QRM: the band is strong and busy, stations overlap. That is a different problem than at 20:47, when there was noise and weak propagation. Against QRM on the IC-7300: narrow the receive filter for SSB (FIL2 or FIL3, about 1.8 to 2.4 kHz), shift the passband with the PBT knobs away from the interfering station, and use the notch for whistles. HamClock at this moment: 80 m 10 550 km, 60 m 15 927 km, 20 m 11 610 km. The cluster bulletin now says A19: the past day was more unsettled than the Kp of 2.0 suggests. 6 m shows a single spot of 5813 km: an exception, not an open band.'
+    nl: 'Nu lukt 40 m binnen Europa wel, maar met veel QRM: de band is sterk en druk, stations zitten over elkaar. Dat is een ander probleem dan om 20:47, toen er ruis en zwakke propagatie was. Tegen QRM op de IC-7300: maak het ontvangstfilter voor SSB smaller (FIL2 of FIL3, ongeveer 1,8 tot 2,4 kHz), schuif met de PBT-knoppen de doorlaat weg van het storende station en gebruik de notch tegen fluittonen. HamClock op dat moment: 80 m 10 550 km, 60 m 15 927 km, 20 m 11 610 km. De bulletinregel van de cluster zegt nu A19: de voorbije dag was onrustiger dan de Kp van 2.0 doet vermoeden. 6 m toont een enkele spot van 5813 km: een uitzondering, geen open band.'
+    short_en: '40 m Europe works now, but lots of QRM: narrow filter, PBT, notch'
+    short_nl: '40 m Europa lukt nu, maar veel QRM: smal filter, PBT, notch'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-pskreporter-40m-1739.jpg
     alt: 'PSKreporter map on 16 December 2026 around 17:39 UTC, 40 m FT8, last 15 minutes: 101 reception reports of ON3VZ in Europe, the Canary Islands and on the North American east coast'
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-2047.jpg
     alt: 'HamClock on 16 December 2026 at 20:47 UTC: Live Spots with 80 m 14125 km, 40 m 17105 km and 20 m 11608 km, VOACAP to a nearby target mostly green, SFI 93, Kp 2.0, DRAP 0, US POTA parks on 20 m and a cluster full of 40 m SSB stations'
+    hc: true
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-2101.jpg
+    alt: 'HamClock on 16 December 2026 at 21:01 UTC: 40 m 17117 km, 20 m 17003 km, 80 m 14211 km, a cluster with 40 m SSB from Japan, the USA and Canada and S79VU on 20 m'
+    hc: true
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-2112.jpg
+    alt: 'HamClock on 16 December 2026 at 21:12 UTC: 80 m 10550 km, 60 m 15927 km, 40 m 17130 km, 20 m 11610 km, US POTA parks on 20 m and WCY K2 A19 in the cluster'
     hc: true
   reach:
   - band: 40m
