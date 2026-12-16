@@ -692,3 +692,16 @@ entries:
   - 20 m verliest de lange paden binnen 1 tot 3 uur
   - 80 m rekt uit vanaf ongeveer 21 UTC
   - 'Donderdag 07:15 tot 08:00 UTC: 40 m naar VK en ZL'
+  followup:
+  - time: '17:39'
+    en: '40 m FT8 with 25 W. PSKreporter (40 m, last 15 minutes): 101 reception reports. All over Europe, the Canary Islands, and two stations on the North American east coast (New England and around Newfoundland), roughly 4500 to 5500 km, estimated from the map. No reports from New Zealand or Australia yet, although HamClock showed 40 m reaching 18 837 km. At this hour North America is reachable on 40 m, the Pacific not yet for 25 W.'
+    nl: '40 m FT8 met 25 W. PSKreporter (40 m, laatste 15 minuten): 101 ontvangstrapporten. Heel Europa, de Canarische Eilanden, en twee stations aan de oostkust van Noord-Amerika (New England en rond Newfoundland), ongeveer 4500 tot 5500 km, geschat van op de kaart. Nog geen rapporten uit Nieuw-Zeeland of Australië, terwijl HamClock 40 m tot 18 837 km toonde. Op dit uur is Noord-Amerika bereikbaar op 40 m, de Stille Oceaan nog niet voor 25 W.'
+    short_en: '40 m FT8, 25 W: 101 reports, Europe, Canaries, US east coast'
+    short_nl: '40 m FT8, 25 W: 101 rapporten, Europa, Canarische Eilanden, oostkust VS'
+  followup_imgs:
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-pskreporter-40m-1739.jpg
+    alt: 'PSKreporter map on 16 December 2026 around 17:39 UTC, 40 m FT8, last 15 minutes: 101 reception reports of ON3VZ in Europe, the Canary Islands and on the North American east coast'
+  reach:
+  - band: 40m
+    km: 5000
+    est: true
