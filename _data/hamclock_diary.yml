@@ -708,6 +708,11 @@ entries:
     nl: 'Iets later, nog altijd 40 m SSB met 25 W: een QSO met een Italiaans station, met een rapport van 59+10. De band ging hard op en neer (sterke fading, QSB): het ene moment zakten stations weg in de ruis, het volgende kwamen sommige Italiaanse stations knoerhard binnen. Leerpunt: 40 m verandert ''s avonds van minuut tot minuut (fading en een verschuivende skip), en een sterk station op een goede afstand zoals Italië (ongeveer 1000 tot 1500 km) is precies het soort contact dat in SSB met 25 W lukt. Roep aan op een piek: als een station opkomt, is dat jouw moment.'
     short_en: '40 m SSB, 25 W: strong fading, Italy 59+10 on a peak'
     short_nl: '40 m SSB, 25 W: sterke fading, Italië 59+10 op een piek'
+  - time: '> 21:00'
+    en: 'Now American stations come through on 40 m, beaming towards Europe. The path across the Atlantic opens as the whole route gets dark. Careful: hearing them does not mean they hear you. Many US stations run a beam and up to 1500 W; against my 25 W that is about 18 dB difference, three S-units. Best chance: FT8, or in SSB call when they ask for Europe and when they come in strong. If they work split (listening below 7.200 MHz), use SPLIT on the IC-7300.'
+    nl: 'Nu komen Amerikaanse stations door op 40 m, met hun beam naar Europa gedraaid. Het pad over de Atlantische Oceaan gaat open nu de hele route donker wordt. Let op: hen horen betekent niet dat zij jou horen. Veel Amerikaanse stations werken met een beam en tot 1500 W; tegenover mijn 25 W is dat ongeveer 18 dB verschil, drie S-punten. Beste kans: FT8, of in SSB aanroepen als ze naar Europa vragen en sterk binnenkomen. Werken ze split (luisteren onder 7.200 MHz), gebruik dan SPLIT op de IC-7300.'
+    short_en: '40 m: US stations beaming to Europe now audible'
+    short_nl: '40 m: Amerikaanse stations met beam naar Europa nu hoorbaar'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-pskreporter-40m-1739.jpg
     alt: 'PSKreporter map on 16 December 2026 around 17:39 UTC, 40 m FT8, last 15 minutes: 101 reception reports of ON3VZ in Europe, the Canary Islands and on the North American east coast'
