@@ -599,3 +599,96 @@ entries:
   - band: 40m
     km: 9000
     est: true
+- id: HC-005
+  date: '2026-12-16'
+  weekday_en: Wednesday
+  weekday_nl: woensdag
+  date_en: 16 December 2026
+  date_nl: 16 december 2026
+  time_utc: '17:37'
+  time_local: '18:37'
+  log_from: '202612161637'
+  log_to: '202612162137'
+  images:
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-1737.jpg
+    alt: 'HamClock on Wednesday 16 December 2026 at 17:37 UTC: SSN 27, SFI 93, Kp 1.3, DRAP 1, Live Spots with 40 m 18837 km and 20 m 18775 km, HF Bands, On The Air with US POTA parks on 20 m, and a cluster with A33AA (Tonga) and 5R8IC (Madagascar) on 20 m FT8'
+  sfi: 93
+  ssn: 27
+  kp: '1.3'
+  drap: 1
+  spots_mode: distance
+  spots:
+    160m: 0
+    80m: 1727
+    60m: 4412
+    40m: 18837
+    30m: 16947
+    20m: 18775
+    17m: 8853
+    15m: 2912
+    12m: 7092
+    10m: 0
+    6m: 0
+    2m: 384
+  hfbands_en: 'Day: 80-40 Fair, 30-20 Good, 17-15 Fair, 12-10 Poor. Night: 80-40 Good, 30-20 Good, 17-15 Fair, 12-10 Poor. Noise S0-S1'
+  hfbands_nl: 'Dag: 80-40 Fair, 30-20 Good, 17-15 Fair, 12-10 Poor. Nacht: 80-40 Good, 30-20 Good, 17-15 Fair, 12-10 Poor. Ruis S0-S1'
+  cluster_en: '40 m busy with Europe (OL900CO, OM3PC, LY7T, S57AM). On 20 m FT8: A33AA (Tonga) and 5R8IC (Madagascar). On 28.475 MHz a row of Russian stations in SSB. On The Air: seven US POTA parks on 20 m SSB (14.270 to 14.325 MHz)'
+  cluster_nl: '40 m druk met Europa (OL900CO, OM3PC, LY7T, S57AM). Op 20 m FT8: A33AA (Tonga) en 5R8IC (Madagaskar). Op 28.475 MHz een rij Russische stations in SSB. On The Air: zeven Amerikaanse POTA-parken op 20 m SSB (14.270 tot 14.325 MHz)'
+  map_en: Europe already dark, the sun over the South Pacific. Yellow 20 m lines to Tonga, Madagascar and New Zealand, an orange 40 m line to New Zealand, a green 15 m line to the Canary Islands
+  map_nl: Europa al donker, de zon boven de zuidelijke Stille Oceaan. Gele 20 m-lijnen naar Tonga, Madagaskar en Nieuw-Zeeland, een oranje 40 m-lijn naar Nieuw-Zeeland, een groene 15 m-lijn naar de Canarische Eilanden
+  meaning_en:
+  - 'SSN 27: the lowest sunspot number of this diary so far (66, 64, 42, 38, now 27). SFI stays at 93. Few sunspots means the high bands open less.'
+  - 'Kp 1.3 and DRAP 1: a very quiet magnetic field and no absorption. Ideal conditions.'
+  - '40 m (18 837 km) and 20 m (18 775 km) reach the other side of the world: New Zealand and Tonga.'
+  - 30 m 16 947 km too. 17 m (8853 km) and 12 m (7092 km) are open, but not for an ON3 licence.
+  - '15 m only 2912 km (the Canary Islands) and 10 m at 0: the high bands are closing after sunset.'
+  - '80 m only 1727 km: early in the evening 80 m still works short range. It stretches out later in the night.'
+  - 'New Zealand is just past its sunrise (about 16:50 UTC): the far end sits on the grey line, which helps 20 m and 40 m towards ZL.'
+  meaning_nl:
+  - 'SSN 27: het laagste zonnevlekkengetal tot nu toe in dit dagboek (66, 64, 42, 38, nu 27). De SFI blijft op 93. Weinig zonnevlekken betekent dat de hoge banden minder opengaan.'
+  - 'Kp 1.3 en DRAP 1: een heel rustig magneetveld en geen absorptie. Ideale omstandigheden.'
+  - '40 m (18 837 km) en 20 m (18 775 km) halen de andere kant van de wereld: Nieuw-Zeeland en Tonga.'
+  - 30 m ook 16 947 km. 17 m (8853 km) en 12 m (7092 km) zijn open, maar niet voor een ON3-vergunning.
+  - '15 m maar 2912 km (de Canarische Eilanden) en 10 m op 0: de hoge banden sluiten na zonsondergang.'
+  - '80 m maar 1727 km: vroeg op de avond werkt 80 m nog op korte afstand. Later op de nacht rekt hij uit.'
+  - 'In Nieuw-Zeeland is de zon net op (rond 16:50 UTC): het verre eind zit op de greyline, en dat helpt 20 m en 40 m richting ZL.'
+  todo_en:
+  - '20 m FT8 on 14.074 MHz now: look in Band Activity for A33AA (Tonga) and 5R8IC (Madagascar), and for ZL callsigns. Call when they come in at -15 dB or better.'
+  - '20 m SSB between 14.270 and 14.325 MHz: hunt the US POTA parks from the On The Air pane. East coast parks (Georgia, Florida, South Carolina) are the easiest.'
+  - 40 m FT8 on 7.074 MHz for New Zealand while the grey line is at their end.
+  - 'Later in the evening: 80 m FT8 on 3.573 MHz, after about 21 UTC for longer paths, like last night.'
+  - The Russian stations on 28.475 MHz are worth a listen on 10 m, but Live Spots shows nothing on 10 m from here. Expect little.
+  todo_nl:
+  - 'Nu 20 m FT8 op 14.074 MHz: zoek in Band Activity naar A33AA (Tonga) en 5R8IC (Madagaskar), en naar ZL-calls. Roep aan als ze binnenkomen op -15 dB of beter.'
+  - '20 m SSB tussen 14.270 en 14.325 MHz: jaag op de Amerikaanse POTA-parken uit het vak On The Air. Parken aan de oostkust (Georgia, Florida, South Carolina) zijn het makkelijkst.'
+  - 40 m FT8 op 7.074 MHz voor Nieuw-Zeeland zolang de greyline aan hun kant ligt.
+  - 'Later op de avond: 80 m FT8 op 3.573 MHz, vanaf ongeveer 21 UTC voor langere paden, zoals gisteren.'
+  - De Russische stations op 28.475 MHz zijn het beluisteren waard op 10 m, maar Live Spots toont van hier niets op 10 m. Verwacht weinig.
+  expect_en:
+  - 'Next 1 to 3 hours: 20 m loses the long paths, towards the Americas it stays usable the longest.'
+  - 40 m stays open all night. 80 m stretches out after about 21 UTC, best towards North America and Asia around midnight, like on 15 December.
+  - 'Thursday morning around 07:15 to 08:00 UTC: grey line here, 40 m towards VK and ZL.'
+  expect_nl:
+  - 'De komende 1 tot 3 uur: 20 m verliest de lange paden, richting de Amerika''s blijft hij het langst bruikbaar.'
+  - 40 m blijft de hele nacht open. 80 m rekt uit vanaf ongeveer 21 UTC, best naar Noord-Amerika en Azië rond middernacht, zoals op 15 december.
+  - 'Donderdagochtend rond 07:15 tot 08:00 UTC: greyline hier, 40 m richting VK en ZL.'
+  lesson_en: 'Early evening is a changeover: 20 m still reaches far, 40 m takes over, 80 m comes later. And the grey line at the far end (sunrise in New Zealand) counts as much as your own.'
+  lesson_nl: 'De vroege avond is een wisselmoment: 20 m reikt nog ver, 40 m neemt over, 80 m komt later. En de greyline aan het verre eind (zonsopgang in Nieuw-Zeeland) telt even zwaar als die bij jou.'
+  conclusion_en: 'Very quiet field and the lowest sunspot number so far (27). Early evening: 20 and 40 m reach New Zealand and Tonga, 15 m is closing, 80 m is still short.'
+  conclusion_nl: 'Heel rustig magneetveld en het laagste zonnevlekkengetal tot nu toe (27). Vroege avond: 20 en 40 m halen Nieuw-Zeeland en Tonga, 15 m sluit, 80 m is nog kort.'
+  do_short_en:
+  - '20 m FT8 14.074: Tonga (A33AA), Madagascar (5R8IC), ZL'
+  - '20 m SSB 14.270 to 14.325: US POTA parks'
+  - 40 m FT8 7.074 for ZL, later 80 m
+  do_short_nl:
+  - '20 m FT8 14.074: Tonga (A33AA), Madagaskar (5R8IC), ZL'
+  - '20 m SSB 14.270 tot 14.325: Amerikaanse POTA-parken'
+  - 40 m FT8 7.074 voor ZL, later 80 m
+  expect_short_en:
+  - 20 m loses the long paths within 1 to 3 hours
+  - 80 m stretches out after about 21 UTC
+  - 'Thursday 07:15 to 08:00 UTC: 40 m to VK and ZL'
+  expect_short_nl:
+  - 20 m verliest de lange paden binnen 1 tot 3 uur
+  - 80 m rekt uit vanaf ongeveer 21 UTC
+  - 'Donderdag 07:15 tot 08:00 UTC: 40 m naar VK en ZL'
