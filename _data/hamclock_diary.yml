@@ -728,6 +728,11 @@ entries:
     nl: '80 m staat open. Deze keer in FT4, de snellere neef van FT8 (cycli van 7,5 seconden in plaats van 15). PSKreporter (80 m FT4, laatste 15 minuten, 25 W): 43 ontvangstrapporten. Heel Europa van Scandinavië tot Italië en Oekraïne, een station rond de Canarische Eilanden en een aan de oostkust van de VS in New England. Voorbeeld: YO2CK in Roemenië, 1500 km op -16 dB. Let op: FT4 heeft een paar dB meer signaal nodig dan FT8 en veel minder luisteraars (46 FT4-monitors tegenover meer dan 2000 voor FT8), dus dezelfde band lijkt in FT4 kleiner.'
     short_en: '80 m FT4, 25 W: 43 reports, Europe, Canaries, US east coast'
     short_nl: '80 m FT4, 25 W: 43 rapporten, Europa, Canarische Eilanden, oostkust VS'
+  - time: '21:38'
+    en: 'Back to FT8, on 40 m with 25 W. PSKreporter (40 m FT8, last 15 minutes): 58 reception reports. All over Europe, three stations on the US east coast, the Canary Islands (EA8UP, 3110 km at -19 dB), one towards Russia or Kazakhstan and one around the Persian Gulf, about 5000 km (estimated from the map). Compared with 17:39 the east coast now hears me with several stations at once: the transatlantic path on 40 m is fully open.'
+    nl: 'Terug naar FT8, op 40 m met 25 W. PSKreporter (40 m FT8, laatste 15 minuten): 58 ontvangstrapporten. Heel Europa, drie stations aan de oostkust van de VS, de Canarische Eilanden (EA8UP, 3110 km op -19 dB), een richting Rusland of Kazachstan en een rond de Perzische Golf, ongeveer 5000 km (geschat van op de kaart). Tegenover 17:39 hoort de oostkust mij nu met meerdere stations tegelijk: het pad over de oceaan staat op 40 m volledig open.'
+    short_en: '40 m FT8, 25 W: 58 reports, US east coast, Canaries, Persian Gulf'
+    short_nl: '40 m FT8, 25 W: 58 rapporten, oostkust VS, Canarische Eilanden, Perzische Golf'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-pskreporter-40m-1739.jpg
     alt: 'PSKreporter map on 16 December 2026 around 17:39 UTC, 40 m FT8, last 15 minutes: 101 reception reports of ON3VZ in Europe, the Canary Islands and on the North American east coast'
@@ -742,6 +747,8 @@ entries:
     hc: true
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-pskreporter-80m-ft4.jpg
     alt: 'PSKreporter map on 16 December 2026 around 21:26 UTC, 80 m FT4, last 15 minutes: 43 reception reports of ON3VZ in Europe, near the Canary Islands and on the US east coast'
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-pskreporter-40m-2138.jpg
+    alt: 'PSKreporter map on 16 December 2026 around 21:38 UTC, 40 m FT8, last 15 minutes: 58 reception reports of ON3VZ in Europe, on the US east coast, the Canary Islands, towards Russia and around the Persian Gulf'
   reach:
   - band: 40m
     km: 5000
