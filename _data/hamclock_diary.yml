@@ -723,6 +723,11 @@ entries:
     nl: 'Nu lukt 40 m binnen Europa wel, maar de band blijft onrustig met veel ruis. Geen storing door andere stations, gewoon een rumoerige band die op en neer gaat. Wat helpt op de IC-7300 tegen ruis: zet de voorversterker (P.AMP) uit, want op 40 m is de bandruis ''s nachts al hoger dan de ruis van de ontvanger en de voorversterker maakt alles alleen luider. Gebruik NB tegen knetterende pulsruis, NR met mate tegen geruis (te hoog klinkt metalig), en een iets smaller SSB-filter (FIL2 of FIL3, ongeveer 1,8 tot 2,4 kHz) laat minder ruis door. HamClock op dat moment: 80 m 10 550 km, 60 m 15 927 km, 20 m 11 610 km. De bulletinregel van de cluster zegt nu A19: de voorbije dag was onrustiger dan de Kp van 2.0 doet vermoeden, en dat past bij een onrustige band. 6 m toont een enkele spot van 5813 km: een uitzondering, geen open band.'
     short_en: '40 m Europe works now, but a restless, noisy band: P.AMP off, NB, NR'
     short_nl: '40 m Europa lukt nu, maar onrustige band met veel ruis: P.AMP uit, NB, NR'
+  - time: '21:26'
+    en: '80 m is open. This time in FT4, the faster cousin of FT8 (7.5 second cycles instead of 15). PSKreporter (80 m FT4, last 15 minutes, 25 W): 43 reception reports. All over Europe from Scandinavia to Italy and Ukraine, one station around the Canary Islands and one on the US east coast in New England. Example: YO2CK in Romania, 1500 km at -16 dB. Note: FT4 needs a few dB more signal than FT8 and has far fewer listeners (46 FT4 monitors against more than 2000 for FT8), so the same band looks smaller in FT4.'
+    nl: '80 m staat open. Deze keer in FT4, de snellere neef van FT8 (cycli van 7,5 seconden in plaats van 15). PSKreporter (80 m FT4, laatste 15 minuten, 25 W): 43 ontvangstrapporten. Heel Europa van Scandinavië tot Italië en Oekraïne, een station rond de Canarische Eilanden en een aan de oostkust van de VS in New England. Voorbeeld: YO2CK in Roemenië, 1500 km op -16 dB. Let op: FT4 heeft een paar dB meer signaal nodig dan FT8 en veel minder luisteraars (46 FT4-monitors tegenover meer dan 2000 voor FT8), dus dezelfde band lijkt in FT4 kleiner.'
+    short_en: '80 m FT4, 25 W: 43 reports, Europe, Canaries, US east coast'
+    short_nl: '80 m FT4, 25 W: 43 rapporten, Europa, Canarische Eilanden, oostkust VS'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-pskreporter-40m-1739.jpg
     alt: 'PSKreporter map on 16 December 2026 around 17:39 UTC, 40 m FT8, last 15 minutes: 101 reception reports of ON3VZ in Europe, the Canary Islands and on the North American east coast'
@@ -735,7 +740,12 @@ entries:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-2112.jpg
     alt: 'HamClock on 16 December 2026 at 21:12 UTC: 80 m 10550 km, 60 m 15927 km, 40 m 17130 km, 20 m 11610 km, US POTA parks on 20 m and WCY K2 A19 in the cluster'
     hc: true
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-16-pskreporter-80m-ft4.jpg
+    alt: 'PSKreporter map on 16 December 2026 around 21:26 UTC, 80 m FT4, last 15 minutes: 43 reception reports of ON3VZ in Europe, near the Canary Islands and on the US east coast'
   reach:
   - band: 40m
     km: 5000
+    est: true
+  - band: 80m
+    km: 5500
     est: true
