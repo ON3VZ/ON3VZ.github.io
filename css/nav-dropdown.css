@@ -130,3 +130,14 @@ html[data-theme="fresh"] .nav-drawer .nav-drawer-sub a { font-size: 1.05rem; let
 @media (prefers-reduced-motion: reduce) {
   .nav-dd-chev, .nav-dd-btn, .nav-dd-btn::after { transition: none; }
 }
+
+/* DRAWER SCROLL 2026-12-16: the mobile menu got longer than a phone screen (Blog dropdown) and could not scroll.
+   Cap its height to the space under the top bar and let it scroll. Revert: delete this block. */
+.nav-drawer {
+  max-height: calc(100vh - var(--fx-drawer-top, var(--nav-h)));
+  max-height: calc(100dvh - var(--fx-drawer-top, var(--nav-h)));
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  padding-bottom: 3rem;
+}
