@@ -248,6 +248,14 @@ Entries come from _data/hamclock_diary.yml, newest first. Revert: delete this fi
              data-reach='[{%- for r in e.reach -%}{"b":"{{ r.band }}","km":{{ r.km }},"est":{% if r.est %}true{% else %}false{% endif %}}{% unless forloop.last %},{% endunless %}{%- endfor -%}]'></div>
         <p class="hcd-note hcd-small">{{ t_bb_note }}</p>
 
+        {%- if e.forecast %}
+        <h3 class="hcd-bh">{% if L == 'nl' %}Dagvoorspelling (UTC){% else %}Day forecast (UTC){% endif %}</h3>
+        <p class="hcd-note hcd-small">{% if L == 'nl' %}{{ e.forecast.note_nl }}{% else %}{{ e.forecast.note_en }}{% endif %}</p>
+        <div class="hcd-scroll"><table class="hcd-table hcd-fc"><tbody>
+          {%- for r in e.forecast.rows %}<tr><td>{% if L == 'nl' and r.when_nl %}{{ r.when_nl }}{% else %}{{ r.when }}{% endif %}</td><td>{{ r.band }}</td><td>{% if L == 'nl' %}{{ r.nl }}{% else %}{{ r.en }}{% endif %}</td></tr>{% endfor %}
+        </tbody></table></div>
+        {%- endif %}
+
         {%- if e.voacap %}
         <div class="hcd-vcs">
           <a class="hcd-lb" href="{{ e.voacap.img }}"><img src="{{ e.voacap.img }}" alt="{{ e.voacap.alt }}" loading="lazy"></a>

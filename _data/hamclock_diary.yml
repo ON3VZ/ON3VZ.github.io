@@ -4,6 +4,7 @@
 # window in which the page looks for my own QSOs in the logbook. spots_mode: distance (max km) or counts.
 # Short fields shown first: conclusion_*, do_short_*, expect_short_*, followup[].short_*, voacap.short_*.
 # reach (optional): my farthest result per band [{band, km, est}] for the band bar; the log adds its own.
+# forecast (optional): day forecast table {note_en, note_nl, rows: [{when, band, en, nl}]}.
 # followup_imgs[].hc: true marks a HamClock screen (shown a bit larger). Long texts stay under 'More explanation'.
 # Revert: delete this file together with tracker-hamclock-diary.html, nl/hamclock-dagboek.html,
 # _includes/hamclock-diary.html, css/hamclock-diary.css, js/hamclock-diary.js and assets/images/hamclock/diary/.
@@ -952,3 +953,45 @@ entries:
   - band: 80m
     km: 5954
     est: false
+  forecast:
+    note_en: 'Based on this HamClock screen (SFI 86, SSN 31, Kp 1.0, DRAP 0) and the NOAA 3-day forecast (issued 17 December, 00:30 UTC): Kp between 2.00 and 2.67 all day, 1 % chance of a radio blackout. A quiet day with a low flux: the edges of the day are the best for DX.'
+    note_nl: 'Op basis van dit HamClock-scherm (SFI 86, SSN 31, Kp 1.0, DRAP 0) en de NOAA-verwachting voor drie dagen (uitgegeven 17 december, 00:30 UTC): Kp tussen 2.00 en 2.67 de hele dag, 1 % kans op een radio-blackout. Een rustige dag met een lage flux: de randen van de dag zijn het best voor DX.'
+    rows:
+    - when: → 08:00
+      band: 40 m
+      en: Last long paths (VK, ZL, US east coast), closing after sunrise
+      nl: Laatste lange paden (VK, ZL, oostkust VS), sluiten na zonsopgang
+    - when: day
+      band: 40 m
+      en: Europe at short range, 300 to 1500 km
+      nl: Europa op korte afstand, 300 tot 1500 km
+      when_nl: overdag
+    - when: 08:00 - 12:00
+      band: 20 m
+      en: Africa and Asia
+      nl: Afrika en Azië
+    - when: 12:00 - 16:00
+      band: 20 m
+      en: North America, POTA parks in SSB around 14.270 to 14.325
+      nl: Noord-Amerika, POTA-parken in SSB rond 14.270 tot 14.325
+    - when: 15:00 - 20:00
+      band: 20 m
+      en: South America
+      nl: Zuid-Amerika
+    - when: 11:00 - 13:00
+      band: 15 m
+      en: At most briefly, towards the south
+      nl: Hooguit kort, richting zuid
+    - when: all day
+      band: 10 m
+      en: Probably closed
+      nl: Waarschijnlijk dicht
+      when_nl: hele dag
+    - when: 15:40 →
+      band: 40 m
+      en: After sunset long again, North America from about 20:00
+      nl: Na zonsondergang weer ver, Noord-Amerika vanaf ongeveer 20:00
+    - when: 21:00 →
+      band: 80 m
+      en: Long paths, as on 15 December (China)
+      nl: Lange paden, zoals op 15 december (China)
