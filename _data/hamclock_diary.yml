@@ -871,8 +871,8 @@ entries:
   - Met SFI 86 gaat 15 m hooguit kort open rond de middag richting zuid. 10 m blijft waarschijnlijk dicht.
   lesson_en: At your own grey line the low bands reach the other side of the world. And the lowest flux of the diary still gives a good DX morning, because the magnetic field is perfectly quiet.
   lesson_nl: Op je eigen greyline halen de lage banden de andere kant van de wereld. En de laagste flux van het dagboek geeft toch een goede DX-ochtend, omdat het magneetveld perfect rustig is.
-  conclusion_en: 'Lowest flux so far (86) but a perfectly quiet field. Grey line morning: 40, 60 and 30 m reach New Zealand, 15 m and up closed, and 20 m opened towards Africa: a QSO with the Central African Republic, 5376 km.'
-  conclusion_nl: 'Laagste flux tot nu toe (86) maar een perfect rustig magneetveld. Greyline-ochtend: 40, 60 en 30 m halen Nieuw-Zeeland, 15 m en hoger dicht, en 20 m ging open richting Afrika: een QSO met de Centraal-Afrikaanse Republiek, 5376 km.'
+  conclusion_en: 'Lowest flux so far (86) but a perfectly quiet field, and the best DX morning of the diary: with 25 W a QSO with the Central African Republic on 20 m (5376 km) and, on the grey line, with the USA on 80 m.'
+  conclusion_nl: 'Laagste flux tot nu toe (86) maar een perfect rustig magneetveld, en de beste DX-ochtend van het dagboek: met 25 W een QSO met de Centraal-Afrikaanse Republiek op 20 m (5376 km) en, op de greyline, met de VS op 80 m.'
   do_short_en:
   - '40 m FT8 7.074 now: ZL, VK, Japan'
   - 30 m FT8 10.136 as second long-path band
@@ -925,6 +925,11 @@ entries:
     nl: 'Nieuw HamClock-scherm, 20 minuten voor zonsopgang. Ik probeer de greyline richting de VS met 25 W. In de VS is het midden in de nacht (ongeveer 02:00 aan de oostkust), dus het hele pad is donker en de greyline ligt aan mijn kant: ideaal voor 40 m en 80 m. Live Spots: 40 m 18 711 km, 60 m 18 867 km, 80 m 9785 km. De cluster toont zelfs de Stille Oceaan: FK8IK (Nieuw-Caledonië) op 7.158 SSB en VK3MR, een Australisch POTA-park op 7.135 SSB. WCY: K1, A11, SFI 86. Het venster sluit binnen ongeveer een half uur na zonsopgang.'
     short_en: 'HamClock: grey line attempt to the USA with 25 W, 40 m 18 711 km'
     short_nl: 'HamClock: greyline-poging naar de VS met 25 W, 40 m 18 711 km'
+  - time: 07:19
+    en: 'It worked: an FT8 QSO on 80 m with 25 W with the USA (grid FN20, the New Jersey and Pennsylvania area), about 5954 km, 20 minutes before sunrise here. Reports: -03 dB both ways, a clean and equal path. The grey line did exactly what HamClock promised: the whole path in darkness, the grey line at my end, and a station on the other side listening towards Europe. The WSJT-X screenshot shows the full exchange: report, RR73, 73.'
+    nl: 'Het is gelukt: een FT8-QSO op 80 m met 25 W met de VS (locator FN20, streek New Jersey en Pennsylvania), ongeveer 5954 km, 20 minuten voor zonsopgang hier. Rapporten: -03 dB in beide richtingen, een schoon en gelijk pad. De greyline deed precies wat HamClock beloofde: het hele pad in het donker, de greyline aan mijn kant, en aan de overkant een station dat naar Europa luisterde. De schermafbeelding van WSJT-X toont de volledige uitwisseling: rapport, RR73, 73.'
+    short_en: '80 m FT8, 25 W: QSO with the USA (FN20), about 5954 km, -03 / -03, on the grey line'
+    short_nl: '80 m FT8, 25 W: QSO met de VS (FN20), ongeveer 5954 km, -03 / -03, op de greyline'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-pskreporter-20m-0654.jpg
     alt: 'PSKreporter map on 18 December 2026 around 06:54 UTC, 20 m FT8, last 15 minutes: 16 reception reports of ON3VZ in Europe and one in Central Africa'
@@ -937,6 +942,8 @@ entries:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-0718.jpg
     alt: 'HamClock on 18 December 2026 at 07:18 UTC: Live Spots with 40 m 18711 km and 60 m 18867 km, HF Bands, SFI 86, Kp 1.0, DRAP 0, VK3MR (Australia, POTA) on 7.135 and FK8IK (New Caledonia) on 7.158 in the cluster'
     hc: true
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-wsjtx-80m-usa.jpg
+    alt: 'WSJT-X on 18 December 2026 around 07:19 UTC on 80 m: a complete FT8 exchange between ON3VZ and a US station, reports -03 both ways, RR73 and 73'
   reach:
   - band: 20m
     km: 5376
@@ -945,5 +952,5 @@ entries:
     km: 5500
     est: true
   - band: 80m
-    km: 5500
-    est: true
+    km: 5954
+    est: false
