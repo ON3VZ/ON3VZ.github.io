@@ -920,6 +920,11 @@ entries:
     nl: '80 m FT8 met 25 W, 25 minuten voor zonsopgang hier. PSKreporter (80 m, laatste 15 minuten): 37 ontvangstrapporten. Heel Europa (bijvoorbeeld LB6LK in Noorwegen, 1314 km op -10 dB), het Iberisch Schiereiland, en een station aan de oostkust van Noord-Amerika, ongeveer 5500 km (geschat van op de kaart). Zelfs 80 m gaat in de laatste minuten van het donker nog over de Atlantische Oceaan.'
     short_en: '80 m FT8, 25 W: 37 reports, Europe and the US east coast just before sunrise'
     short_nl: '80 m FT8, 25 W: 37 rapporten, Europa en de oostkust VS vlak voor zonsopgang'
+  - time: 07:18
+    en: 'New HamClock screen, 20 minutes before sunrise. I try the grey line towards the USA with 25 W. The US is in the middle of the night (about 02:00 on the east coast), so the whole path is dark and the grey line sits at my end: ideal for 40 m and 80 m. Live Spots: 40 m 18 711 km, 60 m 18 867 km, 80 m 9785 km. The cluster even shows the Pacific: FK8IK (New Caledonia) on 7.158 SSB and VK3MR, an Australian POTA park on 7.135 SSB. WCY: K1, A11, SFI 86. The window closes within about half an hour after sunrise.'
+    nl: 'Nieuw HamClock-scherm, 20 minuten voor zonsopgang. Ik probeer de greyline richting de VS met 25 W. In de VS is het midden in de nacht (ongeveer 02:00 aan de oostkust), dus het hele pad is donker en de greyline ligt aan mijn kant: ideaal voor 40 m en 80 m. Live Spots: 40 m 18 711 km, 60 m 18 867 km, 80 m 9785 km. De cluster toont zelfs de Stille Oceaan: FK8IK (Nieuw-Caledonië) op 7.158 SSB en VK3MR, een Australisch POTA-park op 7.135 SSB. WCY: K1, A11, SFI 86. Het venster sluit binnen ongeveer een half uur na zonsopgang.'
+    short_en: 'HamClock: grey line attempt to the USA with 25 W, 40 m 18 711 km'
+    short_nl: 'HamClock: greyline-poging naar de VS met 25 W, 40 m 18 711 km'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-pskreporter-20m-0654.jpg
     alt: 'PSKreporter map on 18 December 2026 around 06:54 UTC, 20 m FT8, last 15 minutes: 16 reception reports of ON3VZ in Europe and one in Central Africa'
@@ -929,6 +934,9 @@ entries:
     alt: 'PSKreporter map on 18 December 2026 around 07:12 UTC, 40 m FT8, last 15 minutes: 102 reception reports of ON3VZ in Europe, the Canary Islands and on the US east coast'
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-pskreporter-80m-0715.jpg
     alt: 'PSKreporter map on 18 December 2026 around 07:15 UTC, 80 m FT8, last 15 minutes: 37 reception reports of ON3VZ in Europe and one on the North American east coast'
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-0718.jpg
+    alt: 'HamClock on 18 December 2026 at 07:18 UTC: Live Spots with 40 m 18711 km and 60 m 18867 km, HF Bands, SFI 86, Kp 1.0, DRAP 0, VK3MR (Australia, POTA) on 7.135 and FK8IK (New Caledonia) on 7.158 in the cluster'
+    hc: true
   reach:
   - band: 20m
     km: 5376
