@@ -890,16 +890,16 @@ entries:
   - '20 m: eerst Afrika en Azië, Noord-Amerika vanaf 12 tot 14 UTC'
   - 15 m hooguit kort rond de middag
   followup:
-  - time: 06:55
-    en: '20 m FT8 with 25 W: a QSO with the Central African Republic (TL8, grid JJ94, near Bangui), 5376 km away. Exactly the TL8 line on the HamClock map. Reports: I received him at -25 dB, he received me at -06 dB. A one-sided path: my signal arrived strongly, his only just above the FT8 limit. Possible reasons: less power or a simpler antenna at his end, or more noise at mine. Without FT8 this QSO would not have been possible.'
-    nl: '20 m FT8 met 25 W: een QSO met de Centraal-Afrikaanse Republiek (TL8, locator JJ94, bij Bangui), op 5376 km. Precies de TL8-lijn op de HamClock-kaart. Rapporten: ik ontving hem op -25 dB, hij ontving mij op -06 dB. Een scheef pad: mijn signaal kwam sterk aan, het zijne maar net boven de FT8-grens. Mogelijke oorzaken: minder vermogen of een eenvoudiger antenne bij hem, of meer ruis bij mij. Zonder FT8 was deze QSO niet gelukt.'
-    short_en: '20 m FT8, 25 W: QSO Central African Republic (JJ94), 5376 km, -25 / -06'
-    short_nl: '20 m FT8, 25 W: QSO Centraal-Afrikaanse Republiek (JJ94), 5376 km, -25 / -06'
   - time: 06:54
     en: '20 m FT8 with 25 W. PSKreporter (20 m, last 15 minutes): 16 reception reports. Scandinavia, Central and Southern Europe, and one station in Central Africa, around Cameroon and the Central African Republic, about 5000 km (estimated from the map). That matches the TL8 (Central African Republic) line on the HamClock map. No reports from North America or Asia: 20 m opens first towards the east and south, where the sun is already up.'
     nl: '20 m FT8 met 25 W. PSKreporter (20 m, laatste 15 minuten): 16 ontvangstrapporten. Scandinavië, Centraal- en Zuid-Europa, en een station in Centraal-Afrika, rond Kameroen en de Centraal-Afrikaanse Republiek, ongeveer 5000 km (geschat van op de kaart). Dat past bij de TL8-lijn (Centraal-Afrikaanse Republiek) op de HamClock-kaart. Geen rapporten uit Noord-Amerika of Azië: 20 m gaat eerst open naar het oosten en zuiden, waar de zon al op is.'
     short_en: '20 m FT8, 25 W: 16 reports, Europe and Central Africa, about 5000 km'
     short_nl: '20 m FT8, 25 W: 16 rapporten, Europa en Centraal-Afrika, ongeveer 5000 km'
+  - time: 06:55
+    en: '20 m FT8 with 25 W: a QSO with the Central African Republic (TL8, grid JJ94, near Bangui), 5376 km away. Exactly the TL8 line on the HamClock map. Reports: I received him at -25 dB, he received me at -06 dB. A one-sided path: my signal arrived strongly, his only just above the FT8 limit. Possible reasons: less power or a simpler antenna at his end, or more noise at mine. Without FT8 this QSO would not have been possible.'
+    nl: '20 m FT8 met 25 W: een QSO met de Centraal-Afrikaanse Republiek (TL8, locator JJ94, bij Bangui), op 5376 km. Precies de TL8-lijn op de HamClock-kaart. Rapporten: ik ontving hem op -25 dB, hij ontving mij op -06 dB. Een scheef pad: mijn signaal kwam sterk aan, het zijne maar net boven de FT8-grens. Mogelijke oorzaken: minder vermogen of een eenvoudiger antenne bij hem, of meer ruis bij mij. Zonder FT8 was deze QSO niet gelukt.'
+    short_en: '20 m FT8, 25 W: QSO Central African Republic (JJ94), 5376 km, -25 / -06'
+    short_nl: '20 m FT8, 25 W: QSO Centraal-Afrikaanse Republiek (JJ94), 5376 km, -25 / -06'
   - time: 07:06
     en: '40 m FT8 with 25 W: a QSO with a Swiss special event station (grid JN45, about 671 km). Reports: I received them at +06 dB, they received me at -09 dB. A short hop: at sunrise 40 m works again over short distances within Europe while the long paths to the Pacific fade. Special event stations often have their own QSL card or award: check their QRZ.com page.'
     nl: '40 m FT8 met 25 W: een QSO met een Zwitsers gelegenheidsstation (locator JN45, ongeveer 671 km). Rapporten: ik ontving hen op +06 dB, zij ontvingen mij op -09 dB. Een korte sprong: bij zonsopgang werkt 40 m weer over korte afstand binnen Europa, terwijl de lange paden naar de Stille Oceaan wegvallen. Gelegenheidsstations hebben vaak een eigen QSL-kaart of award: kijk op hun QRZ.com-pagina.'
