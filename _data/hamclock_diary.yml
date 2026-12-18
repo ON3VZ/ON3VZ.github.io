@@ -926,8 +926,8 @@ entries:
     short_en: 'HamClock: grey line attempt to the USA with 25 W, 40 m 18 711 km'
     short_nl: 'HamClock: greyline-poging naar de VS met 25 W, 40 m 18 711 km'
   - time: 07:19
-    en: 'It worked: an FT8 QSO on 80 m with 25 W with the USA (grid FN20, the New Jersey and Pennsylvania area), about 5954 km, 20 minutes before sunrise here. Reports: -03 dB both ways, a clean and equal path. The grey line did exactly what HamClock promised: the whole path in darkness, the grey line at my end, and a station on the other side listening towards Europe. The WSJT-X screenshot shows the full exchange: report, RR73, 73.'
-    nl: 'Het is gelukt: een FT8-QSO op 80 m met 25 W met de VS (locator FN20, streek New Jersey en Pennsylvania), ongeveer 5954 km, 20 minuten voor zonsopgang hier. Rapporten: -03 dB in beide richtingen, een schoon en gelijk pad. De greyline deed precies wat HamClock beloofde: het hele pad in het donker, de greyline aan mijn kant, en aan de overkant een station dat naar Europa luisterde. De schermafbeelding van WSJT-X toont de volledige uitwisseling: rapport, RR73, 73.'
+    en: 'It worked: an FT8 QSO on 80 m with 25 W with the USA (grid FN20, the New Jersey and Pennsylvania area), about 5954 km, 20 minutes before sunrise here. Reports: -03 dB both ways, a clean and equal path. The grey line did exactly what HamClock promised: the whole path in darkness, the grey line at my end, and a station on the other side listening towards Europe. In WSJT-X the full exchange went through: report, RR73, 73.'
+    nl: 'Het is gelukt: een FT8-QSO op 80 m met 25 W met de VS (locator FN20, streek New Jersey en Pennsylvania), ongeveer 5954 km, 20 minuten voor zonsopgang hier. Rapporten: -03 dB in beide richtingen, een schoon en gelijk pad. De greyline deed precies wat HamClock beloofde: het hele pad in het donker, de greyline aan mijn kant, en aan de overkant een station dat naar Europa luisterde. In WSJT-X liep de volledige uitwisseling door: rapport, RR73, 73.'
     short_en: '80 m FT8, 25 W: QSO with the USA (FN20), about 5954 km, -03 / -03, on the grey line'
     short_nl: '80 m FT8, 25 W: QSO met de VS (FN20), ongeveer 5954 km, -03 / -03, op de greyline'
   followup_imgs:
@@ -942,8 +942,6 @@ entries:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-0718.jpg
     alt: 'HamClock on 18 December 2026 at 07:18 UTC: Live Spots with 40 m 18711 km and 60 m 18867 km, HF Bands, SFI 86, Kp 1.0, DRAP 0, VK3MR (Australia, POTA) on 7.135 and FK8IK (New Caledonia) on 7.158 in the cluster'
     hc: true
-  - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-wsjtx-80m-usa.jpg
-    alt: 'WSJT-X on 18 December 2026 around 07:19 UTC on 80 m: a complete FT8 exchange between ON3VZ and a US station, reports -03 both ways, RR73 and 73'
   reach:
   - band: 20m
     km: 5376
