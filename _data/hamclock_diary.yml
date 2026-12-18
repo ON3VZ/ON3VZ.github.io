@@ -871,8 +871,8 @@ entries:
   - Met SFI 86 gaat 15 m hooguit kort open rond de middag richting zuid. 10 m blijft waarschijnlijk dicht.
   lesson_en: At your own grey line the low bands reach the other side of the world. And the lowest flux of the diary still gives a good DX morning, because the magnetic field is perfectly quiet.
   lesson_nl: Op je eigen greyline halen de lage banden de andere kant van de wereld. En de laagste flux van het dagboek geeft toch een goede DX-ochtend, omdat het magneetveld perfect rustig is.
-  conclusion_en: 'Lowest flux so far (86) but a perfectly quiet field. Grey line morning: 40, 60 and 30 m reach New Zealand, 20 m is just opening towards Africa, 15 m and up closed.'
-  conclusion_nl: 'Laagste flux tot nu toe (86) maar een perfect rustig magneetveld. Greyline-ochtend: 40, 60 en 30 m halen Nieuw-Zeeland, 20 m gaat net open richting Afrika, 15 m en hoger dicht.'
+  conclusion_en: 'Lowest flux so far (86) but a perfectly quiet field. Grey line morning: 40, 60 and 30 m reach New Zealand, 15 m and up closed, and 20 m opened towards Africa: a QSO with the Central African Republic, 5376 km.'
+  conclusion_nl: 'Laagste flux tot nu toe (86) maar een perfect rustig magneetveld. Greyline-ochtend: 40, 60 en 30 m halen Nieuw-Zeeland, 15 m en hoger dicht, en 20 m ging open richting Afrika: een QSO met de Centraal-Afrikaanse Republiek, 5376 km.'
   do_short_en:
   - '40 m FT8 7.074 now: ZL, VK, Japan'
   - 30 m FT8 10.136 as second long-path band
@@ -890,6 +890,11 @@ entries:
   - '20 m: eerst Afrika en Azië, Noord-Amerika vanaf 12 tot 14 UTC'
   - 15 m hooguit kort rond de middag
   followup:
+  - time: 06:55
+    en: '20 m FT8 with 25 W: a QSO with the Central African Republic (TL8, grid JJ94, near Bangui), 5376 km away. Exactly the TL8 line on the HamClock map. Reports: I received him at -25 dB, he received me at -06 dB. A one-sided path: my signal arrived strongly, his only just above the FT8 limit. Possible reasons: less power or a simpler antenna at his end, or more noise at mine. Without FT8 this QSO would not have been possible.'
+    nl: '20 m FT8 met 25 W: een QSO met de Centraal-Afrikaanse Republiek (TL8, locator JJ94, bij Bangui), op 5376 km. Precies de TL8-lijn op de HamClock-kaart. Rapporten: ik ontving hem op -25 dB, hij ontving mij op -06 dB. Een scheef pad: mijn signaal kwam sterk aan, het zijne maar net boven de FT8-grens. Mogelijke oorzaken: minder vermogen of een eenvoudiger antenne bij hem, of meer ruis bij mij. Zonder FT8 was deze QSO niet gelukt.'
+    short_en: '20 m FT8, 25 W: QSO Central African Republic (JJ94), 5376 km, -25 / -06'
+    short_nl: '20 m FT8, 25 W: QSO Centraal-Afrikaanse Republiek (JJ94), 5376 km, -25 / -06'
   - time: 06:54
     en: '20 m FT8 with 25 W. PSKreporter (20 m, last 15 minutes): 16 reception reports. Scandinavia, Central and Southern Europe, and one station in Central Africa, around Cameroon and the Central African Republic, about 5000 km (estimated from the map). That matches the TL8 (Central African Republic) line on the HamClock map. No reports from North America or Asia: 20 m opens first towards the east and south, where the sun is already up.'
     nl: '20 m FT8 met 25 W. PSKreporter (20 m, laatste 15 minuten): 16 ontvangstrapporten. Scandinavië, Centraal- en Zuid-Europa, en een station in Centraal-Afrika, rond Kameroen en de Centraal-Afrikaanse Republiek, ongeveer 5000 km (geschat van op de kaart). Dat past bij de TL8-lijn (Centraal-Afrikaanse Republiek) op de HamClock-kaart. Geen rapporten uit Noord-Amerika of Azië: 20 m gaat eerst open naar het oosten en zuiden, waar de zon al op is.'
@@ -900,5 +905,5 @@ entries:
     alt: 'PSKreporter map on 18 December 2026 around 06:54 UTC, 20 m FT8, last 15 minutes: 16 reception reports of ON3VZ in Europe and one in Central Africa'
   reach:
   - band: 20m
-    km: 5000
-    est: true
+    km: 5376
+    est: false
