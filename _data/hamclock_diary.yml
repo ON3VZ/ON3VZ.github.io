@@ -915,6 +915,11 @@ entries:
     nl: 'De echte 40 m-kaart (40 m FT8, laatste 15 minuten, 25 W): 102 ontvangstrapporten. Heel Europa, de Canarische Eilanden, en drie stations aan de oostkust van de VS, waar het nog nacht is: het pad over de Atlantische Oceaan blijft op 40 m open tot zonsopgang hier. Geen rapporten uit Australië of Nieuw-Zeeland, terwijl daar wel monitors op 40 m luisterden.'
     short_en: '40 m FT8, 25 W: 102 reports, Europe, Canaries, US east coast'
     short_nl: '40 m FT8, 25 W: 102 rapporten, Europa, Canarische Eilanden, oostkust VS'
+  - time: 07:15
+    en: '80 m FT8 with 25 W, 25 minutes before sunrise here. PSKreporter (80 m, last 15 minutes): 37 reception reports. All over Europe (for example LB6LK in Norway, 1314 km at -10 dB), the Iberian Peninsula, and one station on the North American east coast, about 5500 km (estimated from the map). Even 80 m still crosses the Atlantic in the last minutes of darkness.'
+    nl: '80 m FT8 met 25 W, 25 minuten voor zonsopgang hier. PSKreporter (80 m, laatste 15 minuten): 37 ontvangstrapporten. Heel Europa (bijvoorbeeld LB6LK in Noorwegen, 1314 km op -10 dB), het Iberisch Schiereiland, en een station aan de oostkust van Noord-Amerika, ongeveer 5500 km (geschat van op de kaart). Zelfs 80 m gaat in de laatste minuten van het donker nog over de Atlantische Oceaan.'
+    short_en: '80 m FT8, 25 W: 37 reports, Europe and the US east coast just before sunrise'
+    short_nl: '80 m FT8, 25 W: 37 rapporten, Europa en de oostkust VS vlak voor zonsopgang'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-pskreporter-20m-0654.jpg
     alt: 'PSKreporter map on 18 December 2026 around 06:54 UTC, 20 m FT8, last 15 minutes: 16 reception reports of ON3VZ in Europe and one in Central Africa'
@@ -922,10 +927,15 @@ entries:
     alt: 'PSKreporter map on 18 December 2026 around 07:09 UTC, 20 m FT8, last 15 minutes: 24 reception reports of ON3VZ, all in Europe'
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-pskreporter-40m-0712.jpg
     alt: 'PSKreporter map on 18 December 2026 around 07:12 UTC, 40 m FT8, last 15 minutes: 102 reception reports of ON3VZ in Europe, the Canary Islands and on the US east coast'
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-pskreporter-80m-0715.jpg
+    alt: 'PSKreporter map on 18 December 2026 around 07:15 UTC, 80 m FT8, last 15 minutes: 37 reception reports of ON3VZ in Europe and one on the North American east coast'
   reach:
   - band: 20m
     km: 5376
     est: false
   - band: 40m
+    km: 5500
+    est: true
+  - band: 80m
     km: 5500
     est: true
