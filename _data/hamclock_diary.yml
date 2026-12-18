@@ -761,3 +761,144 @@ entries:
   - band: 80m
     km: 5500
     est: true
+- id: HC-006
+  date: '2026-12-18'
+  weekday_en: Friday
+  weekday_nl: vrijdag
+  date_en: 18 December 2026
+  date_nl: 18 december 2026
+  time_utc: 06:50
+  time_local: 07:50
+  log_from: '202612180550'
+  log_to: '202612181050'
+  images:
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-0650.jpg
+    alt: 'HamClock on Friday 18 December 2026 at 06:50 UTC: SSN 31, SFI 86, Kp 1.0, DRAP 0, Live Spots with 60 m 18836 km and 40 m 18664 km, VOACAP to a target in the Balkans, JF4IQ (Japan, POTA) on 40 m and a cluster with A33AA, ZL1VAH and YB1BZV'
+  sfi: 86
+  ssn: 31
+  kp: '1.0'
+  drap: 0
+  spots_mode: distance
+  spots:
+    160m: 1875
+    80m: 9735
+    60m: 18836
+    40m: 18664
+    30m: 16948
+    20m: 5332
+    17m: 0
+    15m: 0
+    12m: 0
+    10m: 0
+    6m: 0
+    2m: 439
+  voacap:
+    img: /assets/images/hamclock/diary/hc-diary-2026-12-18-0650-voacap.jpg
+    alt: 'VOACAP DE-DX on 18 December 2026 at 06:50 UTC, target in the Balkans: 40 m green all day, 30 m green by day, 20 m green from about 08 to 14 UTC, 17 m yellow late morning, 80 m green except around midday, 15 to 10 m empty. Bottom line 50W, SSB, TOA>3, SP, S=31'
+    target_en: A station in the Balkans (the green marker near Serbia), about 1500 km
+    target_nl: Een station op de Balkan (het groene merkteken bij Servië), ongeveer 1500 km
+    settings: 50W, SSB, TOA>3, SP, S=31
+    rows:
+    - band: 40 m
+      c: g
+      en: Green all day
+      nl: De hele dag groen
+    - band: 30 m
+      c: g
+      en: Green 07 to 16 UTC, yellow 17 to 18, red in the evening
+      nl: Groen 07 tot 16 UTC, geel 17 tot 18, rood 's avonds
+    - band: 20 m
+      c: g
+      en: Green from about 08 to 14 UTC, yellow at 15
+      nl: Groen van ongeveer 08 tot 14 UTC, geel om 15
+    - band: 17 m
+      c: y
+      en: Yellow 09 to 12 UTC (not for ON3)
+      nl: Geel 09 tot 12 UTC (niet voor ON3)
+    - band: 80 m
+      c: g
+      en: Green now, empty around midday, green again from about 15 UTC
+      nl: Nu groen, rond de middag leeg, vanaf ongeveer 15 UTC weer groen
+    - band: 15 - 10 m
+      c: n
+      en: Empty
+      nl: Leeg
+    read_en:
+    - A nearby target (about 1500 km), so the graph is mostly green. It shows which bands work within Europe today, not where the DX is.
+    - 'The upward bump in the morning is the sun at work: 20 m and 17 m open from about 08 to 09 UTC, while 80 m fades out by day.'
+    read_nl:
+    - Een doel dichtbij (ongeveer 1500 km), dus het rooster is grotendeels groen. Het toont welke banden vandaag binnen Europa werken, niet waar de DX zit.
+    - 'De bult omhoog in de ochtend is het werk van de zon: 20 m en 17 m gaan open rond 08 tot 09 UTC, terwijl 80 m overdag wegzakt.'
+    do_en: For DX, click a far target on the map first (for example New Zealand), set VOACAP to 25 W and FT8, and read again.
+    do_nl: Voor DX klik je eerst een ver doel aan op de kaart (bijvoorbeeld Nieuw-Zeeland), zet VOACAP op 25 W en FT8, en lees opnieuw.
+    short_en: 'target in the Balkans, about 1500 km: mostly green, so useful for Europe, not for DX. 20 m opens from about 08 UTC.'
+    short_nl: 'doel op de Balkan, ongeveer 1500 km: grotendeels groen, dus nuttig voor Europa, niet voor DX. 20 m gaat open vanaf ongeveer 08 UTC.'
+  cluster_en: 'On 20 m FT8: A33AA (Tonga) and ZL1VAH (New Zealand) 19 minutes ago, EA5JMO and TA3SCT. YB1BZV (Indonesia) on 15 m FT8. 40 m busy with Europe. On The Air: JF4IQ, a Japanese POTA park on 7.159 MHz SSB'
+  cluster_nl: 'Op 20 m FT8: A33AA (Tonga) en ZL1VAH (Nieuw-Zeeland) 19 minuten geleden, EA5JMO en TA3SCT. YB1BZV (Indonesië) op 15 m FT8. 40 m druk met Europa. On The Air: JF4IQ, een Japans POTA-park op 7.159 MHz SSB'
+  map_en: Europe on the grey line just before sunrise, the sun over the Indian Ocean. Lines to New Zealand, Japan, Indonesia, the Central African Republic (TL8) and Brazil
+  map_nl: Europa op de greyline vlak voor zonsopgang, de zon boven de Indische Oceaan. Lijnen naar Nieuw-Zeeland, Japan, Indonesië, de Centraal-Afrikaanse Republiek (TL8) en Brazilië
+  meaning_en:
+  - 'SFI 86: the lowest solar flux of this diary so far (119, 111, 105, 98, 93, now 86). SSN 31. The high bands will stay quiet today.'
+  - 'Kp 1.0 and DRAP 0: an almost perfectly quiet magnetic field and no absorption.'
+  - 60 m (18 836 km), 40 m (18 664 km) and 30 m (16 948 km) reach the other side of the world. New Zealand lies almost exactly opposite Belgium on the globe (the antipode).
+  - '80 m still reaches 9735 km: the last hour of the night.'
+  - '20 m only 5332 km: just opening, towards the east and south where the sun is already up.'
+  - '15 m and higher at 0: closed at this hour.'
+  meaning_nl:
+  - 'SFI 86: de laagste zonneflux tot nu toe in dit dagboek (119, 111, 105, 98, 93, nu 86). SSN 31. De hoge banden blijven vandaag stil.'
+  - 'Kp 1.0 en DRAP 0: een bijna perfect rustig magneetveld en geen absorptie.'
+  - 60 m (18 836 km), 40 m (18 664 km) en 30 m (16 948 km) halen de andere kant van de wereld. Nieuw-Zeeland ligt bijna exact tegenover België op de aardbol (de antipode).
+  - '80 m haalt nog 9735 km: het laatste uur van de nacht.'
+  - '20 m maar 5332 km: net aan het opengaan, richting oost en zuid waar de zon al op is.'
+  - '15 m en hoger op 0: dicht op dit uur.'
+  todo_en:
+  - 'Now, before sunrise here (about 07:40 UTC): 40 m FT8 on 7.074 MHz for New Zealand, Australia and Japan.'
+  - 30 m FT8 on 10.136 MHz as a second long-path band (allowed for ON3).
+  - '20 m FT8 on 14.074 MHz: ZL1VAH and A33AA were spotted 19 minutes ago. Watch Band Activity for ZL and A3.'
+  - 'JF4IQ (Japan, POTA) on 7.159 MHz SSB: worth a listen, but hard in SSB with 25 W.'
+  todo_nl:
+  - 'Nu, voor zonsopgang hier (ongeveer 07:40 UTC): 40 m FT8 op 7.074 MHz voor Nieuw-Zeeland, Australië en Japan.'
+  - 30 m FT8 op 10.136 MHz als tweede band voor lange paden (toegelaten voor ON3).
+  - '20 m FT8 op 14.074 MHz: ZL1VAH en A33AA werden 19 minuten geleden gespot. Let in Band Activity op ZL en A3.'
+  - 'JF4IQ (Japan, POTA) op 7.159 MHz SSB: het beluisteren waard, maar moeilijk in SSB met 25 W.'
+  expect_en:
+  - Within an hour after sunrise the long paths on 40 m and 30 m close.
+  - '20 m opens through the morning: Africa and Asia first, North America from about 12 to 14 UTC.'
+  - With SFI 86, 15 m opens at most briefly around midday towards the south. 10 m probably stays closed.
+  expect_nl:
+  - Binnen een uur na zonsopgang sluiten de lange paden op 40 m en 30 m.
+  - '20 m gaat in de loop van de ochtend open: eerst Afrika en Azië, Noord-Amerika vanaf ongeveer 12 tot 14 UTC.'
+  - Met SFI 86 gaat 15 m hooguit kort open rond de middag richting zuid. 10 m blijft waarschijnlijk dicht.
+  lesson_en: At your own grey line the low bands reach the other side of the world. And the lowest flux of the diary still gives a good DX morning, because the magnetic field is perfectly quiet.
+  lesson_nl: Op je eigen greyline halen de lage banden de andere kant van de wereld. En de laagste flux van het dagboek geeft toch een goede DX-ochtend, omdat het magneetveld perfect rustig is.
+  conclusion_en: 'Lowest flux so far (86) but a perfectly quiet field. Grey line morning: 40, 60 and 30 m reach New Zealand, 20 m is just opening towards Africa, 15 m and up closed.'
+  conclusion_nl: 'Laagste flux tot nu toe (86) maar een perfect rustig magneetveld. Greyline-ochtend: 40, 60 en 30 m halen Nieuw-Zeeland, 20 m gaat net open richting Afrika, 15 m en hoger dicht.'
+  do_short_en:
+  - '40 m FT8 7.074 now: ZL, VK, Japan'
+  - 30 m FT8 10.136 as second long-path band
+  - '20 m FT8 14.074: ZL1VAH, A33AA (Tonga)'
+  do_short_nl:
+  - 'Nu 40 m FT8 7.074: ZL, VK, Japan'
+  - 30 m FT8 10.136 als tweede band voor lange paden
+  - '20 m FT8 14.074: ZL1VAH, A33AA (Tonga)'
+  expect_short_en:
+  - Long paths on 40 and 30 m close within an hour after sunrise
+  - '20 m: Africa and Asia first, North America from 12 to 14 UTC'
+  - 15 m at most briefly around midday
+  expect_short_nl:
+  - Lange paden op 40 en 30 m sluiten binnen een uur na zonsopgang
+  - '20 m: eerst Afrika en Azië, Noord-Amerika vanaf 12 tot 14 UTC'
+  - 15 m hooguit kort rond de middag
+  followup:
+  - time: 06:54
+    en: '20 m FT8 with 25 W. PSKreporter (20 m, last 15 minutes): 16 reception reports. Scandinavia, Central and Southern Europe, and one station in Central Africa, around Cameroon and the Central African Republic, about 5000 km (estimated from the map). That matches the TL8 (Central African Republic) line on the HamClock map. No reports from North America or Asia: 20 m opens first towards the east and south, where the sun is already up.'
+    nl: '20 m FT8 met 25 W. PSKreporter (20 m, laatste 15 minuten): 16 ontvangstrapporten. Scandinavië, Centraal- en Zuid-Europa, en een station in Centraal-Afrika, rond Kameroen en de Centraal-Afrikaanse Republiek, ongeveer 5000 km (geschat van op de kaart). Dat past bij de TL8-lijn (Centraal-Afrikaanse Republiek) op de HamClock-kaart. Geen rapporten uit Noord-Amerika of Azië: 20 m gaat eerst open naar het oosten en zuiden, waar de zon al op is.'
+    short_en: '20 m FT8, 25 W: 16 reports, Europe and Central Africa, about 5000 km'
+    short_nl: '20 m FT8, 25 W: 16 rapporten, Europa en Centraal-Afrika, ongeveer 5000 km'
+  followup_imgs:
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-pskreporter-20m-0654.jpg
+    alt: 'PSKreporter map on 18 December 2026 around 06:54 UTC, 20 m FT8, last 15 minutes: 16 reception reports of ON3VZ in Europe and one in Central Africa'
+  reach:
+  - band: 20m
+    km: 5000
+    est: true
