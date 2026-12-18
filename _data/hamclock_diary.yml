@@ -900,9 +900,16 @@ entries:
     nl: '20 m FT8 met 25 W. PSKreporter (20 m, laatste 15 minuten): 16 ontvangstrapporten. Scandinavië, Centraal- en Zuid-Europa, en een station in Centraal-Afrika, rond Kameroen en de Centraal-Afrikaanse Republiek, ongeveer 5000 km (geschat van op de kaart). Dat past bij de TL8-lijn (Centraal-Afrikaanse Republiek) op de HamClock-kaart. Geen rapporten uit Noord-Amerika of Azië: 20 m gaat eerst open naar het oosten en zuiden, waar de zon al op is.'
     short_en: '20 m FT8, 25 W: 16 reports, Europe and Central Africa, about 5000 km'
     short_nl: '20 m FT8, 25 W: 16 rapporten, Europa en Centraal-Afrika, ongeveer 5000 km'
+  - time: 07:09
+    en: 'PSKreporter again, 15 minutes later (yellow markers, so 20 m, although the band selector already showed 40 m): 24 reception reports, but now only in Europe, from Scandinavia to the Balkans and Turkey. The last report is 3 minutes old. The Central African path of 06:55 is no longer in the list: a short opening, and I used it at the right moment.'
+    nl: 'Opnieuw PSKreporter, 15 minuten later (gele merktekens, dus 20 m, ook al toonde de bandkeuze al 40 m): 24 ontvangstrapporten, maar nu alleen in Europa, van Scandinavië tot de Balkan en Turkije. Het laatste rapport is 3 minuten oud. Het pad naar Centraal-Afrika van 06:55 staat niet meer in de lijst: een korte opening, en ik heb ze op het juiste moment gebruikt.'
+    short_en: '20 m: 24 reports, only Europe now, the Africa opening has passed'
+    short_nl: '20 m: 24 rapporten, nu alleen Europa, de opening naar Afrika is voorbij'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-pskreporter-20m-0654.jpg
     alt: 'PSKreporter map on 18 December 2026 around 06:54 UTC, 20 m FT8, last 15 minutes: 16 reception reports of ON3VZ in Europe and one in Central Africa'
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-pskreporter-20m-0709.jpg
+    alt: 'PSKreporter map on 18 December 2026 around 07:09 UTC, 20 m FT8, last 15 minutes: 24 reception reports of ON3VZ, all in Europe'
   reach:
   - band: 20m
     km: 5376
