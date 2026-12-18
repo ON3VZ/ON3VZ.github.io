@@ -906,16 +906,26 @@ entries:
     short_en: '40 m FT8, 25 W: Swiss special event station, 671 km, +06 / -09'
     short_nl: '40 m FT8, 25 W: Zwitsers gelegenheidsstation, 671 km, +06 / -09'
   - time: 07:09
-    en: 'PSKreporter again, 15 minutes later (yellow markers, so 20 m, although the band selector already showed 40 m): 24 reception reports, but now only in Europe, from Scandinavia to the Balkans and Turkey. The last report is 3 minutes old. The Central African path of 06:55 is no longer in the list: a short opening, and I used it at the right moment.'
-    nl: 'Opnieuw PSKreporter, 15 minuten later (gele merktekens, dus 20 m, ook al toonde de bandkeuze al 40 m): 24 ontvangstrapporten, maar nu alleen in Europa, van Scandinavië tot de Balkan en Turkije. Het laatste rapport is 3 minuten oud. Het pad naar Centraal-Afrika van 06:55 staat niet meer in de lijst: een korte opening, en ik heb ze op het juiste moment gebruikt.'
+    en: 'PSKreporter, 15 minutes after the first map (yellow markers, so still 20 m: the band selector already said 40 m but had not been confirmed with Go): 24 reception reports, now only in Europe, from Scandinavia to the Balkans and Turkey. The Central African path of 06:55 is no longer in the list: a short opening, used at the right moment.'
+    nl: 'PSKreporter, 15 minuten na de eerste kaart (gele merktekens, dus nog 20 m: de bandkeuze stond al op 40 m, maar was nog niet bevestigd met Go): 24 ontvangstrapporten, nu alleen in Europa, van Scandinavië tot de Balkan en Turkije. Het pad naar Centraal-Afrika van 06:55 staat niet meer in de lijst: een korte opening, op het juiste moment gebruikt.'
     short_en: '20 m: 24 reports, only Europe now, the Africa opening has passed'
     short_nl: '20 m: 24 rapporten, nu alleen Europa, de opening naar Afrika is voorbij'
+  - time: 07:12
+    en: 'The real 40 m map (40 m FT8, last 15 minutes, 25 W): 102 reception reports. All over Europe, the Canary Islands, and three stations on the US east coast, where it is still night: the Atlantic path on 40 m stays open until sunrise here. No reports from Australia or New Zealand, although monitors there were listening on 40 m.'
+    nl: 'De echte 40 m-kaart (40 m FT8, laatste 15 minuten, 25 W): 102 ontvangstrapporten. Heel Europa, de Canarische Eilanden, en drie stations aan de oostkust van de VS, waar het nog nacht is: het pad over de Atlantische Oceaan blijft op 40 m open tot zonsopgang hier. Geen rapporten uit Australië of Nieuw-Zeeland, terwijl daar wel monitors op 40 m luisterden.'
+    short_en: '40 m FT8, 25 W: 102 reports, Europe, Canaries, US east coast'
+    short_nl: '40 m FT8, 25 W: 102 rapporten, Europa, Canarische Eilanden, oostkust VS'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-pskreporter-20m-0654.jpg
     alt: 'PSKreporter map on 18 December 2026 around 06:54 UTC, 20 m FT8, last 15 minutes: 16 reception reports of ON3VZ in Europe and one in Central Africa'
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-pskreporter-20m-0709.jpg
     alt: 'PSKreporter map on 18 December 2026 around 07:09 UTC, 20 m FT8, last 15 minutes: 24 reception reports of ON3VZ, all in Europe'
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-18-pskreporter-40m-0712.jpg
+    alt: 'PSKreporter map on 18 December 2026 around 07:12 UTC, 40 m FT8, last 15 minutes: 102 reception reports of ON3VZ in Europe, the Canary Islands and on the US east coast'
   reach:
   - band: 20m
     km: 5376
     est: false
+  - band: 40m
+    km: 5500
+    est: true
