@@ -995,3 +995,105 @@ entries:
       band: 80 m
       en: Long paths, as on 15 December (China)
       nl: Lange paden, zoals op 15 december (China)
+- id: HC-007
+  date: '2026-12-19'
+  weekday_en: Saturday
+  weekday_nl: zaterdag
+  date_en: 19 December 2026
+  date_nl: 19 december 2026
+  time_utc: '11:39'
+  time_local: '12:39'
+  log_from: '202612191039'
+  log_to: '202612191539'
+  images:
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-19-1139.jpg
+    alt: 'HamClock on Saturday 19 December 2026 at 11:39 UTC: SSN 55, SFI 86, Kp 1.0, DRAP 0, Live Spots with 20 m 18795 km and 15 m 18627 km, HF Bands with 17-15 Poor, a cluster full of 15 m FT8 and a map with lines to Australia, New Zealand and the Philippines'
+  sfi: 86
+  ssn: 55
+  kp: '1.0'
+  drap: 0
+  spots_mode: distance
+  spots:
+    160m: 0
+    80m: 784
+    60m: 0
+    40m: 1882
+    30m: 1069
+    20m: 18795
+    17m: 17025
+    15m: 18627
+    12m: 7936
+    10m: 100
+    6m: 0
+    2m: 412
+  hfbands_en: 'Day: 80-40 Fair, 30-20 Fair, 17-15 Poor, 12-10 Poor. Night: 80-40 Good, 30-20 Fair, 17-15 Poor, 12-10 Poor. Noise S0-S1'
+  hfbands_nl: 'Dag: 80-40 Fair, 30-20 Fair, 17-15 Poor, 12-10 Poor. Nacht: 80-40 Good, 30-20 Fair, 17-15 Poor, 12-10 Poor. Ruis S0-S1'
+  cluster_en: 'Mostly 15 m FT8 on 21.074 MHz, a few 20 m SSB spots (14.248 to 14.313 MHz) and some 40 m SSB around 7.140 to 7.192 MHz. A single 10 m spot on 28.440 MHz.'
+  cluster_nl: 'Vooral 15 m FT8 op 21.074 MHz, enkele 20 m SSB-spots (14.248 tot 14.313 MHz) en wat 40 m SSB rond 7.140 tot 7.192 MHz. Een enkele 10 m-spot op 28.440 MHz.'
+  map_en: Midday in Europe, the sun over southern Africa. Green 15 m and yellow 20 m lines over Asia to the Philippines, Australia and New Zealand, plus lines to Russia and the Caucasus
+  map_nl: Middag in Europa, de zon boven zuidelijk Afrika. Groene 15 m- en gele 20 m-lijnen over Azië naar de Filipijnen, Australië en Nieuw-Zeeland, plus lijnen naar Rusland en de Kaukasus
+  meaning_en:
+  - 'SFI 86 and SSN 55: modest. The high bands can open, but not widely. SSN is clearly up from the 27 to 31 of the last days.'
+  - 'Kp 1.0 and DRAP 0: a perfectly quiet magnetic field and no absorption. Weak signals get through.'
+  - '20 m (18 795 km) and 15 m (18 627 km) reach Australia and New Zealand: the classic midday path from Europe to the Pacific in winter.'
+  - '10 m only 100 km: closed. 17 m and 12 m are open, but not for an ON3 licence.'
+  - '40 m 1882 km and 80 m 784 km: in daylight the low bands only work within Europe.'
+  - 'The HF Bands table calls 15 m Poor, while the spots show it wide open. The table is a model, the spots are what really happens.'
+  meaning_nl:
+  - 'SFI 86 en SSN 55: matig. De hoge banden kunnen opengaan, maar niet ruim. De SSN ligt duidelijk hoger dan de 27 tot 31 van de voorbije dagen.'
+  - 'Kp 1.0 en DRAP 0: een perfect rustig magneetveld en geen absorptie. Zwakke signalen komen door.'
+  - '20 m (18 795 km) en 15 m (18 627 km) halen Australië en Nieuw-Zeeland: het klassieke middagpad van Europa naar de Stille Oceaan in de winter.'
+  - '10 m maar 100 km: dicht. 17 m en 12 m zijn open, maar niet voor een ON3-vergunning.'
+  - '40 m 1882 km en 80 m 784 km: overdag werken de lage banden alleen binnen Europa.'
+  - 'De HF Bands-tabel noemt 15 m Poor, terwijl de spots hem wijd open tonen. De tabel is een model, de spots zijn wat er echt gebeurt.'
+  todo_en:
+  - '15 m FT8 on 21.074 MHz now: the window to the Pacific is short. Call stations that come in at -15 dB or better.'
+  - 'If 15 m stays quiet: 20 m FT8 on 14.074 MHz towards Asia and Oceania.'
+  - Leave 10 m alone today.
+  todo_nl:
+  - 'Nu 15 m FT8 op 21.074 MHz: het venster naar de Stille Oceaan is kort. Roep stations aan die op -15 dB of beter binnenkomen.'
+  - 'Blijft 15 m stil: 20 m FT8 op 14.074 MHz richting Azië en Oceanië.'
+  - Laat 10 m vandaag liggen.
+  expect_en:
+  - 15 m fades towards sunset here (about 15:40 UTC).
+  - 20 m holds a bit longer, towards the Americas the longest.
+  - In the evening the action moves back to 40 m and 80 m.
+  expect_nl:
+  - 15 m zakt weg tegen zonsondergang hier (rond 15:40 UTC).
+  - 20 m houdt het wat langer vol, richting de Amerika's het langst.
+  - '''s Avonds schuift de actie terug naar 40 m en 80 m.'
+  lesson_en: 'Trust the spots more than the band table. HamQSL said 15 m Poor, the Live Spots said open, and two QSOs in ten minutes proved the spots right.'
+  lesson_nl: 'Vertrouw de spots meer dan de bandtabel. HamQSL zei 15 m Poor, de Live Spots zeiden open, en twee QSO''s in tien minuten gaven de spots gelijk.'
+  conclusion_en: 'Modest flux (86) but a perfectly quiet field. 15 m was wide open at midday: with 25 W FT8 a QSO with Argentina (11 900 km) and one with Oman (5500 km), in two totally different directions.'
+  conclusion_nl: 'Matige flux (86) maar een perfect rustig magneetveld. 15 m stond rond de middag wijd open: met 25 W FT8 een QSO met Argentinië (11 900 km) en een met Oman (5500 km), in twee totaal verschillende richtingen.'
+  do_short_en:
+  - 15 m FT8 21.074 now, short window
+  - 'Otherwise 20 m FT8 14.074: Asia, Oceania'
+  - Skip 10 m today
+  do_short_nl:
+  - 15 m FT8 21.074 nu, kort venster
+  - 'Anders 20 m FT8 14.074: Azië, Oceanië'
+  - 10 m vandaag overslaan
+  expect_short_en:
+  - 15 m fades towards 15:40 UTC
+  - 20 m holds a bit longer
+  - Evening back to 40 m and 80 m
+  expect_short_nl:
+  - 15 m zakt weg tegen 15:40 UTC
+  - 20 m houdt het wat langer vol
+  - '''s Avonds terug naar 40 m en 80 m'
+  followup:
+  - time: '11:38'
+    en: '15 m FT8 with 25 W: a QSO with Argentina, grid FF81 (south of Buenos Aires province), about 11 900 km. I gave -12 and received -13, well above the FT8 limit of about -20 dB, so there was margin left. This path did not follow the lines to Australia on the map but went south over the Atlantic, a full daylight path, typical for 15 m around midday.'
+    nl: '15 m FT8 met 25 W: een QSO met Argentinië, grid FF81 (het zuiden van de provincie Buenos Aires), ongeveer 11 900 km. Ik gaf -12 en kreeg -13, ruim boven de FT8-grens van ongeveer -20 dB, dus er was nog marge. Dit pad volgde niet de lijnen naar Australië op de kaart, maar ging zuidwaarts over de Atlantische Oceaan, een volledig daglichtpad, typisch voor 15 m rond de middag.'
+    short_en: '15 m FT8, 25 W: Argentina, 11 900 km, -12 / -13'
+    short_nl: '15 m FT8, 25 W: Argentinië, 11 900 km, -12 / -13'
+  - time: '11:45'
+    en: '15 m FT8 with 25 W: a QSO with Oman, grid LL93 (around Muscat), about 5500 km. I gave -07 and received -14: I heard him stronger than he heard me, which is normal when the other side runs more power or a better antenna. Within ten minutes two totally different directions on 15 m, south to Argentina and east to Oman: the band was open wide, not only towards one region. That fits Kp 1 and DRAP 0.'
+    nl: '15 m FT8 met 25 W: een QSO met Oman, grid LL93 (rond Muscat), ongeveer 5500 km. Ik gaf -07 en kreeg -14: ik hoorde hem sterker dan hij mij, wat normaal is als de andere kant meer vermogen of een betere antenne heeft. Binnen tien minuten twee totaal verschillende richtingen op 15 m, zuid naar Argentinië en oost naar Oman: de band stond breed open, niet alleen naar één streek. Dat past bij Kp 1 en DRAP 0.'
+    short_en: '15 m FT8, 25 W: Oman, 5500 km, -07 / -14'
+    short_nl: '15 m FT8, 25 W: Oman, 5500 km, -07 / -14'
+  reach:
+  - band: 15m
+    km: 11900
+    est: false
