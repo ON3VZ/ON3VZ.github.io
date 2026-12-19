@@ -8,8 +8,9 @@ tags: ['DMR', 'FM', 'Radioddity', 'GD-88', 'Codeplug', 'CPEditor', 'BrandMeister
 excerpt: "My third DMR handheld, the Radioddity GD-88, with GPS and APRS. Part 1 is the setup: what the radio can do, the cable lesson, CPEditor, the RX group trap, and how my HD1 and DM-1801 Pro layout became a 423 channel codeplug in 16 zones, built from a script and loaded as one JSON file."
 topics: ['VHF/UHF & Digital Voice', 'Station & Equipment']
 description: "Radioddity GD-88 for FM, DMR and APRS in Belgium: CPEditor, programming cable, the RX group trap, a 423 channel codeplug in 16 zones, QSY zone, hotspot zone and BrandMeister APRS."
-keywords: "Radioddity GD-88, CPEditor, DMR, codeplug, RX group, APRS, BrandMeister, 206999, hotspot, QSY, Belgium, ON3, beginners"
+keywords: "Radioddity GD-88, caller ID, Ham Contacts, CPEditor, DMR, codeplug, RX group, APRS, BrandMeister, 206999, hotspot, QSY, Belgium, ON3, beginners"
 ---
+<!-- GD-88 2026-12-20: Ham Contacts chapter, narrow RX groups and key text added later (revert that commit to undo). -->
 <!-- GD-88 2026-12-19: new posts (part 1 and 2). Revert by deleting both post files, assets/images/gd88/ and the GD-88 series entry in _data/manuals.yml -->
 <style>
 /* GD-88 post styles (copied from the HD1 post), scoped to .dm-article; follows the fresh light/dark tokens */
@@ -81,6 +82,7 @@ Two limits as always. My ON3 (class C) licence is **only valid in Belgium**, so 
 12. [Radio settings and keys](#gd-12)
 13. [APRS: the set up](#gd-13)
 14. [Writing to the radio and first checks](#gd-14)
+15. [Callsigns on the screen: Ham Contacts](#gd-15)
 </div>
 
 <h2 id="gd-1">1. The radio in one table</h2>
@@ -186,16 +188,22 @@ The factory file also contains the defaults and calibration data of your unit. I
 On the GD-88, a digital channel has an **RX group**: the list of talkgroups you hear on that channel. If the talkgroup of the channel is **not in the RX group**, and Promiscuous mode is off, you hear **nothing**. The radio looks fine, the repeater is fine, and it is silent.
 </div>
 
-Newer firmware (from 23 May 2024) lets you hear the talkgroup that is assigned to the channel even without an RX group. I do not rely on that: in my codeplug **the own talkgroup of every channel is always in its RX group**, and my script checks this for all 423 channels before it writes anything.
+Newer firmware (from 23 May 2024) lets you hear the talkgroup that is assigned to the channel even without an RX group. I do not rely on that: in my codeplug **every digital channel has an RX group of its own, named like its talkgroup**, and that group holds **only that talkgroup plus 206112 (SOS)**. I checked this for all 230 DMR channels before I wrote the file.
+
+<div class="dm-box dm-why" markdown="1">
+<p class="dm-box-label">Why one talkgroup per RX group</p>
+During a call the screen shows the **caller** and the **name of the RX group**, but not the talkgroup of the call. With one wide RX group on my hotspot I could hear a call on 206 while the channel was set to 2061. My PTT would then have gone to 2061, where the other station does not hear me. With a narrow group I only hear what I can answer, and because the group is named like its talkgroup I see on the screen where the call is. SOS is in every group on purpose: if it ever comes, I want to hear it.
+</div>
 
 | RX group | Contents | Used on |
 |---|---|---|
-| RX VL | 206, 2061, 206112 | 206 and 2061 channels of Flemish repeaters |
-| RX WAL | 206, 2062, 206112 | Walloon repeaters |
-| RX OK | 206, 2063, 206112 | ON0DV (East Cantons) |
-| RX QSY | 2064 to 2069, 20620, 9, 206112 | all QSY channels |
-| RX HS | all Belgian groups, QSY groups, 9, international groups, 206112 | the hotspot |
-| RX Simpl | 99 | DMR simplex |
+| 206 BE | 206, 206112 | the 206 channels |
+| 2061 VL | 2061, 206112 | the 2061 channels and HS 2061 |
+| 2064 QSY | 2064, 206112 | the QSY channels of 2064, and so on for 2065 to 2069 and 20620 |
+| 9 Lokaal | 9, 206112 | local talkgroup, and the two Parrot channels |
+| 99 Simplex | 99, 206112 | DMR simplex |
+
+That is **25 RX groups**, one per talkgroup, including the international ones on the hotspot (204, 208, 235, 262, 270, 901 to 903, 91, 92, 922 and 923). Do you want to hear another group on the hotspot? Turn to the channel of that group.
 
 <h2 id="gd-8">8. How I designed the codeplug</h2>
 
@@ -208,7 +216,7 @@ A home zone, zones for places I visit, zones per province, one zone with every B
 
 - **FM repeaters and simplex:** my club frequency WLD 144.675, the calling channels 145.500 and 433.500, and the Belgian FM repeaters with their tone.
 - **25 DMR repeaters** from BrandMeister, each with **three channels**: `206` on timeslot 1, the regional group (`2061`, `2062` or `2063`) on the slot where the repeater carries it, and a `QSY` channel (2064) on timeslot 2.
-- **28 contacts** (talkgroups and the two Parrot echo test IDs), **6 RX groups** and **7 scan lists**.
+- **28 contacts** (talkgroups and the two Parrot echo test IDs), **25 RX groups** (one per talkgroup) and **7 scan lists**.
 
 <div class="dm-box dm-why" markdown="1">
 <p class="dm-box-label">Why a channel for 2061 on a repeater without a static 2061</p>
@@ -245,7 +253,7 @@ My 16 zones (the maximum of the GD-88):
 In Belgium you call on **206** (timeslot 1), and after contact you move to a **QSY talkgroup on timeslot 2**, so 206 is free again. The groups are **2064 to 2069** plus **20620**, the chat talkgroup. They are on demand: a repeater carries them only after someone presses PTT on that group.
 </div>
 
-My zone **QSY QTH** has all of them on four repeaters near me: **AN, SNW, KB and TLS**. That is 4 repeaters times 7 talkgroups, 28 channels, all on timeslot 2 with RX group RX QSY. A short press on PTT is enough to wake up a QSY group on that repeater.
+My zone **QSY QTH** has all of them on four repeaters near me: **AN, SNW, KB and TLS**. That is 4 repeaters times 7 talkgroups, 28 channels, all on timeslot 2, each with the RX group of its own talkgroup. A short press on PTT is enough to wake up a QSY group on that repeater.
 
 The **Hotspot** zone is my own playground: one channel per talkgroup on 438.100 MHz, timeslot 2, colour code 1, low power, DMR Mode **Simplex**. It holds all Belgian groups, the QSY groups, **9** (local), the international groups **91** (world), **92** (Europe), **204** (NL), **208** (FR), **235** (UK), **262** (DE), **270** (LU), the English-speaking and Dutch-speaking overflow groups **901, 902, 903, 922** and **923**, plus the two Parrots (`HS Par BE` and `HS Par BM`).
 
@@ -371,6 +379,35 @@ In the factory file of my radio, the analog APRS frequency was **480.00000 MHz**
 4. On the radio, check the zone and channel names on the screen (see the photo at the top). The zone number in the little house icon is the zone: 1 is QTH Antw, 3 is Hotspot.
 5. Test: first the **Parrot** on the hotspot (Part 2, chapter 6), then an FM repeater, then a DMR repeater.
 </div>
+
+<h2 id="gd-15">15. Callsigns on the screen: Ham Contacts</h2>
+
+<div class="dm-box dm-why" markdown="1">
+<p class="dm-box-label">Why you need this</p>
+A DMR call only carries a **DMR ID**, a number such as `02064009`. The radio shows a callsign only when that ID is in its own list. Without a list you see numbers all day, and a number tells you nothing. CPEditor has a separate function for this: **Ham Contacts**, a list of DMR IDs with callsign (and optionally name, city and country) taken from RadioID.net.
+</div>
+
+<div class="dm-box dm-steps" markdown="1">
+<p class="dm-box-label">Step plan</p>
+
+1. **Backup first.** Radio on, cable fully pushed in. **Tools, Read From Radio**, then **File, Save As** to a new file.
+2. Open **Tools, Write HAM Contacts**. The window **Ham Contacts** opens, still empty.
+3. Click **Get Latest DMRID Database**. CPEditor downloads the list from RadioID.net. For the whole world that is more than **320,000 contacts**.
+4. Make the list smaller. I kept **Belgium, the Netherlands, Germany and France**: **27,727 contacts**. That is plenty for what I hear, and it writes faster.
+5. Click **Write Ham Contacts To Radio**. A small window asks for the type:
+   - **16 bytes**: DMR ID and callsign.
+   - **128 bytes**: DMR ID, callsign, name, city, state and country.
+6. Wait until the bar is full and **do not touch the cable**. Then switch the radio off and on again.
+</div>
+
+| Type | Whole world (320,208) | My list (27,727) |
+|---|---|---|
+| 16 bytes | about 8 min 20 s | about 43 s |
+| 128 bytes | about 1 h 6 min | about 5 min 46 s |
+
+I chose **128 bytes** for my short list. For a bigger list, 16 bytes is the sensible choice.
+
+**It does not touch your codeplug.** The Ham Contacts are written separately. To be sure, I read the radio back afterwards and compared the file with the one from before: the only difference was one setting that I had changed myself on purpose. After this, a call should show the **callsign** where you saw a number before. Update the list now and then: new amateurs get a new DMR ID.
 
 In Part 2 I use the radio: keys, dual display, repeaters, QSY, hotspot and APRS in real situations.
 

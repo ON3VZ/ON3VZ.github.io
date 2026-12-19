@@ -10,6 +10,7 @@ topics: ['VHF/UHF & Digital Voice', 'Station & Equipment']
 description: "Daily use of the Radioddity GD-88 in Belgium: keys, dual display, zones, FM and DMR repeater calls, QSY talkgroups 2064 to 2069, hotspot Parrot test, APRS and a comparison with HD1 and DM-1801 Pro."
 keywords: "Radioddity GD-88, DMR, QSY, hotspot, Parrot, APRS, BrandMeister, zones, monitor, promiscuous, Belgium, beginners"
 ---
+<!-- GD-88 2026-12-20: Ham Contacts chapter, narrow RX groups and key text added later (revert that commit to undo). -->
 <!-- GD-88 2026-12-19: new posts (part 1 and 2). Revert by deleting both post files, assets/images/gd88/ and the GD-88 series entry in _data/manuals.yml -->
 <style>
 /* GD-88 post styles (copied from the HD1 post), scoped to .dm-article; follows the fresh light/dark tokens */
@@ -82,15 +83,24 @@ My four programmable keys (long press = 2 seconds):
 | P3 (orange, top) | High / low power | 1750 Hz tone burst |
 | P4 | GPS on / off | Talk around |
 
-**The screen** (see the photo): each line shows the **zone number** in the little house icon, the **channel number**, the channel **name**, the zone name and the mode (digital or `FM`). In my codeplug zone 1 is QTH Antw, zone 2 Simplex and zone 3 Hotspot. A red **PTT** mark shows which line you transmit on.
+**The screen** (see the photo): each line shows the **zone number** in the little house icon, the **channel number**, the channel **name**, the zone name and the mode (digital or `FM`). In my codeplug zone 1 is QTH Antw, zone 2 Simplex and zone 3 Hotspot. A red **PTT** mark shows which line you transmit on, and the word **CTRL** shows which line you control.
+
+**Two keys under the screen decide this:**
+
+| Key | Short press | Long press |
+|---|---|---|
+| **A/B** (right softkey, below the screen) | Choose the line you **control** (CTRL) | Channel settings (ChnAttr), leave with Back |
+| **Red L-shaped key** (right, below A/B) | Choose the line you **transmit** on (PTT) | Switch between channel mode and VFO mode |
+
+CPEditor has no function for these two, so they cannot go on P1 to P4.
 
 <h2 id="gp-2">2. Two lines, zones and channels</h2>
 
 <div class="dm-box dm-mean" markdown="1">
 <p class="dm-box-label">What it means</p>
-The GD-88 has **two lines (A and B)**, each with its own zone and channel, and it has **two real receivers**, so both lines can really receive at the same time. That is different from my HD1, which has to switch quickly between its two bands. Look which line carries the red PTT mark before you press PTT: you transmit on that line.
+The GD-88 has **two lines (A and B)**, each with its own zone and channel, and it has **two real receivers**, so both lines can really receive at the same time. That is different from my HD1, which has to switch quickly between its two bands. **A/B** moves the control (CTRL), the **red key** moves the transmit line (PTT). They are two separate keys, so CTRL can be on one line and PTT on the other. Look which line carries the red PTT mark before you press PTT: you transmit on that line. The long press on the red key is easy to hit by accident. If the display looks strange afterwards, long press it again.
 
-Prefer to listen on one line only? Go to **Menu, Local Set, Display Mode, Single Mode**. **Dual Mode** brings the second line back. Switching between A and B only works in dual display.
+Prefer to listen on one line only? Go to **Menu, Local Set, Display Mode, Single Mode**. **Dual Mode** brings the second line back.
 </div>
 
 <div class="dm-box dm-steps" markdown="1">
@@ -132,6 +142,8 @@ A DMR repeater has two timeslots. Each of my channels fixes the repeater, the sl
 3. Not sure which repeater you reach? Use the zone **Onderweg**: every Belgian DMR repeater on 206. Turn the knob and watch which one you hear.
 </div>
 
+During a call the screen shows the **caller**: the DMR ID, or the callsign once you loaded Ham Contacts (Part 1, chapter 15). Under it you see the name of the RX group, which in my codeplug is the name of the talkgroup.
+
 <div class="dm-box dm-warn" markdown="1">
 <p class="dm-box-label">Watch out: hear nothing on a regional channel?</p>
 The 2061 channel works as a calling channel on repeaters without a static 2061. Press PTT **briefly**: that opens the talkgroup on that repeater for a while. Then listen again. On ON0AN, ON0SNW, ON0TLS and ON0VTI the 2061 channel is on timeslot 2, because that is where those repeaters carry it.
@@ -158,6 +170,11 @@ On the Wednesday round on 2067 I use **SNW 2067** or the same group on the hotsp
 2. Select the zone **Hotspot** and the channel **HS Par BE** (Parrot 206997, Belgian). The other Parrot, `HS Par BM`, is 9990.
 3. Press PTT, say "ON3VZ test", release. After a few seconds the Parrot plays your voice back.
 4. Works? Your DMR ID, colour code and slot are right. Go to **HS 206** to listen to Belgium.
+</div>
+
+<div class="dm-box dm-mean" markdown="1">
+<p class="dm-box-label">What it means: one talkgroup per channel</p>
+A hotspot channel hears **only its own talkgroup** (plus 206112 SOS). If I listen on HS 2061 I do not hear a call on 206. That is on purpose: the screen does not show the talkgroup of an incoming call, and my PTT always goes to the talkgroup of the channel. To hear 206, turn to **HS 206**.
 </div>
 
 <div class="dm-box dm-warn" markdown="1">
