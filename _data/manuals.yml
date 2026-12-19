@@ -86,6 +86,11 @@
         - dm1801pro-part-2-daily-use
     - slug: retevis-ailunce-hd1-setup-codeplug-daily-use
       note: "A 635 channel Belgian codeplug, hotspot and daily use."
+    - series: "Radioddity GD-88"
+      note: "Two parts: CPEditor, the RX group trap, a 423 channel codeplug and APRS; then daily use, QSY and the hotspot."
+      parts:
+        - radioddity-gd-88-part-1-setup-cpeditor-codeplug
+        - radioddity-gd-88-part-2-daily-use-qsy-hotspot-aprs
     - slug: dmr-on-the-smartphone-droidstar
       note: "DMR on an Android phone with DroidStar on BrandMeister."
     - slug: qso-one-dmr-echolink-without-a-radio
