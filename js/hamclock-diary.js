@@ -16,7 +16,7 @@
       win: 'Window', to: 'to', none: 'No QSOs in my log in this window. That does not mean the bands were closed, I may simply not have been on the air.',
       notyet: 'My logbook upload does not cover this window yet. This block fills in by itself after the next upload.',
       err: 'The logbook could not be loaded right now.', loading: 'Loading the logbook...',
-      me: 'me', notOn3: 'not for ON3', spots: 'spots', logL: 'Log 25 W', mon: ['January','February','March','April','May','June','July','August','September','October','November','December'], wd: ['Mo','Tu','We','Th','Fr','Sa','Su'], hour: 'UTC hour', qsos: 'QSOs', week: 'Week of', month: 'Month', sfiT: 'SFI (solar flux)', kpT: 'Kp (geomagnetic)', heatNote: 'Darker = more QSOs. Hover a cell for the number.', prev: 'Previous month', next: 'Next month',
+      me: 'me', noData: 'no data yet', notOn3: 'not for ON3', spots: 'spots', logL: 'Log 25 W', mon: ['January','February','March','April','May','June','July','August','September','October','November','December'], wd: ['Mo','Tu','We','Th','Fr','Sa','Su'], hour: 'UTC hour', qsos: 'QSOs', week: 'Week of', month: 'Month', sfiT: 'SFI (solar flux)', kpT: 'Kp (geomagnetic)', heatNote: 'Darker = more QSOs. Hover a cell for the number.', prev: 'Previous month', next: 'Next month',
       sumQ: 'QSOs', sumB: 'bands', sumMax: 'max', sumNone: 'no QSOs', sumNot: 'not uploaded yet',
       aOpen: 'HamClock saw it open', aMine: 'I made a 25 W QSO', aFar: 'Farthest 25 W QSO', aEntries: 'entries',
       aEmpty: 'No entries with a logbook upload yet.', aNote: 'Counted over entries whose window is covered by my logbook upload.'
@@ -26,7 +26,7 @@
       win: 'Venster', to: 'tot', none: 'Geen QSO\'s in mijn logboek in dit venster. Dat betekent niet dat de banden dicht waren, misschien zat ik gewoon niet in de lucht.',
       notyet: 'Mijn logboekupload dekt dit venster nog niet. Dit blok vult zichzelf aan na de volgende upload.',
       err: 'Het logboek kon nu niet geladen worden.', loading: 'Logboek wordt geladen...',
-      me: 'ik', notOn3: 'niet voor ON3', spots: 'spots', logL: 'Log 25 W', mon: ['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'], wd: ['ma','di','wo','do','vr','za','zo'], hour: 'UTC-uur', qsos: 'QSO\'s', week: 'Week van', month: 'Maand', sfiT: 'SFI (zonneflux)', kpT: 'Kp (magneetveld)', heatNote: 'Donkerder = meer QSO\'s. Ga met de muis op een vakje voor het aantal.', prev: 'Vorige maand', next: 'Volgende maand',
+      me: 'ik', noData: 'nog geen data', notOn3: 'niet voor ON3', spots: 'spots', logL: 'Log 25 W', mon: ['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'], wd: ['ma','di','wo','do','vr','za','zo'], hour: 'UTC-uur', qsos: 'QSO\'s', week: 'Week van', month: 'Maand', sfiT: 'SFI (zonneflux)', kpT: 'Kp (magneetveld)', heatNote: 'Donkerder = meer QSO\'s. Ga met de muis op een vakje voor het aantal.', prev: 'Vorige maand', next: 'Volgende maand',
       sumQ: 'QSO\'s', sumB: 'banden', sumMax: 'max', sumNone: 'geen QSO\'s', sumNot: 'nog niet geüpload',
       aOpen: 'HamClock zag de band open', aMine: 'Ik maakte een QSO met 25 W', aFar: 'Verste QSO met 25 W', aEntries: 'entries',
       aEmpty: 'Nog geen entries met een logboekupload.', aNote: 'Geteld over de entries waarvan het venster door mijn logboekupload gedekt wordt.'
@@ -191,12 +191,12 @@
       var maxC = 1; HF.forEach(function (b) { if ((spots[b] || 0) > maxC) maxC = spots[b]; });
       var h = '';
       HF.forEach(function (b) {
-        var v = spots[b] || 0, lock = NOT_ON3[b], m = mine[b];
+        var nd = spots[b] < 0, v = nd ? 0 : (spots[b] || 0), lock = NOT_ON3[b], m = mine[b];
         var w = counts ? v / maxC * 100 : Math.min(v, 20000) / 200;
         var cls = lock ? 'is-lock' : (v ? (counts ? 'is-on' : (v >= 9000 ? 'is-far' : v >= 3000 ? 'is-mid' : 'is-near')) : 'is-off');
         h += '<div class="hcd-bb-row ' + (lock ? 'lock' : '') + '"><span class="hcd-bb-b">' + b + '</span><span class="hcd-bb-track"><span class="hcd-bb-fill ' + cls + '" style="width:' + w.toFixed(1) + '%"></span>';
         if (m && !counts) h += '<span class="hcd-bb-me" style="left:' + (Math.min(m.km, 20000) / 200).toFixed(1) + '%" title="' + t.me + ': ' + (m.est ? '~' : '') + fmtKm(m.km) + ' km"></span>';
-        h += '</span><span class="hcd-bb-v">' + (lock ? t.notOn3 : (counts ? v + ' ' + t.spots : (v ? fmtKm(v) + ' km' : '0'))) +
+        h += '</span><span class="hcd-bb-v">' + (lock ? t.notOn3 : (nd ? '<i class="hcd-bb-nd">' + t.noData + '</i>' : counts ? v + ' ' + t.spots : (v ? fmtKm(v) + ' km' : '0'))) +
           (m ? ' <b class="hcd-bb-mine">' + t.me + ' ' + (m.est ? '~' : '') + fmtKm(m.km) + ' km</b>' : '') + '</span></div>';
       });
       el.innerHTML = h;

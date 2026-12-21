@@ -1097,3 +1097,148 @@ entries:
   - band: 15m
     km: 11900
     est: false
+- id: HC-008
+  date: '2026-12-21'
+  weekday_en: Monday
+  weekday_nl: maandag
+  date_en: 21 December 2026
+  date_nl: 21 december 2026
+  time_utc: '08:15'
+  time_local: '09:15'
+  log_from: '202612210715'
+  log_to: '202612211215'
+  images:
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-21-0815.jpg
+    alt: 'HamClock on Monday 21 December 2026 at 08:15 UTC: SSN 36, SFI 82, Kp 2.3, DRAP 0, Live Spots still at -1 because HamClock had only been running for 26 minutes, VOACAP DE-DX towards New Zealand, a cluster with A33AA on 40 m and ZL2BBR on 15 m, and a map with lines to Japan, China and New Zealand'
+  sfi: 82
+  ssn: 36
+  kp: '2.3'
+  drap: 0
+  spots_mode: distance
+  spots:
+    160m: -1
+    80m: -1
+    60m: -1
+    40m: -1
+    30m: -1
+    20m: -1
+    17m: -1
+    15m: -1
+    12m: -1
+    10m: -1
+    6m: -1
+    2m: -1
+  cluster_en: 'A33AA (Tonga) on 40 m FT8, ZL2BBR (New Zealand) and UA4CPM on 15 m FT8, BA6CC (China) on 20 m FT8, JP1DJV (Japan) on 20 m SSB, a lot of Italian SSB on 40 m. Bulletin line: K0, A0, SFI 82'
+  cluster_nl: 'A33AA (Tonga) op 40 m FT8, ZL2BBR (Nieuw-Zeeland) en UA4CPM op 15 m FT8, BA6CC (China) op 20 m FT8, JP1DJV (Japan) op 20 m SSB, veel Italiaanse SSB op 40 m. Bulletinregel: K0, A0, SFI 82'
+  map_en: 'Sunrise in Europe, the sun over the Indian Ocean, the Pacific and North America still dark. A red 40 m line towards Tonga over North America, yellow 20 m lines to China and Japan, a green 15 m line to New Zealand'
+  map_nl: 'Zonsopgang in Europa, de zon boven de Indische Oceaan, de Stille Oceaan en Noord-Amerika nog donker. Een rode 40 m-lijn naar Tonga over Noord-Amerika, gele 20 m-lijnen naar China en Japan, een groene 15 m-lijn naar Nieuw-Zeeland'
+  voacap:
+    img: /assets/images/hamclock/diary/hc-diary-2026-12-21-0815-voacap.jpg
+    alt: 'VOACAP DE-DX on 21 December 2026 at 08:15 UTC, target New Zealand: 40 m yellow now and from about 22 to 06 UTC, 80 m yellow about 23 to 03 and 06 to 08 UTC, 15 m yellow about 13 to 15 UTC, 20 and 30 m mostly red. Bottom line 50W, SSB, TOA>3, SP, S=36'
+    target_en: A station in New Zealand (ZL2), about 18 700 km
+    target_nl: Een station in Nieuw-Zeeland (ZL2), ongeveer 18 700 km
+    settings: 50W, SSB, TOA>3, SP, S=36
+    rows:
+    - band: 40 m
+      c: y
+      en: Yellow now, then yellow again from about 22 to 06 UTC
+      nl: Nu geel, en opnieuw geel van ongeveer 22 tot 06 UTC
+    - band: 80 m
+      c: y
+      en: Yellow about 23 to 03 UTC and 06 to 08 UTC
+      nl: Geel ongeveer 23 tot 03 UTC en 06 tot 08 UTC
+    - band: 20 m
+      c: r
+      en: Mostly red, a few red blocks around 11 to 12 UTC
+      nl: Grotendeels rood, enkele rode blokjes rond 11 tot 12 UTC
+    - band: 15 m
+      c: y
+      en: Yellow about 13 to 15 UTC, red 15 to 17 UTC
+      nl: Geel ongeveer 13 tot 15 UTC, rood 15 tot 17 UTC
+    - band: 12 - 10 m
+      c: n
+      en: Empty
+      nl: Leeg
+    read_en:
+    - 'This is a far target, so the graph is not green: yellow means possible with luck, red means weak.'
+    - 'It calculates SSB with 50 W. FT8 manages signals about 20 dB weaker, and that is why 25 W still got through this morning.'
+    read_nl:
+    - 'Dit is een ver doel, dus het rooster is niet groen: geel betekent haalbaar met geluk, rood betekent zwak.'
+    - 'Het rekent SSB met 50 W. FT8 verwerkt signalen die ongeveer 20 dB zwakker zijn, en daarom kwam 25 W vanochtend toch door.'
+    do_en: Set VOACAP to 25 W and FT8 to see what your station really has.
+    do_nl: Zet VOACAP op 25 W en FT8 om te zien wat jouw station echt haalt.
+    short_en: 'target New Zealand: 40 m yellow now, 15 m yellow about 13 to 15 UTC, best window tonight 22 to 06 UTC on 40 and 80 m.'
+    short_nl: 'doel Nieuw-Zeeland: 40 m nu geel, 15 m geel rond 13 tot 15 UTC, beste venster vannacht 22 tot 06 UTC op 40 en 80 m.'
+  meaning_en:
+  - 'SFI 82 is the lowest flux of this diary so far and SSN 36 is low: the high bands have a hard time.'
+  - 'Kp 2.3 and DRAP 0: quiet field, no absorption. The bulletin line says K0 and A0, a perfectly quiet day.'
+  - 'Live Spots show -1 on every band. That is not 0 km but no data: HamClock had only been running for 26 minutes and had not received PSKreporter data yet.'
+  - 'The red 40 m line to Tonga runs over North America and the Pacific, still fully dark. That is the grey-line path from sunrise here.'
+  - 'The contest list is last weekend''s. Stew Perry is a 160 m contest and 160 m is not for ON3.'
+  meaning_nl:
+  - 'SFI 82 is de laagste flux van dit dagboek tot nu toe en SSN 36 is laag: de hoge banden krijgen het moeilijk.'
+  - 'Kp 2.3 en DRAP 0: rustig veld, geen absorptie. De bulletinregel zegt K0 en A0, een perfect rustige dag.'
+  - 'Live Spots tonen -1 op elke band. Dat is geen 0 km maar geen data: HamClock draaide pas 26 minuten en had nog geen PSKreporter-gegevens binnen.'
+  - 'De rode 40 m-lijn naar Tonga loopt over Noord-Amerika en de Stille Oceaan, nog helemaal donker. Dat is het greylinepad van de zonsopgang hier.'
+  - 'De contestlijst is die van het voorbije weekend. Stew Perry is een 160 m-contest en 160 m is niet voor ON3.'
+  todo_en:
+  - '40 m FT8 on 7.074 MHz right away: look for A33AA (Tonga). The grey-line window closes within half an hour to an hour.'
+  - 'Then 20 m FT8 on 14.074 MHz towards China and Japan.'
+  - 'Around 12 to 16 UTC: 15 m FT8 on 21.074 MHz. On Saturday that worked towards Argentina and Oman.'
+  todo_nl:
+  - 'Meteen 40 m FT8 op 7.074 MHz: zoek A33AA (Tonga). Het greylinevenster sluit binnen een halfuur tot een uur.'
+  - 'Daarna 20 m FT8 op 14.074 MHz richting China en Japan.'
+  - 'Rond 12 tot 16 UTC: 15 m FT8 op 21.074 MHz. Zaterdag werkte dat naar Argentinië en Oman.'
+  expect_en:
+  - 40 m towards the Pacific fades as the path gets light.
+  - '15 m opens in the early afternoon, but weaker than on Saturday because the flux is lower.'
+  - 'Sunset here is about 15:40 UTC, the earliest of the year, so 40 and 80 m come back early.'
+  expect_nl:
+  - 40 m naar de Stille Oceaan dooft uit zodra het pad licht wordt.
+  - '15 m komt in de vroege namiddag op, maar zwakker dan zaterdag omdat de flux lager is.'
+  - 'Zonsondergang hier is rond 15:40 UTC, de vroegste van het jaar, dus 40 en 80 m komen vroeg terug.'
+  lesson_en: 'A far-target VOACAP in yellow and red does not mean no DX. It is calculated for SSB and 50 W, and FT8 gives you about 20 dB extra. Check what the receivers say (PSKreporter) next to the forecast.'
+  lesson_nl: 'Een VOACAP naar een ver doel in geel en rood betekent niet dat er geen DX is. Het is berekend voor SSB en 50 W, en FT8 geeft je ongeveer 20 dB extra. Kijk naast de voorspelling ook wat de ontvangers zeggen (PSKreporter).'
+  conclusion_en: 'Lowest flux so far (82) but a quiet field. On the morning of the shortest day my 25 W FT8 signal on 20 m was heard from Asia to New Zealand, and I worked Japan (9332 km).'
+  conclusion_nl: 'Laagste flux tot nu toe (82) maar een rustig veld. Op de ochtend van de kortste dag werd mijn 25 W FT8-signaal op 20 m gehoord van Azië tot Nieuw-Zeeland, en werkte ik Japan (9332 km).'
+  do_short_en:
+  - '40 m FT8 7.074 now: A33AA (Tonga)'
+  - '20 m FT8 14.074: China, Japan'
+  - '15 m FT8 21.074 around 12 to 16 UTC'
+  do_short_nl:
+  - '40 m FT8 7.074 nu: A33AA (Tonga)'
+  - '20 m FT8 14.074: China, Japan'
+  - '15 m FT8 21.074 rond 12 tot 16 UTC'
+  expect_short_en:
+  - 40 m to the Pacific fades as it gets light
+  - 15 m opens in the early afternoon, weaker
+  - Sunset about 15:40 UTC, 40 and 80 m back early
+  expect_short_nl:
+  - 40 m naar de Stille Oceaan dooft als het licht wordt
+  - 15 m komt in de vroege namiddag op, zwakker
+  - Zonsondergang rond 15:40 UTC, 40 en 80 m vroeg terug
+  followup:
+  - time: '08:15'
+    en: 'PSKreporter (20 m, last 15 minutes, 25 W FT8): my signal was heard all over Europe, Russia as far as Siberia, Kazakhstan, the Gulf states, India, China, Japan, South-East Asia and Indonesia. The exact count is not visible on the photo, but it is clearly hundreds of reports.'
+    nl: 'PSKreporter (20 m, laatste 15 minuten, 25 W FT8): mijn signaal werd gehoord in heel Europa, Rusland tot Siberië, Kazachstan, de Golfstaten, India, China, Japan, Zuidoost-Azië en Indonesië. Het exacte aantal staat niet zichtbaar op de foto, maar het zijn duidelijk honderden rapporten.'
+    short_en: '20 m FT8, 25 W: heard from Europe to Japan and Indonesia'
+    short_nl: '20 m FT8, 25 W: gehoord van Europa tot Japan en Indonesië'
+  - time: '08:19'
+    en: 'PSKreporter, a few minutes later: reports from Australia (Sydney and Tasmania, about 16 700 to 17 100 km), New Zealand (about 18 700 km) and South Africa (about 9500 km), estimated from the map. That is almost the other side of the world with 25 W. VOACAP called 20 m to New Zealand red, but it calculates SSB with 50 W; FT8 gets about 20 dB more out of a weak signal.'
+    nl: 'PSKreporter, enkele minuten later: rapporten uit Australië (Sydney en Tasmanië, ongeveer 16 700 tot 17 100 km), Nieuw-Zeeland (ongeveer 18 700 km) en Zuid-Afrika (ongeveer 9500 km), geschat van op de kaart. Dat is bijna de andere kant van de wereld met 25 W. VOACAP noemde 20 m naar Nieuw-Zeeland rood, maar het rekent SSB met 50 W; FT8 haalt ongeveer 20 dB meer uit een zwak signaal.'
+    short_en: '20 m FT8, 25 W: heard in Australia, New Zealand (about 18 700 km), South Africa'
+    short_nl: '20 m FT8, 25 W: gehoord in Australië, Nieuw-Zeeland (ongeveer 18 700 km), Zuid-Afrika'
+  - time: '08:23'
+    en: '20 m FT8 with 25 W: a QSO with Japan, grid PM96 (the Kanto region, north of Tokyo), 9332 km, a new grid for me. The path runs over Russia and Siberia, from sunrise here to daylight in Japan.'
+    nl: '20 m FT8 met 25 W: een QSO met Japan, grid PM96 (de regio Kanto, ten noorden van Tokio), 9332 km, een nieuw grid voor mij. Het pad loopt over Rusland en Siberië, van zonsopgang hier naar daglicht in Japan.'
+    short_en: '20 m FT8, 25 W: Japan, 9332 km, new grid'
+    short_nl: '20 m FT8, 25 W: Japan, 9332 km, nieuw grid'
+  followup_imgs:
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-21-pskreporter-20m-0815.jpg
+    alt: 'PSKreporter map on 21 December 2026 around 08:15 UTC, 20 m, last 15 minutes: reports of ON3VZ all over Europe, Russia, Central Asia, India, China, Japan and South-East Asia'
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-21-pskreporter-20m-0819.jpg
+    alt: 'PSKreporter map on 21 December 2026 around 08:19 UTC, 20 m: reports of ON3VZ in Asia, Australia, New Zealand and South Africa'
+  reach:
+  - band: 20m
+    km: 18700
+    est: true

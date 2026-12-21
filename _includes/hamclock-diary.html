@@ -292,7 +292,7 @@ Entries come from _data/hamclock_diary.yml, newest first. Revert: delete this fi
                 {%- if e.a_index %}{% include hamclock-scale.html k="a" v=e.a_index lang=L %}{% endif %}
                 {% include hamclock-scale.html k="drap" v=e.drap lang=L %}
                 <tr><th>{% if e.spots_mode == 'counts' %}{{ t_spots_c }}{% else %}{{ t_spots_d }}{% endif %}</th>
-                  <td><div class="hcd-bands">{% for b in bands %}{% assign v = e.spots[b] %}<span class="hcd-band{% if v == 0 %} is-zero{% endif %}"><b>{{ b }}</b>{{ v }}</span>{% endfor %}</div></td></tr>
+                  <td><div class="hcd-bands">{% for b in bands %}{% assign v = e.spots[b] %}<span class="hcd-band{% if v == 0 or v < 0 %} is-zero{% endif %}"><b>{{ b }}</b>{% if v < 0 %}n/a{% else %}{{ v }}{% endif %}</span>{% endfor %}</div></td></tr>
                 {%- if e.hfbands_en %}<tr><th>{{ t_hf }}</th><td>{% if L == 'nl' %}{{ e.hfbands_nl }}{% else %}{{ e.hfbands_en }}{% endif %}</td></tr>{% endif %}
                 <tr><th>{{ t_cluster }}</th><td>{% if L == 'nl' %}{{ e.cluster_nl }}{% else %}{{ e.cluster_en }}{% endif %}</td></tr>
                 <tr><th>{{ t_map }}</th><td>{% if L == 'nl' %}{{ e.map_nl }}{% else %}{{ e.map_en }}{% endif %}</td></tr>
