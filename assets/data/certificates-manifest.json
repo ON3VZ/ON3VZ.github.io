@@ -60,6 +60,18 @@
       "alt": "WWFF Hunter Certificate for ON3VZ, 10 different WWFF references, award number 2188"
     },
     {
+      "id": "eucff-hunter-7-1088",
+      "program": "wwff",
+      "title": "EUCFF Hunter Certificate 7",
+      "detail": "WWFF references in 7 different European DXCC entities",
+      "number": "#1088",
+      "date": "2026-12-23",
+      "manager": "LX1CC",
+      "image": "/assets/images/certificates/eucff-hunter-7-1088.jpg",
+      "imageLarge": "/assets/images/certificates/eucff-hunter-7-1088-large.jpg",
+      "alt": "EUCFF Hunter Certificate for ON3VZ, WWFF references in 7 different European DXCC entities, award number 1088"
+    },
+    {
       "id": "tota-liblice-b-okr-1069",
       "program": "tota",
       "title": "Liblice B commemorative certificate",
