@@ -81,6 +81,12 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
 
 <p class="saq-intro">In November 2026 Eddy, ON5JK, sent a message to all members of our UBA section WLD. For many years he had faithfully listened to the two regular transmissions a year of SAQ, a radio station in Sweden that still sends Morse code with a machine from 1924, on 17.2 kHz. He had built two loop antennas for it, one of them described in CQ-QSO in 2010. Because he is moving, he was looking for someone who would keep listening. Otherwise the antennas would go to the container park. I offered to adopt the first one and to try to carry on the tradition. This article is my attempt to pass on everything that comes with it: the machine, the antenna, the software, and the craft of reading Morse by ear.</p>
 
+<!-- SAQ-RECEIVED 2026-12-24: link to the reception report. Revert: remove this box -->
+<div class="saq-box saq-check">
+  <p class="saq-box-label">Update, 24 December 2026</p>
+  <p>It worked! I received SAQ on Christmas Eve with this loop. Read how: <a href="/2026/12/24/saq-grimeton-received-christmas-eve-17-2-khz/">SAQ Received: Hearing the 1924 Transmitter on Christmas Eve</a>.</p>
+</div>
+
 <div class="saq-box saq-why">
   <p class="saq-box-label">Why this article</p>
   <p>Some knowledge lives in people, not in books. How you start a 100 year old transmitter, how you wind a loop for a frequency your radio cannot even tune, how you hear a "V" in the noise. Eddy kept that knowledge alive for years. The volunteers in Grimeton keep the machine alive. Writing it down, step by step and without assuming any prior knowledge, is my small part in making sure it is not lost.</p>
@@ -782,6 +788,12 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
 </div>
 
 <p class="saq-intro">In november 2026 stuurde Eddy, ON5JK, een bericht naar alle leden van onze UBA-sectie WLD. Jarenlang had hij trouw geluisterd naar de twee vaste uitzendingen per jaar van SAQ, een radiostation in Zweden dat nog altijd morse uitzendt met een machine uit 1924, op 17,2 kHz. Hij bouwde er twee raamantennes voor, waarvan één beschreven in CQ-QSO in 2010. Omdat hij verhuist, zocht hij iemand die zou blijven luisteren. Anders gingen de antennes naar het containerpark. Ik bood aan de eerste te adopteren en te proberen de traditie verder te zetten. Dit artikel is mijn poging om alles door te geven wat daarbij hoort: de machine, de antenne, de software, en het ambacht van morse lezen op het gehoor.</p>
+
+<!-- SAQ-RECEIVED 2026-12-24: link to the reception report. Revert: remove this box -->
+<div class="saq-box saq-check">
+  <p class="saq-box-label">Update, 24 december 2026</p>
+  <p>Het is gelukt! Op kerstavond ontving ik SAQ met dit raam. Lees hoe: <a href="/2026/12/24/saq-grimeton-received-christmas-eve-17-2-khz/">SAQ Received: Hearing the 1924 Transmitter on Christmas Eve</a> (in het Engels).</p>
+</div>
 
 <div class="saq-box saq-why">
   <p class="saq-box-label">Waarom dit artikel</p>
