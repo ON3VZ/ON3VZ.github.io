@@ -1064,8 +1064,8 @@ entries:
   - '''s Avonds schuift de actie terug naar 40 m en 80 m.'
   lesson_en: 'Trust the spots more than the band table. HamQSL said 15 m Poor, the Live Spots said open, and two QSOs in ten minutes proved the spots right.'
   lesson_nl: 'Vertrouw de spots meer dan de bandtabel. HamQSL zei 15 m Poor, de Live Spots zeiden open, en twee QSO''s in tien minuten gaven de spots gelijk.'
-  conclusion_en: 'Modest flux (86) but a perfectly quiet field. 15 m was wide open at midday: with 25 W FT8 a QSO with Argentina (11 900 km) and one with Oman (5500 km), in two totally different directions.'
-  conclusion_nl: 'Matige flux (86) maar een perfect rustig magneetveld. 15 m stond rond de middag wijd open: met 25 W FT8 een QSO met Argentinië (11 900 km) en een met Oman (5500 km), in twee totaal verschillende richtingen.'
+  conclusion_en: 'Modest flux (86) but a perfectly quiet field. 15 m was wide open at midday: with 20 W FT8 a QSO with Argentina (11 900 km) and one with Oman (5500 km), in two totally different directions.'
+  conclusion_nl: 'Matige flux (86) maar een perfect rustig magneetveld. 15 m stond rond de middag wijd open: met 20 W FT8 een QSO met Argentinië (11 900 km) en een met Oman (5500 km), in twee totaal verschillende richtingen.'
   do_short_en:
   - 15 m FT8 21.074 now, short window
   - 'Otherwise 20 m FT8 14.074: Asia, Oceania'
@@ -1084,15 +1084,15 @@ entries:
   - '''s Avonds terug naar 40 m en 80 m'
   followup:
   - time: '11:38'
-    en: '15 m FT8 with 25 W: a QSO with Argentina, grid FF81 (south of Buenos Aires province), about 11 900 km. I gave -12 and received -13, well above the FT8 limit of about -20 dB, so there was margin left. This path did not follow the lines to Australia on the map but went south over the Atlantic, a full daylight path, typical for 15 m around midday.'
-    nl: '15 m FT8 met 25 W: een QSO met Argentinië, grid FF81 (het zuiden van de provincie Buenos Aires), ongeveer 11 900 km. Ik gaf -12 en kreeg -13, ruim boven de FT8-grens van ongeveer -20 dB, dus er was nog marge. Dit pad volgde niet de lijnen naar Australië op de kaart, maar ging zuidwaarts over de Atlantische Oceaan, een volledig daglichtpad, typisch voor 15 m rond de middag.'
-    short_en: '15 m FT8, 25 W: Argentina, 11 900 km, -12 / -13'
-    short_nl: '15 m FT8, 25 W: Argentinië, 11 900 km, -12 / -13'
+    en: '15 m FT8 with 20 W: a QSO with Argentina, grid FF81 (south of Buenos Aires province), about 11 900 km. I gave -12 and received -13, well above the FT8 limit of about -20 dB, so there was margin left. This path did not follow the lines to Australia on the map but went south over the Atlantic, a full daylight path, typical for 15 m around midday.'
+    nl: '15 m FT8 met 20 W: een QSO met Argentinië, grid FF81 (het zuiden van de provincie Buenos Aires), ongeveer 11 900 km. Ik gaf -12 en kreeg -13, ruim boven de FT8-grens van ongeveer -20 dB, dus er was nog marge. Dit pad volgde niet de lijnen naar Australië op de kaart, maar ging zuidwaarts over de Atlantische Oceaan, een volledig daglichtpad, typisch voor 15 m rond de middag.'
+    short_en: '15 m FT8, 20 W: Argentina, 11 900 km, -12 / -13'
+    short_nl: '15 m FT8, 20 W: Argentinië, 11 900 km, -12 / -13'
   - time: '11:45'
-    en: '15 m FT8 with 25 W: a QSO with Oman, grid LL93 (around Muscat), about 5500 km. I gave -07 and received -14: I heard him stronger than he heard me, which is normal when the other side runs more power or a better antenna. Within ten minutes two totally different directions on 15 m, south to Argentina and east to Oman: the band was open wide, not only towards one region. That fits Kp 1 and DRAP 0.'
-    nl: '15 m FT8 met 25 W: een QSO met Oman, grid LL93 (rond Muscat), ongeveer 5500 km. Ik gaf -07 en kreeg -14: ik hoorde hem sterker dan hij mij, wat normaal is als de andere kant meer vermogen of een betere antenne heeft. Binnen tien minuten twee totaal verschillende richtingen op 15 m, zuid naar Argentinië en oost naar Oman: de band stond breed open, niet alleen naar één streek. Dat past bij Kp 1 en DRAP 0.'
-    short_en: '15 m FT8, 25 W: Oman, 5500 km, -07 / -14'
-    short_nl: '15 m FT8, 25 W: Oman, 5500 km, -07 / -14'
+    en: '15 m FT8 with 20 W: a QSO with Oman, grid LL93 (around Muscat), about 5500 km. I gave -07 and received -14: I heard him stronger than he heard me, which is normal when the other side runs more power or a better antenna. Within ten minutes two totally different directions on 15 m, south to Argentina and east to Oman: the band was open wide, not only towards one region. That fits Kp 1 and DRAP 0.'
+    nl: '15 m FT8 met 20 W: een QSO met Oman, grid LL93 (rond Muscat), ongeveer 5500 km. Ik gaf -07 en kreeg -14: ik hoorde hem sterker dan hij mij, wat normaal is als de andere kant meer vermogen of een betere antenne heeft. Binnen tien minuten twee totaal verschillende richtingen op 15 m, zuid naar Argentinië en oost naar Oman: de band stond breed open, niet alleen naar één streek. Dat past bij Kp 1 en DRAP 0.'
+    short_en: '15 m FT8, 20 W: Oman, 5500 km, -07 / -14'
+    short_nl: '15 m FT8, 20 W: Oman, 5500 km, -07 / -14'
   reach:
   - band: 15m
     km: 11900
@@ -1161,12 +1161,12 @@ entries:
       nl: Leeg
     read_en:
     - 'This is a far target, so the graph is not green: yellow means possible with luck, red means weak.'
-    - 'It calculates SSB with 50 W. FT8 manages signals about 20 dB weaker, and that is why 25 W still got through this morning.'
+    - 'It calculates SSB with 50 W. FT8 manages signals about 20 dB weaker, and that is why 20 W still got through this morning.'
     read_nl:
     - 'Dit is een ver doel, dus het rooster is niet groen: geel betekent haalbaar met geluk, rood betekent zwak.'
-    - 'Het rekent SSB met 50 W. FT8 verwerkt signalen die ongeveer 20 dB zwakker zijn, en daarom kwam 25 W vanochtend toch door.'
-    do_en: Set VOACAP to 25 W and FT8 to see what your station really has.
-    do_nl: Zet VOACAP op 25 W en FT8 om te zien wat jouw station echt haalt.
+    - 'Het rekent SSB met 50 W. FT8 verwerkt signalen die ongeveer 20 dB zwakker zijn, en daarom kwam 20 W vanochtend toch door.'
+    do_en: Set VOACAP to 20 W and FT8 to see what your station really has.
+    do_nl: Zet VOACAP op 20 W en FT8 om te zien wat jouw station echt haalt.
     short_en: 'target New Zealand: 40 m yellow now, 15 m yellow about 13 to 15 UTC, best window tonight 22 to 06 UTC on 40 and 80 m.'
     short_nl: 'doel Nieuw-Zeeland: 40 m nu geel, 15 m geel rond 13 tot 15 UTC, beste venster vannacht 22 tot 06 UTC op 40 en 80 m.'
   meaning_en:
@@ -1199,8 +1199,8 @@ entries:
   - 'Zonsondergang hier is rond 15:40 UTC, de vroegste van het jaar, dus 40 en 80 m komen vroeg terug.'
   lesson_en: 'A far-target VOACAP in yellow and red does not mean no DX. It is calculated for SSB and 50 W, and FT8 gives you about 20 dB extra. Check what the receivers say (PSKreporter) next to the forecast.'
   lesson_nl: 'Een VOACAP naar een ver doel in geel en rood betekent niet dat er geen DX is. Het is berekend voor SSB en 50 W, en FT8 geeft je ongeveer 20 dB extra. Kijk naast de voorspelling ook wat de ontvangers zeggen (PSKreporter).'
-  conclusion_en: 'Lowest flux so far (82) but a quiet field. On the morning of the shortest day my 25 W FT8 signal on 20 m was heard from Asia to New Zealand, and I worked Japan (9332 km).'
-  conclusion_nl: 'Laagste flux tot nu toe (82) maar een rustig veld. Op de ochtend van de kortste dag werd mijn 25 W FT8-signaal op 20 m gehoord van Azië tot Nieuw-Zeeland, en werkte ik Japan (9332 km).'
+  conclusion_en: 'Lowest flux so far (82) but a quiet field. On the morning of the shortest day my 20 W FT8 signal on 20 m was heard from Asia to New Zealand, and I worked Japan (9332 km).'
+  conclusion_nl: 'Laagste flux tot nu toe (82) maar een rustig veld. Op de ochtend van de kortste dag werd mijn 20 W FT8-signaal op 20 m gehoord van Azië tot Nieuw-Zeeland, en werkte ik Japan (9332 km).'
   do_short_en:
   - '40 m FT8 7.074 now: A33AA (Tonga)'
   - '20 m FT8 14.074: China, Japan'
@@ -1219,20 +1219,20 @@ entries:
   - Zonsondergang rond 15:40 UTC, 40 en 80 m vroeg terug
   followup:
   - time: '08:15'
-    en: 'PSKreporter (20 m, last 15 minutes, 25 W FT8): my signal was heard all over Europe, Russia as far as Siberia, Kazakhstan, the Gulf states, India, China, Japan, South-East Asia and Indonesia. The exact count is not visible on the photo, but it is clearly hundreds of reports.'
-    nl: 'PSKreporter (20 m, laatste 15 minuten, 25 W FT8): mijn signaal werd gehoord in heel Europa, Rusland tot Siberië, Kazachstan, de Golfstaten, India, China, Japan, Zuidoost-Azië en Indonesië. Het exacte aantal staat niet zichtbaar op de foto, maar het zijn duidelijk honderden rapporten.'
-    short_en: '20 m FT8, 25 W: heard from Europe to Japan and Indonesia'
-    short_nl: '20 m FT8, 25 W: gehoord van Europa tot Japan en Indonesië'
+    en: 'PSKreporter (20 m, last 15 minutes, 20 W FT8): my signal was heard all over Europe, Russia as far as Siberia, Kazakhstan, the Gulf states, India, China, Japan, South-East Asia and Indonesia. The exact count is not visible on the photo, but it is clearly hundreds of reports.'
+    nl: 'PSKreporter (20 m, laatste 15 minuten, 20 W FT8): mijn signaal werd gehoord in heel Europa, Rusland tot Siberië, Kazachstan, de Golfstaten, India, China, Japan, Zuidoost-Azië en Indonesië. Het exacte aantal staat niet zichtbaar op de foto, maar het zijn duidelijk honderden rapporten.'
+    short_en: '20 m FT8, 20 W: heard from Europe to Japan and Indonesia'
+    short_nl: '20 m FT8, 20 W: gehoord van Europa tot Japan en Indonesië'
   - time: '08:19'
-    en: 'PSKreporter, a few minutes later: reports from Australia (Sydney and Tasmania, about 16 700 to 17 100 km), New Zealand (about 18 700 km) and South Africa (about 9500 km), estimated from the map. That is almost the other side of the world with 25 W. VOACAP called 20 m to New Zealand red, but it calculates SSB with 50 W; FT8 gets about 20 dB more out of a weak signal.'
-    nl: 'PSKreporter, enkele minuten later: rapporten uit Australië (Sydney en Tasmanië, ongeveer 16 700 tot 17 100 km), Nieuw-Zeeland (ongeveer 18 700 km) en Zuid-Afrika (ongeveer 9500 km), geschat van op de kaart. Dat is bijna de andere kant van de wereld met 25 W. VOACAP noemde 20 m naar Nieuw-Zeeland rood, maar het rekent SSB met 50 W; FT8 haalt ongeveer 20 dB meer uit een zwak signaal.'
-    short_en: '20 m FT8, 25 W: heard in Australia, New Zealand (about 18 700 km), South Africa'
-    short_nl: '20 m FT8, 25 W: gehoord in Australië, Nieuw-Zeeland (ongeveer 18 700 km), Zuid-Afrika'
+    en: 'PSKreporter, a few minutes later: reports from Australia (Sydney and Tasmania, about 16 700 to 17 100 km), New Zealand (about 18 700 km) and South Africa (about 9500 km), estimated from the map. That is almost the other side of the world with 20 W. VOACAP called 20 m to New Zealand red, but it calculates SSB with 50 W; FT8 gets about 20 dB more out of a weak signal.'
+    nl: 'PSKreporter, enkele minuten later: rapporten uit Australië (Sydney en Tasmanië, ongeveer 16 700 tot 17 100 km), Nieuw-Zeeland (ongeveer 18 700 km) en Zuid-Afrika (ongeveer 9500 km), geschat van op de kaart. Dat is bijna de andere kant van de wereld met 20 W. VOACAP noemde 20 m naar Nieuw-Zeeland rood, maar het rekent SSB met 50 W; FT8 haalt ongeveer 20 dB meer uit een zwak signaal.'
+    short_en: '20 m FT8, 20 W: heard in Australia, New Zealand (about 18 700 km), South Africa'
+    short_nl: '20 m FT8, 20 W: gehoord in Australië, Nieuw-Zeeland (ongeveer 18 700 km), Zuid-Afrika'
   - time: '08:23'
-    en: '20 m FT8 with 25 W: a QSO with Japan, grid PM96 (the Kanto region, north of Tokyo), 9332 km, a new grid for me. The path runs over Russia and Siberia, from sunrise here to daylight in Japan.'
-    nl: '20 m FT8 met 25 W: een QSO met Japan, grid PM96 (de regio Kanto, ten noorden van Tokio), 9332 km, een nieuw grid voor mij. Het pad loopt over Rusland en Siberië, van zonsopgang hier naar daglicht in Japan.'
-    short_en: '20 m FT8, 25 W: Japan, 9332 km, new grid'
-    short_nl: '20 m FT8, 25 W: Japan, 9332 km, nieuw grid'
+    en: '20 m FT8 with 20 W: a QSO with Japan, grid PM96 (the Kanto region, north of Tokyo), 9332 km, a new grid for me. The path runs over Russia and Siberia, from sunrise here to daylight in Japan.'
+    nl: '20 m FT8 met 20 W: een QSO met Japan, grid PM96 (de regio Kanto, ten noorden van Tokio), 9332 km, een nieuw grid voor mij. Het pad loopt over Rusland en Siberië, van zonsopgang hier naar daglicht in Japan.'
+    short_en: '20 m FT8, 20 W: Japan, 9332 km, new grid'
+    short_nl: '20 m FT8, 20 W: Japan, 9332 km, nieuw grid'
   followup_imgs:
   - src: /assets/images/hamclock/diary/hc-diary-2026-12-21-pskreporter-20m-0815.jpg
     alt: 'PSKreporter map on 21 December 2026 around 08:15 UTC, 20 m, last 15 minutes: reports of ON3VZ all over Europe, Russia, Central Asia, India, China, Japan and South-East Asia'
@@ -1242,3 +1242,197 @@ entries:
   - band: 20m
     km: 18700
     est: true
+- id: HC-009
+  date: '2026-12-24'
+  weekday_en: Thursday
+  weekday_nl: donderdag
+  date_en: 24 December 2026
+  date_nl: 24 december 2026
+  time_utc: '22:59'
+  time_local: '23:59'
+  log_from: '202612242159'
+  log_to: '202612250359'
+  images:
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-24-2259.jpg
+    alt: 'HamClock on Thursday 24 December 2026 at 22:59 UTC: SSN 24, SFI 92, Kp 5.7, DRAP 0, Live Spots with 80 m 11590 km, 40 m 15878 km, 30 m 15899 km and 20 m 11416 km, an On The Air pane with US parks, VOACAP DE-DX towards southern Chile, a cluster with 40 m stations including Antarctica, and a map with a dark Europe, lines to Argentina, Australia, Indonesia, Japan and the USA, and a Christmas sleigh over the Indian Ocean'
+  sfi: 92
+  ssn: 24
+  kp: '5.7'
+  drap: 0
+  spots_mode: distance
+  spots:
+    160m: 537
+    80m: 11590
+    60m: 9325
+    40m: 15878
+    30m: 15899
+    20m: 11416
+    17m: 0
+    15m: 114
+    12m: 75
+    10m: 91
+    6m: 0
+    2m: 109
+  cluster_en: 'Five 40 m SSB spots in the last 20 minutes (7.074 to 7.159 MHz), among them HF0PAS, a station in Antarctica (the South Shetland Islands), 11 minutes ago. On The Air: US parks on 20 m (14.034 to 14.341 MHz) and on 40 m (7.049 and 7.074 MHz)'
+  cluster_nl: 'Vijf 40 m SSB-spots in de laatste 20 minuten (7.074 tot 7.159 MHz), onder meer HF0PAS, een station op Antarctica (de Zuidelijke Shetlandeilanden), 11 minuten geleden. On The Air: Amerikaanse parken op 20 m (14.034 tot 14.341 MHz) en op 40 m (7.049 en 7.074 MHz)'
+  map_en: 'Europe dark, the sun over the Pacific. Lines to Argentina (LW5), Antarctica (HF0), Australia (VK5), Indonesia (YD1), Japan and the USA. In the Indian Ocean the HamClock Christmas sleigh flies by'
+  map_nl: 'Europa donker, de zon boven de Stille Oceaan. Lijnen naar Argentinië (LW5), Antarctica (HF0), Australië (VK5), Indonesië (YD1), Japan en de VS. Boven de Indische Oceaan vliegt de kerstslee van HamClock voorbij'
+  voacap:
+    img: /assets/images/hamclock/diary/hc-diary-2026-12-24-2259-voacap.jpg
+    alt: 'VOACAP DE-DX on 24 December 2026 at 22:59 UTC, target in southern Chile 13771 km away: 80 m green at about 00 UTC and yellow until about 08 UTC, 40 m yellow until about 06 UTC, 20 m red from 13 to 16 UTC, 15 m yellow at about 14 UTC, evening 40 and 80 m yellow again from about 22 UTC. Bottom line 50W, SSB, TOA>3, SP, S=24'
+    target_en: A point in southern Chile (grid FD18), 13 771 km, short path towards 228 degrees
+    target_nl: Een punt in het zuiden van Chili (grid FD18), 13 771 km, korte route richting 228 graden
+    settings: 50W, SSB, TOA>3, SP, S=24
+    rows:
+    - band: 80 m
+      c: g
+      en: Green around 00 UTC, then yellow until about 08 UTC, red 08 to 09
+      nl: Groen rond 00 UTC, daarna geel tot ongeveer 08 UTC, rood 08 tot 09
+    - band: 40 m
+      c: y
+      en: Yellow until about 06 UTC, red 06 to 08, yellow again 08 to 10
+      nl: Geel tot ongeveer 06 UTC, rood 06 tot 08, opnieuw geel 08 tot 10
+    - band: 20 m
+      c: r
+      en: Yellow at 12 UTC, mostly red from 13 to 16 UTC
+      nl: Geel om 12 UTC, grotendeels rood van 13 tot 16 UTC
+    - band: 15 m
+      c: y
+      en: Yellow around 14 UTC, red at 15
+      nl: Geel rond 14 UTC, rood om 15
+    - band: 10 m
+      c: n
+      en: Empty
+      nl: Leeg
+    read_en:
+    - 'A far target (13 771 km), so no green except one block on 80 m: yellow means possible with luck, red means weak.'
+    - 'VOACAP does not know about the storm. It calculates from the sunspot number, not from the Kp you see at the same moment.'
+    read_nl:
+    - 'Een ver doel (13 771 km), dus geen groen behalve een blokje op 80 m: geel betekent haalbaar met geluk, rood betekent zwak.'
+    - 'VOACAP weet niets van de storm. Het rekent met het zonnevlekkengetal, niet met de Kp die je op hetzelfde moment ziet.'
+    do_en: To see your own station, set VOACAP to 20 W and FT8.
+    do_nl: Om je eigen station te zien, zet je VOACAP op 20 W en FT8.
+    short_en: 'target southern Chile: 80 m green around 00 UTC, 40 and 80 m yellow through the night, daytime windows are short and weak.'
+    short_nl: 'doel zuiden van Chili: 80 m groen rond 00 UTC, 40 en 80 m de hele nacht geel, de daglichtvensters zijn kort en zwak.'
+  meaning_en:
+  - 'Kp 5.7: the first geomagnetic storm of this diary. From Kp 5 NOAA speaks of a minor storm (G1). On the gauge you are in the red zone.'
+  - 'DRAP 0: no absorption, so weak signals still get through. The disturbance sits higher up and does not swallow your signal.'
+  - 'SFI 92 and SSN 24: a modest flux and the lowest sunspot number of the diary so far.'
+  - 'Live Spots: the low bands reach the other side of the world: 40 m 15 878 km, 30 m 15 899 km, 80 m 11 590 km and 20 m 11 416 km. 15 m only 114 km and 10 m 91 km: closed. 160 m and 60 m show spots too, but those bands are not for ON3.'
+  - 'On the map: lines to Argentina, Antarctica, Australia, Indonesia, Japan and the USA, all over a dark path. The spot from Antarctica on 40 m is a rare one.'
+  - 'The Christmas sleigh is a HamClock Christmas feature, not a signal.'
+  meaning_nl:
+  - 'Kp 5.7: de eerste geomagnetische storm van dit dagboek. Vanaf Kp 5 spreekt NOAA van een kleine storm (G1). Op de gauge zit je in de rode zone.'
+  - 'DRAP 0: geen absorptie, dus zwakke signalen komen nog door. De verstoring zit hoger en slokt je signaal niet op.'
+  - 'SFI 92 en SSN 24: een matige flux en het laagste zonnevlekkengetal van het dagboek tot nu toe.'
+  - 'Live Spots: de lage banden halen de andere kant van de wereld: 40 m 15 878 km, 30 m 15 899 km, 80 m 11 590 km en 20 m 11 416 km. 15 m maar 114 km en 10 m 91 km: dicht. 160 m en 60 m tonen ook spots, maar die banden zijn niet voor ON3.'
+  - 'Op de kaart: lijnen naar Argentinië, Antarctica, Australië, Indonesië, Japan en de VS, allemaal over een donker pad. De spot van Antarctica op 40 m is een zeldzame.'
+  - 'De kerstslee is een kerstfunctie van HamClock, geen signaal.'
+  todo_en:
+  - '80 m FT8 on 3.573 MHz and 40 m FT8 on 7.074 MHz: these are the chances of tonight. Look for South America and the US west coast, and call stations that give CQ.'
+  - 'Be ready for flutter and fast fading on paths over the north. Pick stable stations and call on a peak.'
+  - 'Leave 15 m alone, it is closed.'
+  todo_nl:
+  - '80 m FT8 op 3.573 MHz en 40 m FT8 op 7.074 MHz: dat zijn de kansen van vannacht. Zoek Zuid-Amerika en de westkust van de VS, en roep stations aan die CQ geven.'
+  - 'Reken op flutter en snelle fading op paden over het noorden. Kies stabiele stations en roep aan op een piek.'
+  - 'Laat 15 m liggen, die is dicht.'
+  expect_en:
+  - 'Kp 5.7 can still rise or fall within hours. NOAA expects Kp 3.7 until 06 UTC and 2.7 to 1.7 during Christmas morning.'
+  - 'In a storm the polar paths get worse and southern paths sometimes get better.'
+  - 'Around sunrise here (about 07:45 UTC) the grey line sweeps over 40 and 80 m towards the Pacific.'
+  expect_nl:
+  - 'Kp 5.7 kan binnen enkele uren nog stijgen of zakken. NOAA verwacht Kp 3.7 tot 06 UTC en 2.7 tot 1.7 tijdens de kerstochtend.'
+  - 'Bij een storm worden de poolpaden slechter en worden zuidelijke paden soms net beter.'
+  - 'Rond zonsopgang hier (ongeveer 07:45 UTC) trekt de greyline over 40 en 80 m naar de Stille Oceaan.'
+  lesson_en: 'A high Kp does not kill DX by itself. At Kp 5.7 my 20 W FT8 signal was still heard on 80 m and 40 m from Japan to the US west coast. And NOAA had forecast Kp 4.3 for this hour: forecasts can underestimate a storm, so trust the number on your screen.'
+  lesson_nl: 'Een hoge Kp maakt DX niet zomaar onmogelijk. Bij Kp 5.7 werd mijn 20 W FT8-signaal op 80 m en 40 m nog gehoord van Japan tot de westkust van de VS. En NOAA had voor dit uur Kp 4.3 voorspeld: voorspellingen kunnen een storm onderschatten, dus vertrouw het getal op je scherm.'
+  conclusion_en: 'First storm of the diary (Kp 5.7) and still a good DX night: with 20 W my FT8 signal was heard worldwide on 80 and 40 m. My four QSOs stayed in Europe (farthest 1349 km). Being heard is not the same as working: call someone who gives CQ.'
+  conclusion_nl: 'Eerste storm van het dagboek (Kp 5.7) en toch een goede DX-nacht: met 20 W werd mijn FT8-signaal op 80 en 40 m wereldwijd gehoord. Mijn vier QSO''s bleven in Europa (verste 1349 km). Gehoord worden is niet hetzelfde als werken: roep iemand aan die CQ geeft.'
+  do_short_en:
+  - '80 m FT8 3.573 and 40 m FT8 7.074 tonight'
+  - 'US west coast and South America: call a CQ'
+  - 'Skip 15 m, it is closed'
+  do_short_nl:
+  - '80 m FT8 3.573 en 40 m FT8 7.074 vannacht'
+  - 'Westkust VS en Zuid-Amerika: roep een CQ aan'
+  - '15 m overslaan, die is dicht'
+  expect_short_en:
+  - 'Kp 5.7 falls to about 3.7 by 06 UTC'
+  - 'Christmas morning quiet, Kp 2.7 to 1.7'
+  - 'Sunrise grey line about 07:45 UTC'
+  expect_short_nl:
+  - 'Kp 5.7 zakt naar ongeveer 3.7 tegen 06 UTC'
+  - 'Kerstochtend rustig, Kp 2.7 tot 1.7'
+  - 'Greyline bij zonsopgang rond 07:45 UTC'
+  followup:
+  - time: '22:49'
+    en: 'Logbook, 80 m FT8 with 20 W, four QSOs between 22:49 and 23:02 UTC: two in Germany (about 380 and 610 km), one in Latvia (about 1350 km) and one in Sweden (about 810 km). Reports between -14 and +8. All in Europe, which is what you can expect when you answer the calls that come in.'
+    nl: 'Logboek, 80 m FT8 met 20 W, vier QSO''s tussen 22:49 en 23:02 UTC: twee in Duitsland (ongeveer 380 en 610 km), een in Letland (ongeveer 1350 km) en een in Zweden (ongeveer 810 km). Rapporten tussen -14 en +8. Allemaal in Europa, wat je mag verwachten als je de oproepen beantwoordt die binnenkomen.'
+    short_en: '80 m FT8, 20 W: four QSOs, Germany, Latvia, Sweden, farthest 1349 km'
+    short_nl: '80 m FT8, 20 W: vier QSO''s, Duitsland, Letland, Zweden, verste 1349 km'
+  - time: '23:01'
+    en: 'PSKreporter (80 m FT8, 20 W, last 15 minutes): 290 reception reports. Europe from Iceland to the Canary Islands, a dense cluster on the US east coast, Texas and the Gulf, a few on the west coast (about 8200 to 8900 km), a row of stations in Japan (about 9400 km), China, India, South-East Asia, Brazil (about 9600 km) and two in Australia (Perth and New South Wales, about 14 200 and 16 600 km, estimated from the map). 1256 active FT8 monitors on 80 m. At Kp 5.7 that is a worldwide signal with 20 W.'
+    nl: 'PSKreporter (80 m FT8, 20 W, laatste 15 minuten): 290 ontvangstrapporten. Europa van IJsland tot de Canarische Eilanden, een dikke tros aan de oostkust van de VS, Texas en de Golf, enkele aan de westkust (ongeveer 8200 tot 8900 km), een rij stations in Japan (ongeveer 9400 km), China, India, Zuidoost-Azië, Brazilië (ongeveer 9600 km) en twee in Australië (Perth en New South Wales, ongeveer 14 200 en 16 600 km, geschat van op de kaart). 1256 actieve FT8-monitors op 80 m. Bij Kp 5.7 is dat een wereldwijd signaal met 20 W.'
+    short_en: '80 m FT8, 20 W: 290 reports, USA, Japan, Brazil, Australia'
+    short_nl: '80 m FT8, 20 W: 290 rapporten, VS, Japan, Brazilië, Australië'
+  - time: '23:07'
+    en: 'PSKreporter, 80 m again: 93 reports in this window. A station in Omsk in Siberia heard me at 4436 km with -6 dB, well above the FT8 limit of about -20 dB. Same spread as 6 minutes earlier, so the band stayed stable.'
+    nl: 'PSKreporter, opnieuw 80 m: 93 rapporten in dit venster. Een station in Omsk in Siberië hoorde mij op 4436 km met -6 dB, ruim boven de FT8-grens van ongeveer -20 dB. Dezelfde spreiding als 6 minuten eerder, dus de band bleef stabiel.'
+    short_en: '80 m FT8, 20 W: Omsk (Siberia) 4436 km at -6 dB'
+    short_nl: '80 m FT8, 20 W: Omsk (Siberië) 4436 km op -6 dB'
+  - time: '23:18'
+    en: 'PSKreporter (40 m FT8, 20 W, last 15 minutes): 91 reception reports, with 2424 active monitors on 40 m, twice as many listeners as on 80 m. Europe, the US from the east to the west coast (California and Oregon), Japan and China, India and South-East Asia. Both low bands carry a 20 W signal across the world tonight; 40 m has the most listeners, 80 m had the longest path in the windows I have.'
+    nl: 'PSKreporter (40 m FT8, 20 W, laatste 15 minuten): 91 ontvangstrapporten, met 2424 actieve monitors op 40 m, tweemaal zoveel luisteraars als op 80 m. Europa, de VS van de oost- tot de westkust (Californië en Oregon), Japan en China, India en Zuidoost-Azië. Beide lage banden dragen vannacht een 20 W-signaal over de wereld; 40 m heeft de meeste luisteraars, 80 m had in de vensters die ik heb het langste pad.'
+    short_en: '40 m FT8, 20 W: 91 reports, USA west coast, Japan, India'
+    short_nl: '40 m FT8, 20 W: 91 rapporten, westkust VS, Japan, India'
+  followup_imgs:
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-24-pskreporter-80m-2301.jpg
+    alt: 'PSKreporter map on 24 December 2026 around 23:01 UTC, 80 m FT8, last 15 minutes: 290 reception reports of ON3VZ in Europe, North America, Japan, China, India, Brazil and Australia'
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-24-pskreporter-80m-2307.jpg
+    alt: 'PSKreporter map on 24 December 2026 around 23:07 UTC, 80 m FT8: 93 reception reports of ON3VZ, a report from Omsk in Siberia at 4436 km with -6 dB'
+  - src: /assets/images/hamclock/diary/hc-diary-2026-12-24-pskreporter-40m-2318.jpg
+    alt: 'PSKreporter map on 24 December 2026 around 23:18 UTC, 40 m FT8, last 15 minutes: 91 reception reports of ON3VZ in Europe, North America from east to west coast, Japan, China and India'
+  reach:
+  - band: 80m
+    km: 16600
+    est: true
+  - band: 40m
+    km: 9000
+    est: true
+  forecast:
+    note_en: 'Based on this HamClock screen (SFI 92, SSN 24, Kp 5.7, DRAP 0) and the NOAA 3-day forecast (issued 24 December, 12:30 UTC): Kp 3.67 on 25 December until 06 UTC, then 2.67 to 1.67 through the morning and 2.0 to 2.67 for the rest of Christmas Day. NOAA expected Kp 4.33 for the hour of this photo and the real value was 5.7. 5 % chance of a minor radio blackout.'
+    note_nl: 'Op basis van dit HamClock-scherm (SFI 92, SSN 24, Kp 5.7, DRAP 0) en de NOAA-verwachting voor drie dagen (uitgegeven 24 december, 12:30 UTC): Kp 3.67 op 25 december tot 06 UTC, daarna 2.67 tot 1.67 in de ochtend en 2.0 tot 2.67 de rest van eerste kerstdag. NOAA verwachtte Kp 4.33 voor het uur van deze foto en de echte waarde was 5.7. 5 % kans op een kleine radio-blackout.'
+    rows:
+    - when: → 08:00
+      band: 80 m
+      en: 'Best DX window: USA, South America and Asia over a dark path, Kp falling'
+      nl: 'Beste DX-venster: VS, Zuid-Amerika en Azië over een donker pad, Kp zakkend'
+    - when: → 08:00
+      band: 40 m
+      en: 'Same, then the grey line at about 07:45 towards VK and ZL'
+      nl: 'Idem, daarna de greyline rond 07:45 richting VK en ZL'
+    - when: 08:00 - 12:00
+      band: 20 m
+      en: Asia and Africa, quiet field (Kp 1.7 to 2.7)
+      nl: Azië en Afrika, rustig veld (Kp 1.7 tot 2.7)
+    - when: 12:00 - 16:00
+      band: 20 m
+      en: North America
+      nl: Noord-Amerika
+    - when: 13:00 - 15:00
+      band: 15 m
+      en: At most briefly, towards the south, as on Saturday
+      nl: Hooguit kort, richting zuid, zoals zaterdag
+    - when: all day
+      band: 10 m
+      en: Probably closed
+      nl: Waarschijnlijk dicht
+      when_nl: hele dag
+    - when: 15:40 →
+      band: 40 m
+      en: Long again after sunset, Kp about 2 to 2.7
+      nl: Na zonsondergang weer ver, Kp ongeveer 2 tot 2.7
+    - when: 21:00 →
+      band: 80 m
+      en: Long paths towards North America again
+      nl: Lange paden naar Noord-Amerika weer open
