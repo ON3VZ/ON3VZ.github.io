@@ -87,7 +87,7 @@ keywords: "SAQ, Grimeton, 17.2 kHz, VLF reception, loop antenna, Spectrum Lab se
   <figcaption>The loop on my roof, the evening before Christmas Eve. Photo: ON3VZ.</figcaption>
 </figure>
 
-<p class="saq-intro">On Christmas Eve 2026, a machine from 1924 sent a Christmas telegram from Sweden to the world. On my roof in Hoboken stood the loop antenna that Eddy, ON5JK, built years ago and passed on to me. At 07:56 UTC a thin dotted line appeared on my screen, and a few minutes later I could hear it too: Morse code, on 17.2 kHz, from Grimeton.</p>
+<p class="saq-intro">On Christmas Eve 2026, a machine from 1924 sent a Christmas telegram from Sweden to the world. On my roof in Hoboken stood the loop antenna that Eddy, ON5JK, built years ago and passed on to me. At 07:56 UTC a thin dotted line appeared on my screen. In the first VVV I only heard "something" in the noise. With a narrow filter it was fine: Morse code, on 17.2 kHz, from Grimeton.</p>
 
 <div class="saq-facts">
   <div><b>17.2 kHz</b><span>lower than most ham radios can tune</span></div>
@@ -269,7 +269,7 @@ keywords: "SAQ, Grimeton, 17.2 kHz, VLF reception, loop antenna, Spectrum Lab se
 </figure>
 
 <h2 id="hear">7. From seeing to hearing</h2>
-<p>I saw SAQ before I heard it. On the screen the dotted line was clear, but in the loudspeaker there was mostly noise. The filter of the profile let through about 300 Hz, and that is a lot of noise for one thin tone.</p>
+<p>I saw SAQ before I could really hear it. On the screen the dotted line was clear, but the first VVV was hard to make out: I heard "something", and mostly noise. The filter of the profile let through about 300 Hz, and that is a lot of noise for one thin tone.</p>
 <div class="saq-box saq-steps">
   <p class="saq-box-label">What made the difference: a narrow filter</p>
   <ol>
@@ -281,7 +281,7 @@ keywords: "SAQ, Grimeton, 17.2 kHz, VLF reception, loop antenna, Spectrum Lab se
 </div>
 <figure class="saq-fig">
   <img src="/assets/images/saq/saq-2026-12-24-0800-narrow-filter.jpg" alt="Spectrum Lab at 08:00 UTC with a narrow audio filter around 650 Hz while the Christmas telegram is being sent" loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 10</span> 08:00 UTC, the telegram has started. Compare the narrow bright band on the right with Fig. 9. From this moment I could hear the Morse. Screenshot: ON3VZ.</figcaption>
+  <figcaption><span class="saq-figno">Fig. 10</span> 08:00 UTC, the telegram has started. Compare the narrow bright band on the right with Fig. 9. With this filter I could hear the Morse. Screenshot: ON3VZ.</figcaption>
 </figure>
 <p>And then there it was: a soft tone, going on and off, in the calm rhythm of a hand on a key. Not a big signal. Just someone in Sweden, a machine of more than a hundred years old, and a wooden frame with 25 turns of wire on my roof.</p>
 

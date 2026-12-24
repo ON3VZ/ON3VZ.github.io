@@ -550,7 +550,7 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
   <ul>
     <li><strong>107 cm explained.</strong> The four 56 cm arms are glued against the sides of the 50 mm block like a pinwheel, so each arm end lies 535 mm from the centre: 1070 mm tip to tip, exactly the 107 cm Eddy mentions.</li>
     <li><strong>The block is as deep as the tube is wide.</strong> The two long laths sit on the front and back of the block, and the 35 to 36 mm mast tube is clamped between them. Laths, block and tube form one sandwich.</li>
-    <li><strong>Calculation and measurement agree.</strong> The coil formula gives about 1.33 mH, Eddy measured 1.6 mH. With 60 nF plus coax and wiring, both land near 17.2 kHz. The measured curve corresponds to a loaded Q of about 8, so roughly 2 kHz of bandwidth: wide enough to be forgiving, narrow enough to block hum and other stations.</li>
+    <li><strong>Calculate first, then measure.</strong> The coil formula gives about 1.33 mH, Eddy measured 1.6 mH. With 60 nF that works out at about 17.8 kHz and 16.2 kHz. The peak Eddy measured lies in between, at 17.2 kHz, and that measurement counts. The measured curve corresponds to a loaded Q of about 8, so roughly 2 kHz of bandwidth: wide enough to be forgiving, narrow enough to block hum and other stations.</li>
   </ul>
 </div>
 
@@ -586,7 +586,7 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
 <tr><td>Loaded quality factor Q (from the -20 dB points)</td><td>(about 8)</td><td>derived</td></tr>
 <tr><td>-3 dB bandwidth = f0 / Q</td><td>(about 2 kHz)</td><td>derived</td></tr>
 <tr><td>Loop output impedance</td><td>about 2 kohm</td><td>source</td></tr></table></div>
-<p><b>Conclusion.</b> The calculated 1.33 mH and the measured 1.6 mH are close enough for a coil on a wooden frame and hobby instruments. With 60 nF plus the capacitance of coax and wiring, the resonance lands around 17 kHz in both cases. Hence Eddy's rule: <b>calculate as a starting point, tune by measuring</b>.</p>
+<p><b>Conclusion.</b> The calculated 1.33 mH and the measured 1.6 mH differ by about 20 percent. With 60 nF they give about 17.8 kHz and 16.2 kHz, while the curve Eddy measured peaks at 17.2 kHz. Hence Eddy's rule: <b>calculate as a starting point, tune by measuring</b>.</p>
 
 <h3>4. Bill of materials</h3>
 <div class="saq-tablewrap"><table><tr><th>Item</th><th>Qty</th><th>Description</th><th>Material / size</th><th>Origin</th></tr>
@@ -706,18 +706,18 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
 <div class="saq-tablewrap"><table><tr><th>Part</th><th>What it does</th><th>Connections</th></tr>
 <tr><td>Loop and amplifier box</td><td>The loop picks up the magnetic field and is tuned by 60 nF. The FET stage after it buffers the signal. Its DC power arrives through the coax.</td><td>BNC socket (female) under the aluminium box</td></tr>
 <tr><td>20 m RG-58 coax</td><td>Signal goes down, DC goes up.</td><td>BNC plug at both ends. Fits the amplifier box and the blue box without adapters.</td></tr>
-<tr><td>Blue box</td><td>Probably a bias-T: puts the DC of the adapter on the coax and keeps it away from the output.</td><td>BNC socket in, DC jack, fixed black cable out</td></tr>
+<tr><td>Blue box</td><td>A bias-T: puts the DC of the adapter on the coax and keeps it away from the output.</td><td>BNC socket in, DC jack, fixed black cable out</td></tr>
 <tr><td>Copper tube</td><td>Probably Eddy's 600 / 10,000 ohm transformer: steps up the voltage and isolates the loop from the PC.</td><td>BNC plug in, RCA splitter out</td></tr>
 <tr><td>Grey cable</td><td>Two RCA plugs to one 3.5 mm plug.</td><td>Splitter on the tube, sound card</td></tr>
 <tr><td>USB sound card</td><td>Digitises the signal. My laptop has only a combined headset jack, which is no clean microphone input, so I add a USB card with a mic input.</td><td>3.5 mm plug in, USB to the laptop</td></tr>
-<tr><td>Adapter</td><td>9 to 12 V DC for the amplifier.</td><td>DC jack of the blue box</td></tr></table></div>
+<tr><td>Adapter</td><td>DC for the amplifier. Eddy's article gives 9 to 12 V; my adapter is 15 V.</td><td>DC jack of the blue box</td></tr></table></div>
 
 <h3>Check before you connect the antenna</h3>
 <div class="saq-box saq-steps">
   <p class="saq-box-label">Four checks, five minutes</p>
   <ol>
     <li><strong>Read the adapter label.</strong> You need 9 to 12 V DC (a straight line with a dashed line under it, not a wave). The polarity symbol should show plus on the centre pin. The plug is usually 5.5 mm outside and 2.1 mm inside. Do not force it if it does not fit.</li>
-    <li><strong>Measure the DC at the blue box.</strong> Leave the antenna coax disconnected. Plug the adapter into the DC jack and into the mains. Set the multimeter to DC volts (20 V range). Put the red probe on the centre pin of the BNC socket and the black probe on its metal ring. Expect 9 to 12 V. Then measure the same way on the BNC at the end of the black cable: expect about 0 V. If it is the other way round, the box sits the other way round, so stop and ask Eddy.</li>
+    <li><strong>Measure the DC at the blue box.</strong> Leave the antenna coax disconnected. Plug the adapter into the DC jack and into the mains. Set the multimeter to DC volts (20 V range). Put the red probe on the centre pin of the BNC socket and the black probe on its metal ring. Expect roughly the voltage of your adapter (I measured 14.7 V with a 15 V adapter). Then measure the same way on the BNC at the end of the black cable: expect about 0 V. If it is the other way round, the box sits the other way round, so stop and ask Eddy.</li>
     <li><strong>Measure the copper tube.</strong> Multimeter on ohms, adapter disconnected. Between the centre pin of the BNC and its outer ring a transformer winding shows tens of ohms. Between the centre pin of the RCA socket and its outer ring expect hundreds of ohms to a few kilo-ohms. No reading at all means a capacitor or a DC block instead, and 0 ohm means a straight through adapter.</li>
     <li><strong>Use one RCA plug only.</strong> The microphone input of a sound card is mono. On a 3.5 mm plug the tip is the left channel and the ring is the right channel, and on many cards the ring carries the microphone bias voltage. Put only the white (left) RCA plug in the splitter, so the signal reaches the tip only. If you see no noise at all in Spectrum Lab, try the red one instead.</li>
   </ol>
@@ -1256,7 +1256,7 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
   <ul>
     <li><strong>De 107 cm verklaard.</strong> De vier armen van 56 cm zijn als een molenwiek tegen de zijden van het blok van 50 mm gelijmd, dus elk armuiteinde ligt op 535 mm van het centrum: 1070 mm van punt tot punt, precies de 107 cm die Eddy noemt.</li>
     <li><strong>Het blok is even diep als de buis breed.</strong> De twee lange latten zitten voor en achter het blok, en de mastbuis van 35 tot 36 mm zit ertussen geklemd. Latten, blok en buis vormen één sandwich.</li>
-    <li><strong>Berekening en meting kloppen.</strong> De spoelformule geeft ongeveer 1,33 mH, Eddy mat 1,6 mH. Met 60 nF plus coax en bedrading komen beide uit bij ongeveer 17,2 kHz. De gemeten curve komt overeen met een belaste Q van ongeveer 8, dus zo'n 2 kHz bandbreedte: breed genoeg om vergevingsgezind te zijn, smal genoeg om brom en andere zenders tegen te houden.</li>
+    <li><strong>Eerst berekenen, dan meten.</strong> De spoelformule geeft ongeveer 1,33 mH, Eddy mat 1,6 mH. Met 60 nF kom je dan uit op ongeveer 17,8 kHz en 16,2 kHz. De piek die Eddy gemeten heeft, ligt ertussen, op 17,2 kHz, en die meting telt. De gemeten curve komt overeen met een belaste Q van ongeveer 8, dus zo'n 2 kHz bandbreedte: breed genoeg om vergevingsgezind te zijn, smal genoeg om brom en andere zenders tegen te houden.</li>
   </ul>
 </div>
 
@@ -1292,7 +1292,7 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
 <tr><td>Belaste kwaliteitsfactor Q (uit de -20 dB-punten)</td><td>(ongeveer 8)</td><td>afgeleid</td></tr>
 <tr><td>-3 dB bandbreedte = f0 / Q</td><td>(ongeveer 2 kHz)</td><td>afgeleid</td></tr>
 <tr><td>Uitgangsimpedantie van het raam</td><td>ongeveer 2 kohm</td><td>bron</td></tr></table></div>
-<p><b>Conclusie.</b> De berekende 1,33 mH en de gemeten 1,6 mH liggen dicht genoeg bij elkaar voor een spoel met houten frame en meetinstrumenten uit de hobbyhoek. Met 60 nF plus de capaciteit van coax en bedrading landt de resonantie in beide gevallen rond 17 kHz. Daarom geldt de regel van Eddy: <b>bereken als startpunt, regel af door te meten</b>.</p>
+<p><b>Conclusie.</b> De berekende 1,33 mH en de gemeten 1,6 mH verschillen ongeveer 20 procent. Met 60 nF geven ze ongeveer 17,8 kHz en 16,2 kHz, terwijl de curve die Eddy gemeten heeft op 17,2 kHz piekt. Daarom geldt de regel van Eddy: <b>bereken als startpunt, regel af door te meten</b>.</p>
 
 <h3>4. Stuklijst</h3>
 <div class="saq-tablewrap"><table><tr><th>Pos</th><th>Aantal</th><th>Omschrijving</th><th>Materiaal / maat</th><th>Herkomst</th></tr>
@@ -1412,18 +1412,18 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
 <div class="saq-tablewrap"><table><tr><th>Onderdeel</th><th>Wat het doet</th><th>Aansluitingen</th></tr>
 <tr><td>Raam en versterkerdoos</td><td>Het raam vangt het magnetische veld op en wordt afgestemd met 60 nF. De FET-trap erna buffert het signaal. De gelijkspanning komt via de coax binnen.</td><td>BNC-bus (female) onder de aluminium doos</td></tr>
 <tr><td>Coax RG-58, 20 m</td><td>Het signaal gaat naar beneden, de gelijkspanning naar boven.</td><td>BNC-stekker aan beide kanten. Past zonder tussenstukken op de versterkerdoos en op het blauwe doosje.</td></tr>
-<tr><td>Blauw doosje</td><td>Waarschijnlijk een bias-T: zet de gelijkspanning van de adapter op de coax en houdt ze weg van de uitgang.</td><td>BNC-bus in, DC-bus, vaste zwarte kabel uit</td></tr>
+<tr><td>Blauw doosje</td><td>Een bias-T: zet de gelijkspanning van de adapter op de coax en houdt ze weg van de uitgang.</td><td>BNC-bus in, DC-bus, vaste zwarte kabel uit</td></tr>
 <tr><td>Koperen buis</td><td>Waarschijnlijk Eddy's transformator van 600 / 10.000 ohm: transformeert de spanning op en scheidt het raam galvanisch van de pc.</td><td>BNC-stekker in, RCA-splitter uit</td></tr>
 <tr><td>Grijze kabel</td><td>Twee RCA-pluggen naar een 3,5 mm plug.</td><td>Splitter op de buis, geluidskaart</td></tr>
 <tr><td>USB-geluidskaart</td><td>Digitaliseert het signaal. Mijn laptop heeft enkel een gecombineerde headset-aansluiting, geen propere microfooningang, dus voeg ik een USB-kaart met micingang toe.</td><td>3,5 mm plug in, USB naar de laptop</td></tr>
-<tr><td>Adapter</td><td>9 tot 12 V gelijkspanning voor de versterker.</td><td>DC-bus van het blauwe doosje</td></tr></table></div>
+<tr><td>Adapter</td><td>Gelijkspanning voor de versterker. Het artikel van Eddy geeft 9 à 12 V; mijn adapter is 15 V.</td><td>DC-bus van het blauwe doosje</td></tr></table></div>
 
 <h3>Controleer voor je de antenne aansluit</h3>
 <div class="saq-box saq-steps">
   <p class="saq-box-label">Vier controles, vijf minuten</p>
   <ol>
     <li><strong>Lees het label van de adapter.</strong> Je hebt 9 tot 12 V gelijkspanning (DC) nodig: een rechte streep met een stippellijn eronder, geen golfje. Het polariteitssymbool moet plus aan de middenpin tonen. De plug is meestal 5,5 mm buiten en 2,1 mm binnen. Forceer niets als hij niet past.</li>
-    <li><strong>Meet de gelijkspanning aan het blauwe doosje.</strong> Laat de coax naar de antenne losgekoppeld. Steek de adapter in de DC-bus en in het stopcontact. Zet de multimeter op gelijkspanning (DC, bereik 20 V). Rode meetpen op de middenpin van de BNC-bus, zwarte meetpen op de metalen rand. Verwacht 9 tot 12 V. Meet daarna op dezelfde manier op de BNC aan het einde van de zwarte kabel: daar verwacht je ongeveer 0 V. Is het omgekeerd, dan zit het doosje omgekeerd. Stop dan en vraag het aan Eddy.</li>
+    <li><strong>Meet de gelijkspanning aan het blauwe doosje.</strong> Laat de coax naar de antenne losgekoppeld. Steek de adapter in de DC-bus en in het stopcontact. Zet de multimeter op gelijkspanning (DC, bereik 20 V). Rode meetpen op de middenpin van de BNC-bus, zwarte meetpen op de metalen rand. Verwacht ongeveer de spanning van je adapter (ik mat 14,7 V met een adapter van 15 V). Meet daarna op dezelfde manier op de BNC aan het einde van de zwarte kabel: daar verwacht je ongeveer 0 V. Is het omgekeerd, dan zit het doosje omgekeerd. Stop dan en vraag het aan Eddy.</li>
     <li><strong>Meet de koperen buis.</strong> Multimeter op ohm, adapter losgekoppeld. Tussen de middenpin van de BNC en de buitenring toont een transformatorwikkeling enkele tientallen ohm. Tussen de middenpin van de RCA-bus en de buitenring verwacht je honderden ohm tot enkele kilo-ohm. Helemaal niets meten wijst op een condensator of DC-blokker, en 0 ohm op een rechte doorverbinding.</li>
     <li><strong>Gebruik maar een RCA-plug.</strong> De microfooningang van een geluidskaart is mono. Op een 3,5 mm plug is de tip het linkerkanaal en de ring het rechterkanaal, en op veel kaarten voert de ring de microfoonvoeding (bias). Steek enkel de witte (linker) RCA-plug in de splitter, zodat het signaal alleen de tip bereikt. Zie je geen enkele ruis in Spectrum Lab, probeer dan de rode.</li>
   </ol>
