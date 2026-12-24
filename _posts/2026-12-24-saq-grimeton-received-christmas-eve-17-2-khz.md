@@ -131,23 +131,24 @@ keywords: "SAQ, Grimeton, 17.2 kHz, VLF reception, loop antenna, Spectrum Lab se
     <tr><td>Christmas telegram</td><td>from 08:00 UTC</td></tr>
     <tr><td>Report</td><td>RST 449, with a narrow filter</td></tr>
     <tr><td>Location</td><td>Hoboken, Antwerp, Belgium, JO21EE</td></tr>
-    <tr><td>Antenna</td><td>tuned loop, 107 cm square, 25 turns, with amplifier, built by ON5JK</td></tr>
+    <tr><td>Antenna</td><td>tuned loop, 107 cm from tip to tip, 25 turns, with amplifier, built by ON5JK</td></tr>
     <tr><td>Receiver</td><td>USB sound card and laptop with Spectrum Lab, no radio</td></tr>
   </tbody>
 </table>
 </div>
-<p>RST 449 means: I could follow most of it, the signal was fairly weak, and the tone was clean. It was not a loud signal. But it was mine.</p>
+<p>RST 449 means: readable with little difficulty, a fair signal, and a clean tone. It was not a loud signal. But it was mine.</p>
 
 <h2 id="roof">2. The loop on the roof</h2>
 <figure class="saq-fig saq-narrow">
   <img src="/assets/images/saq/saq-loop-roof-dusk.jpg" alt="ON5JK's wooden square loop antenna on a flat roof at dusk, standing in a steel tube on a granite parasol base" loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 2</span> Eddy's loop on my flat roof. A granite parasol base with a steel tube holds it, so it needs no drilling and it can still be turned. Photo: ON3VZ.</figcaption>
+  <figcaption><span class="saq-figno">Fig. 2</span> Eddy's loop on my flat roof. A granite parasol base with a steel tube holds it, so it needs no drilling and it can still be turned. On this photo of 23 December it still points in the wrong direction. Photo: ON3VZ.</figcaption>
 </figure>
 <p>The loop stands in the steel tube of a granite parasol base. That gives three things at once: weight, a tube of the right kind, and the freedom to turn the antenna by hand.</p>
 <ul>
   <li><strong>Direction:</strong> a loop hears best along its edge, not through its open face. From Hoboken, Grimeton lies at about 35 degrees. So the horizontal slats of the frame point to 35 degrees, which is about 32 degrees on a magnetic compass here.</li>
   <li><strong>Compass:</strong> hold it in line with the horizontal slats, at least a metre away from the steel tube. Metal pulls the needle.</li>
   <li><strong>Mark it:</strong> once it is right, draw a line across the tube and the base. After a windy night you see at once whether it has moved.</li>
+  <li><strong>It matters:</strong> 20 degrees off costs only about 6 percent of the voltage. A quarter turn off costs almost everything, and that happened to me, in spite of the compass. So check the direction on your screen too, with the naval stations of chapter 5.</li>
 </ul>
 <p>It is a normal city roof, with a chimney, my VHF antenna, solar panels and an air conditioning unit. Far from ideal for 17.2 kHz, and still it worked.</p>
 
@@ -217,7 +218,7 @@ keywords: "SAQ, Grimeton, 17.2 kHz, VLF reception, loop antenna, Spectrum Lab se
 </div>
 
 <h2 id="test">5. Testing before the day</h2>
-<p>SAQ is on the air only a few times a year, so you cannot use it for testing. Luckily there are neighbours that transmit almost all the time: naval stations that talk to submarines on VLF. If you see them, your whole chain works.</p>
+<p>SAQ is on the air only a few times a year, so you cannot use it for testing. Luckily there are neighbours that transmit almost all the time: naval stations that send messages to submarines on VLF. If you see them, your whole chain works.</p>
 <figure class="saq-fig">
   <img src="/assets/images/saq/saq-2026-12-23-vlf-test.jpg" alt="Waterfall from 13 to 21 kHz on the evening of 23 December with wide bands at 19.6 and 20.9 kHz" loading="lazy">
   <figcaption><span class="saq-figno">Fig. 7</span> The evening before, 17:21 UTC. The wide bands at 19.6 kHz (GBZ, United Kingdom) and 20.9 kHz (FTA, France) proved that everything worked. The thin lines, 100 Hz apart, are interference. Screenshot: ON3VZ.</figcaption>
@@ -243,6 +244,9 @@ keywords: "SAQ, Grimeton, 17.2 kHz, VLF reception, loop antenna, Spectrum Lab se
     <tr><td>07:42</td><td>Cooling</td></tr>
     <tr><td>07:43</td><td>The antenna is connected</td></tr>
     <tr><td>07:45</td><td>SAQ starts sending <code>VVV DE SAQ</code></td></tr>
+    <tr><td>07:46</td><td>Nothing on my own screen yet</td></tr>
+    <tr><td>07:50</td><td>SAQ is visible on the WebSDR of Twente, but not on my screen</td></tr>
+    <tr><td>07:51 to 07:55</td><td>I turn the loop a quarter turn</td></tr>
     <tr><td><strong>07:56</strong></td><td><strong>SAQ on my own screen</strong></td></tr>
     <tr><td>07:57</td><td>Marker placed exactly on the signal</td></tr>
     <tr><td><strong>08:00</strong></td><td><strong>The Christmas telegram begins</strong></td></tr>
@@ -263,9 +267,15 @@ keywords: "SAQ, Grimeton, 17.2 kHz, VLF reception, loop antenna, Spectrum Lab se
   <figcaption><span class="saq-figno">Fig. 8</span> Stills from the live stream of 24 December 2026, cropped and brightened. Images: Alexander Grimeton Friendship Association.</figcaption>
 </figure>
 <h3>And on my side</h3>
+<p>At first I saw nothing. On the WebSDR of the University of Twente, a receiver you use over the internet, SAQ was there, so the transmitter was working. JXN from Norway was strong there too, but missing on my screen, while GBZ from the United Kingdom was strong on mine. My loop was about a quarter turn off.</p>
+<p>I turned it, and at 07:56 UTC there was a thin dotted line, right next to a line of interference. JXN was there too, and GBZ was gone. Interference runs on, but this line was interrupted: that was Morse code.</p>
+<figure class="saq-fig saq-narrow">
+  <img src="/assets/images/saq/saq-2026-12-24-before-after-turning.jpg" alt="Two waterfalls: at 07:46 UTC GBZ is visible but SAQ and JXN are not, at 07:56 UTC SAQ and JXN are visible and GBZ is gone" loading="lazy">
+  <figcaption><span class="saq-figno">Fig. 9</span> My screen before and after turning the loop, 24 December 2026. The dotted line at the arrow is SAQ. The straight lines are interference, including the one right next to SAQ. Screenshots: ON3VZ.</figcaption>
+</figure>
 <figure class="saq-fig">
   <img src="/assets/images/saq/saq-2026-12-24-0757-waterfall.jpg" alt="Full Spectrum Lab screen at 07:57 UTC with the red marker on SAQ and the bands of JXN, FTA and HWU" loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 9</span> 07:57 UTC. The red marker sits on SAQ. JXN, FTA and HWU are there as well. The narrow part on the right shows the audio after the filter. Screenshot: ON3VZ.</figcaption>
+  <figcaption><span class="saq-figno">Fig. 10</span> 07:57 UTC. The clock on the waterfall shows Belgian time, one hour later. The red marker sits on SAQ. JXN, FTA and HWU are there as well. The narrow part on the right shows the audio after the filter. Screenshot: ON3VZ.</figcaption>
 </figure>
 
 <h2 id="hear">7. From seeing to hearing</h2>
@@ -281,7 +291,7 @@ keywords: "SAQ, Grimeton, 17.2 kHz, VLF reception, loop antenna, Spectrum Lab se
 </div>
 <figure class="saq-fig">
   <img src="/assets/images/saq/saq-2026-12-24-0800-narrow-filter.jpg" alt="Spectrum Lab at 08:00 UTC with a narrow audio filter around 650 Hz while the Christmas telegram is being sent" loading="lazy">
-  <figcaption><span class="saq-figno">Fig. 10</span> 08:00 UTC, the telegram has started. Compare the narrow bright band on the right with Fig. 9. With this filter I could hear the Morse. Screenshot: ON3VZ.</figcaption>
+  <figcaption><span class="saq-figno">Fig. 11</span> 08:00 UTC, the telegram has started. Compare the narrow bright band on the right with Fig. 10. With this filter I could hear the Morse. Screenshot: ON3VZ.</figcaption>
 </figure>
 <p>And then there it was: a soft tone, going on and off, in the calm rhythm of a hand on a key. Not a big signal. Just someone in Sweden, a machine of more than a hundred years old, and a wooden frame with 25 turns of wire on my roof.</p>
 
@@ -293,7 +303,7 @@ keywords: "SAQ, Grimeton, 17.2 kHz, VLF reception, loop antenna, Spectrum Lab se
     <li>Voltages measured before the sound card is connected.</li>
     <li>Sound card at 48000 Hz, enhancements off.</li>
     <li>Spectrum Lab with the SAQ profile, saved under your own name.</li>
-    <li>A naval station visible the evening before.</li>
+    <li>A naval station visible the evening before. In Belgium: if you see GBZ but not JXN, look at the WebSDR of Twente. If JXN is there, your loop probably points the wrong way.</li>
     <li>Everything ready half an hour early. Then: first see, then narrow the filter, then hear.</li>
     <li>Send your report, also if you heard nothing.</li>
   </ul>
