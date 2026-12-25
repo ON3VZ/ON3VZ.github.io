@@ -716,5 +716,17 @@
     "mode": "FT8",
     "freq": "7.075831",
     "rst": "-13"
+  },
+  {
+    "id": "it9hjj-p-2026-12-05",
+    "image": "/assets/images/qsl/it9hjj-p-2026-12-05.jpg",
+    "fromCall": "IT9HJJ/P",
+    "country": "Italy",
+    "continent": "Europe",
+    "date": "2026-12-05",
+    "time": "11:09z",
+    "band": "15m",
+    "mode": "SSB",
+    "rst": "59"
   }
 ]
