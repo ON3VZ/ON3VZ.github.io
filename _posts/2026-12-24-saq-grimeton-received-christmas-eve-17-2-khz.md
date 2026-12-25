@@ -162,7 +162,7 @@ keywords: "SAQ, Grimeton, 17.2 kHz, VLF reception, loop antenna, Spectrum Lab se
   <li><strong>Loop and amplifier</strong> on the roof.</li>
   <li><strong>20 metres of RG-58</strong> with BNC plugs, down to the shack.</li>
   <li><strong>The blue box</strong>, indoors. It sends the supply voltage up the same coax and passes the signal on to the laptop. This is called a bias-T.</li>
-  <li><strong>The copper tube</strong>, probably an audio transformer between antenna and sound card.</li>
+  <li><strong>The copper tube</strong>, with an old microphone transformer inside (600 ohm to about 10 kilohm). The low side faces the antenna, the high side the sound card, so the signal voltage goes up.</li>
   <li><strong>USB sound card</strong>, microphone input, and the laptop.</li>
 </ol>
 <figure class="saq-fig">
