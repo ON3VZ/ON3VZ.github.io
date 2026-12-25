@@ -729,5 +729,20 @@
     "band": "15m",
     "mode": "SSB",
     "rst": "59"
+  },
+  {
+    "id": "ea5pg-2026-12-25",
+    "image": "/assets/images/qsl/ea5pg-2026-12-25.jpg",
+    "fromCall": "EA5PG",
+    "fromName": "Fernando",
+    "qth": "San Vicente del Raspeig, IM98RJ",
+    "country": "Spain",
+    "continent": "Europe",
+    "date": "2026-12-25",
+    "time": "17:25z",
+    "band": "40m",
+    "mode": "FT4",
+    "freq": "7.048135",
+    "rst": "-04"
   }
 ]
