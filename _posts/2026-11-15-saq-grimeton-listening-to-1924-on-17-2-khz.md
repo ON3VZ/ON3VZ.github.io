@@ -208,7 +208,7 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
 <p>At 17.2 kHz a quarter wave antenna would be more than 4 km high. That is impossible, so Alexanderson designed a <strong>multiple tuned antenna</strong>:</p>
 <ul>
   <li><strong>Six steel towers of 127 m</strong>, each with a 46 m cross arm. They were the highest structures in Sweden for decades.</li>
-  <li>Between the towers run <strong>eight horizontal wires</strong> (originally twelve), about <strong>2.3 km</strong> from the first to the last tower.</li>
+  <li>Between the towers run <strong>eight horizontal wires</strong> (originally twelve), almost <strong>2 km</strong> from the first to the last tower.</li>
   <li>The horizontal wires mainly distribute the energy. The radiation comes from a <strong>vertical wire at each tower</strong>, with a large tuning coil at its base.</li>
   <li>Underground lies a <strong>ground network of about 200 km of copper wire</strong>. A good ground is essential.</li>
   <li>The antenna is fine tuned with a variometer (an adjustable coil) in the transmitter hall.</li>
@@ -681,7 +681,7 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
 <!--BP-END-->
 
 <h2 id="en-chain">B. My receive chain, wired step by step</h2>
-<p>Alongside the loop came a handful of loose parts: a blue box, a copper tube, a splitter, a grey cable and a wall adapter. This is how I connect them, from the antenna to the laptop. Fig. A4 shows the chain and the photos show the real parts. A question mark means that it is my reading of a part. I confirm those by measuring before I connect the antenna, see the checks below.</p>
+<p>Alongside the loop came a handful of loose parts: a blue box, a copper tube, a splitter, a grey cable and a wall adapter. This is how I connect them, from the antenna to the laptop. Fig. A4 shows the chain and the photos show the real parts. I measure before I connect the antenna, see the checks below.</p>
 <figure class="saq-fig">
   <img src="/assets/images/saq/saq-chain-en.svg" alt="Schematic of the receive chain: loop antenna, amplifier box, 20 m coax, blue bias-T box, copper tube, grey cable, USB sound card and laptop, with the adapter feeding DC power up the coax" loading="lazy">
   <figcaption><span class="saq-figno">Fig. A4</span> The receive chain as wired at ON3VZ. Solid green: signal. Dashed amber: DC power for the amplifier, which travels up the same coax. Drawing: ON3VZ.</figcaption>
@@ -707,7 +707,7 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
 <tr><td>Loop and amplifier box</td><td>The loop picks up the magnetic field and is tuned by 60 nF. The FET stage after it buffers the signal. Its DC power arrives through the coax.</td><td>BNC socket (female) under the aluminium box</td></tr>
 <tr><td>20 m RG-58 coax</td><td>Signal goes down, DC goes up.</td><td>BNC plug at both ends. Fits the amplifier box and the blue box without adapters.</td></tr>
 <tr><td>Blue box</td><td>A bias-T: puts the DC of the adapter on the coax and keeps it away from the output.</td><td>BNC socket in, DC jack, fixed black cable out</td></tr>
-<tr><td>Copper tube</td><td>Probably Eddy's 600 / 10,000 ohm transformer: steps up the voltage and isolates the loop from the PC.</td><td>BNC plug in, RCA splitter out</td></tr>
+<tr><td>Copper tube</td><td>Eddy's 600 / 10,000 ohm microphone transformer: steps up the voltage and isolates the loop from the PC.</td><td>BNC plug in, RCA splitter out</td></tr>
 <tr><td>Grey cable</td><td>Two RCA plugs to one 3.5 mm plug.</td><td>Splitter on the tube, sound card</td></tr>
 <tr><td>USB sound card</td><td>Digitises the signal. My laptop has only a combined headset jack, which is no clean microphone input, so I add a USB card with a mic input.</td><td>3.5 mm plug in, USB to the laptop</td></tr>
 <tr><td>Adapter</td><td>DC for the amplifier. Eddy's article gives 9 to 12 V; my adapter is 15 V.</td><td>DC jack of the blue box</td></tr></table></div>
@@ -1387,7 +1387,7 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
 <!--BP-END-->
 
 <h2 id="nl-chain">B. Mijn ontvangstketen, stap voor stap aangesloten</h2>
-<p>Bij het raam zat een handvol losse onderdelen: een blauw doosje, een koperen buis, een splitter, een grijze kabel en een stekkervoeding. Zo sluit ik ze aan, van de antenne tot de laptop. Fig. A4 toont de keten en de foto's tonen de echte onderdelen. Een vraagteken betekent dat het mijn lezing van een onderdeel is. Die bevestig ik door te meten voor ik de antenne aansluit, zie de controles hieronder.</p>
+<p>Bij het raam zat een handvol losse onderdelen: een blauw doosje, een koperen buis, een splitter, een grijze kabel en een stekkervoeding. Zo sluit ik ze aan, van de antenne tot de laptop. Fig. A4 toont de keten en de foto's tonen de echte onderdelen. Ik meet eerst voor ik de antenne aansluit, zie de controles hieronder.</p>
 <figure class="saq-fig">
   <img src="/assets/images/saq/saq-chain-nl.svg" alt="Schema van de ontvangstketen: raamantenne, versterkerdoos, coax van 20 m, blauwe bias-T-doos, koperen buis, grijze kabel, USB-geluidskaart en laptop, met de adapter die gelijkspanning via de coax naar boven voedt" loading="lazy">
   <figcaption><span class="saq-figno">Fig. A4</span> De ontvangstketen zoals aangesloten bij ON3VZ. Volle groene lijn: signaal. Gestippeld oranje: gelijkspanning voor de versterker, die via dezelfde coax naar boven gaat. Tekening: ON3VZ.</figcaption>
@@ -1413,7 +1413,7 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
 <tr><td>Raam en versterkerdoos</td><td>Het raam vangt het magnetische veld op en wordt afgestemd met 60 nF. De FET-trap erna buffert het signaal. De gelijkspanning komt via de coax binnen.</td><td>BNC-bus (female) onder de aluminium doos</td></tr>
 <tr><td>Coax RG-58, 20 m</td><td>Het signaal gaat naar beneden, de gelijkspanning naar boven.</td><td>BNC-stekker aan beide kanten. Past zonder tussenstukken op de versterkerdoos en op het blauwe doosje.</td></tr>
 <tr><td>Blauw doosje</td><td>Een bias-T: zet de gelijkspanning van de adapter op de coax en houdt ze weg van de uitgang.</td><td>BNC-bus in, DC-bus, vaste zwarte kabel uit</td></tr>
-<tr><td>Koperen buis</td><td>Waarschijnlijk Eddy's transformator van 600 / 10.000 ohm: transformeert de spanning op en scheidt het raam galvanisch van de pc.</td><td>BNC-stekker in, RCA-splitter uit</td></tr>
+<tr><td>Koperen buis</td><td>Eddy's microfoontransformator van 600 / 10.000 ohm: transformeert de spanning op en scheidt het raam galvanisch van de pc.</td><td>BNC-stekker in, RCA-splitter uit</td></tr>
 <tr><td>Grijze kabel</td><td>Twee RCA-pluggen naar een 3,5 mm plug.</td><td>Splitter op de buis, geluidskaart</td></tr>
 <tr><td>USB-geluidskaart</td><td>Digitaliseert het signaal. Mijn laptop heeft enkel een gecombineerde headset-aansluiting, geen propere microfooningang, dus voeg ik een USB-kaart met micingang toe.</td><td>3,5 mm plug in, USB naar de laptop</td></tr>
 <tr><td>Adapter</td><td>Gelijkspanning voor de versterker. Het artikel van Eddy geeft 9 à 12 V; mijn adapter is 15 V.</td><td>DC-bus van het blauwe doosje</td></tr></table></div>
