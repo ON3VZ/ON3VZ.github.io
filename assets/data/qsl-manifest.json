@@ -744,5 +744,19 @@
     "mode": "FT4",
     "freq": "7.048135",
     "rst": "-04"
+  },
+  {
+    "id": "saq-2026-12-24",
+    "image": "/assets/images/qsl/saq-2026-12-24.jpg",
+    "fromCall": "SAQ",
+    "fromName": "Grimeton Radio Station",
+    "qth": "Grimeton",
+    "country": "Sweden",
+    "continent": "Europe",
+    "date": "2026-12-24",
+    "time": "07:56z",
+    "band": "VLF",
+    "mode": "CW",
+    "freq": "0.0172"
   }
 ]
