@@ -916,7 +916,7 @@ keywords: "SAQ, Grimeton, VLF, 17.2 kHz, Alexanderson alternator, loop antenna, 
 <p>Op 17,2 kHz zou een kwartgolfantenne meer dan 4 km hoog zijn. Dat kan niet, dus ontwierp Alexanderson een <strong>meervoudig afgestemde antenne</strong> (multiple tuned antenna):</p>
 <ul>
   <li><strong>Zes stalen torens van 127 m</strong>, elk met een dwarsarm van 46 m. Ze waren decennialang de hoogste bouwwerken van Zweden.</li>
-  <li>Tussen de torens lopen <strong>acht horizontale draden</strong> (oorspronkelijk twaalf), ongeveer <strong>2,3 km</strong> van de eerste tot de laatste toren.</li>
+  <li>Tussen de torens lopen <strong>acht horizontale draden</strong> (oorspronkelijk twaalf), bijna <strong>2 km</strong> van de eerste tot de laatste toren.</li>
   <li>De horizontale draden verdelen vooral de energie. De straling komt van een <strong>verticale draad aan elke toren</strong>, met onderaan een grote afstemspoel.</li>
   <li>Onder de grond ligt een <strong>aardnet van ongeveer 200 km koperdraad</strong>. Een goede aarde is essentieel.</li>
   <li>De fijnafstemming gebeurt met een variometer (een regelbare spoel) in de zenderhal.</li>
