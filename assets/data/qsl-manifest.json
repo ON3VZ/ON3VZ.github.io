@@ -758,5 +758,19 @@
     "band": "VLF",
     "mode": "CW",
     "freq": "0.0172"
+  },
+  {
+    "id": "g6ad-2026-12-18",
+    "image": "/assets/images/qsl/g6ad-2026-12-18.jpg",
+    "fromCall": "G6AD",
+    "fromName": "Ady",
+    "country": "England",
+    "continent": "Europe",
+    "date": "2026-12-18",
+    "time": "13:10z",
+    "band": "40m",
+    "mode": "SSB",
+    "freq": "7.184",
+    "rst": "59"
   }
 ]
