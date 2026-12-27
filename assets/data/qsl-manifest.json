@@ -772,5 +772,19 @@
     "mode": "SSB",
     "freq": "7.184",
     "rst": "59"
+  },
+  {
+    "id": "g6ad-2026-12-15",
+    "image": "/assets/images/qsl/g6ad-2026-12-15.jpg",
+    "fromCall": "G6AD",
+    "fromName": "Ady",
+    "country": "England",
+    "continent": "Europe",
+    "date": "2026-12-15",
+    "time": "21:41z",
+    "band": "80m",
+    "mode": "SSB",
+    "freq": "3.749",
+    "rst": "59"
   }
 ]
