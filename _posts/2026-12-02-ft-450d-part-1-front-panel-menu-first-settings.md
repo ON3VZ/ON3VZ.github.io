@@ -29,7 +29,7 @@ keywords: "Yaesu FT-450D, portable HF, front panel, menu settings, VFO, antenna 
 My home station is an Icom IC-7300 MK II, and it stays in the shack. For portable HF, on WWFF activations and on holiday, I now use a second radio: a **Yaesu FT-450D**, connected to the computer with a **Yaesu SCU-17** USB interface.
 
 <div class="fx-note" markdown="1">
-**In this part:** [The plan for this series](#the-plan-for-this-series) · [The front panel at a glance](#the-front-panel-at-a-glance) · [Three ideas that make the FT-450D click](#three-ideas-that-make-the-ft-450d-click) · [How the menu works](#how-the-menu-works) · [The first settings I changed](#the-first-settings-i-changed) · [Tuning: dial, steps and VFOs](#tuning-dial-steps-and-vfos) · [The internal antenna tuner](#the-internal-antenna-tuner) · [Power from a battery](#power-from-a-battery) · [Three resets, and which one to use](#three-resets-and-which-one-to-use) · [Next](#next)
+**In this part:** [The plan for this series](#the-plan-for-this-series) · [The front panel at a glance](#the-front-panel-at-a-glance) · [Three ideas that make the FT-450D click](#three-ideas-that-make-the-ft-450d-click) · [How the menu works](#how-the-menu-works) · [The first settings I changed](#the-first-settings-i-changed) · [Tuning: dial, steps and VFOs](#tuning-dial-steps-and-vfos) · [The internal antenna tuner](#the-internal-antenna-tuner) · [Am I really transmitting?](#am-i-really-transmitting-power-swr-and-your-signal) · [Power from a battery](#power-from-a-battery) · [Three resets, and which one to use](#three-resets-and-which-one-to-use) · [Next](#next)
 </div>
 
 The FT-450D is a compact HF and 6 m transceiver with an IF DSP and a built-in automatic antenna tuner. It is also a very different radio from the Icom. There is no spectrum scope and no waterfall, no touch screen, and many buttons do two or three things. Coming from the IC-7300, that takes some getting used to.
@@ -140,6 +140,10 @@ Made a mistake? While the value blinks, press **RCL/HOME** (24) to put that one 
 </div>
 
 <div class="fx-note" markdown="1">
+**MENU still lit, or blinking?** Then you are still in the menu, and the knobs change menu items instead of the radio. **Hold [F]** for one second until MENU goes out and **VFO-A** is back. And remember: a new value only counts after **Press DSP/SEL** (step 5) **and** **Hold [F]** (step 6). Skip one of them and the old value stays.
+</div>
+
+<div class="fx-note" markdown="1">
 If you only see a short menu, menu item **EXT MNU** is set to OFF. With OFF the radio shows only the 16 most used items. Set it to **ON** to see all 62.
 </div>
 
@@ -170,7 +174,7 @@ These are the first settings to change, before taking the radio outside. All of 
 
 ### Power: 25 W, and how to check it
 
-RFPOWER sets the power from 5 to 100 W. After setting it to 25, check it once into a dummy load or a well matched antenna: transmit a carrier in CW mode or a short FT8 cycle, with METER (9) on **PO**. Repeat after a menu reset, because a reset puts RFPOWER back to 100.
+RFPOWER sets the power from 5 to 100 W. After setting it to 25, check it once with the meter on **PO** (see [Am I really transmitting?](#am-i-really-transmitting-power-swr-and-your-signal) below). Repeat after a menu reset, because a reset puts RFPOWER back to 100.
 
 ### My Bands and My Modes
 
@@ -218,6 +222,102 @@ What the manual says about tuner memory:
 | Above 3:1 | Refuses to store. Fix the antenna first |
 
 An SWR above 3:1 on a resonant wire in the field almost always means something mechanical: a link not closed on one leg, a bad connector, or a wire touching the mast.
+
+## Am I really transmitting? Power, SWR and your signal
+
+On my first evening with the FT-450D I had the feeling that nothing was going out. The radio was fine; I was reading the meter wrong. These checks take five minutes and remove all doubt.
+
+### The meter: one bar, three scales
+
+The meter (A) is one bar with several rows of numbers:
+
+| When | What the bar shows | Read it on |
+|---|---|---|
+| Receiving | S-meter | the top row: 1, 3, 5, 7, 9, +20, +40, +60 |
+| Transmitting, **PO** selected | output power | the bright numbers in the bottom row: **10**, **50**, **100W** |
+| Transmitting, **SWR** selected | standing wave ratio | the bottom row: **1.5**, **2**, **3** |
+| Transmitting, **ALC** selected | how hard the audio drives the transmitter | low is good |
+
+<div class="fx-note" markdown="1">
+**25 W looks small.** The PO scale runs to 100 W and is not linear. At 25 W the bar stops **between the 10 and 50 marks**, roughly where S5 to S7 sit on the top row. That is correct, not a fault.
+</div>
+
+### Check the power (PO)
+
+The meter selection (PO, ALC, SWR) is changed **while transmitting**: each press of **METER** (9) goes PO, ALC, SWR, PO. The radio remembers your choice. Do not press [F] first: [F] then METER is the display dimmer.
+
+<div class="fx-how" markdown="1">
+<p class="fx-how-label">How to check your output power</p>
+
+1. Choose a free frequency in the CW part of the band, for example **7.020 to 7.035 MHz**. Listen first, then send `QRL?`.
+2. Press **MODE** until **CW** shows. Switch **KEYER** (14) **off**: the paddle now works as a straight key on the left lever only, which gives a steady carrier. **BK-IN** must be lit (**[F]** then **STO/VOX**), otherwise the key does not switch the radio to transmit.
+3. Press the **left paddle lever** and keep it pressed. **TX** lights up.
+4. While transmitting, press **METER** (9) until **PO** is lit bright on the left of the meter.
+5. Read the bar on the bright bottom numbers: at 25 W it stops between **10** and **50**.
+6. Release the lever. Switch **KEYER** on again for normal CW.
+</div>
+
+<div class="fx-note" markdown="1">
+**In SSB the bar only moves when you speak.** Silence is 0 W, that is how SSB works. Whistle or say a long "aaaa" to see the power.
+</div>
+
+### Check the SWR
+
+Two ways. The C.S key is the easiest, the METER way uses your real power.
+
+<div class="fx-how" markdown="1">
+<p class="fx-how-label">How to check SWR with the C.S key</p>
+
+1. Once: menu `PNL-C.S` = **SWR** (hold [F], turn DSP/SEL to `PNL-C.S`, press DSP/SEL, turn to SWR, press DSP/SEL, hold [F]).
+2. Choose a free frequency. Listen first.
+3. **Tap TUNE** (7) so that **TUNER** goes out: now you measure the antenna itself.
+4. **Hold C.S** (22) for two or three seconds. The radio sends a 10 W carrier in CW.
+5. Read the bar on **1.5, 2, 3**. Release C.S.
+6. Afterwards, set `PNL-C.S` back to **VCC** if you want the battery voltage on that key.
+</div>
+
+<div class="fx-how" markdown="1">
+<p class="fx-how-label">How to check SWR with the METER key</p>
+
+1. Transmit a carrier: CW with the left paddle lever pressed (KEYER off), or SSB with a long "aaaa".
+2. While transmitting, press **METER** until **SWR** is lit bright.
+3. Read the bar on **1.5, 2, 3**.
+</div>
+
+| SWR | Meaning | What to do |
+|---|---|---|
+| Below 1.5 | Excellent | Work without the tuner |
+| 1.5 to 2 | Good | **Hold TUNE** for two seconds |
+| 2 to 3 | Fair | The tuner copes; check the antenna |
+| Above 3 | Bad | Stop and fix the antenna |
+
+<div class="fx-note" markdown="1">
+**With TUNER on, the SWR is always close to 1:1.** The meter measures after the tuner, so it shows the match the tuner made, not your antenna. To judge the antenna, switch the tuner off first.
+</div>
+
+### Check that your signal reaches the outside world
+
+The meter only tells you what leaves the radio. These two checks tell you what arrives somewhere else.
+
+<div class="fx-how" markdown="1">
+<p class="fx-how-label">How to see yourself on the Reverse Beacon Network (CW)</p>
+
+1. Stay in the CW part of the band (7.020 to 7.035 MHz). Skimmers do not listen in the phone part.
+2. With KEYER on, send three times: `CQ CQ DE ON3VZ ON3VZ K`. The word **CQ** matters: the skimmers react to CQ followed by a callsign.
+3. Wait one minute.
+4. Open **73qrz.com/rbn** and enter your callsign, or open **reversebeacon.net**, type your call in the DX box and press **Enter**.
+5. Spots with an **SNR in dB** mean you are heard. The higher, the stronger.
+</div>
+
+<div class="fx-how" markdown="1">
+<p class="fx-how-label">How to hear yourself on a WebSDR (any mode)</p>
+
+1. On a phone or laptop, open a WebSDR, for example the one of the University of Twente: **websdr.ewi.utwente.nl:8901**.
+2. Type your frequency in kHz and choose the same mode as the radio.
+3. Turn the phone volume down or use earphones, to avoid feedback.
+4. Transmit a few seconds and watch the waterfall at your frequency: a trace means you are on the air.
+5. Nothing? On 40 m a receiver only 200 km away can sit in the skip zone. Pick one further away from the list on **websdr.org**.
+</div>
 
 ## Power from a battery
 
