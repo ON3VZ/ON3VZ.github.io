@@ -313,8 +313,14 @@ keywords: "SAQ, Grimeton, 17.2 kHz, VLF reception, loop antenna, Spectrum Lab se
   <li><a href="https://alexander.n.se/en/">Alexander Grimeton Friendship Association</a>: announcements, the report form and the e-QSL</li>
   <li><a href="https://www.youtube.com/channel/UC-83S-l9JKD1iuhsXx3XQ3g">Their YouTube channel</a> with the live streams</li>
   <li><a href="https://www.qsl.net/dl4yhf/spectra1.html">Spectrum Lab</a> by Wolfgang Buescher, DL4YHF</li>
+  <li><a href="/qsl-wall/">My QSL wall</a>, with the e-QSL from SAQ</li>
   <li><a href="/2026/11/15/saq-grimeton-listening-to-1924-on-17-2-khz/">My complete SAQ guide</a>, with the build plan of the loop</li>
 </ul>
+
+<figure class="saq-fig">
+  <a href="/qsl-wall/"><img src="/assets/images/qsl/saq-2026-12-24.jpg" alt="e-QSL from SAQ to ON3VZ confirming reception on 17.2 kHz on 24 December 2026" loading="lazy"></a>
+  <figcaption><span class="saq-figno">Fig. 12</span> The confirmation arrived: my e-QSL from SAQ, with the text of the Christmas telegram. It also hangs on <a href="/qsl-wall/">my QSL wall</a>. Card: Alexander Grimeton Friendship Association.</figcaption>
+</figure>
 
 <p>Eddy, thank you. Your antenna is on the air again, or better: it is listening again. And thank you to the volunteers in Grimeton, who got up early on Christmas Eve to start a machine that by all logic should have been silent for decades.</p>
 <p class="saq-sign">73 de ON3VZ</p>
