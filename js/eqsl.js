@@ -18,6 +18,7 @@
   var BG_SRC = '/assets/images/eqsl-bg.jpg';
   var TOLERANCE_MIN = 15;
 
+  var lastUpload = ''; // YYYYMMDD of the newest log export (added 2026-12-28)
   var qsos = null, bgImg = null, fontsReady = null;
 
   function $(id) { return document.getElementById(id); }
@@ -47,6 +48,11 @@
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (m) {
         var files = m && m.files ? m.files : ['archive.adi'];
+        // 2026-12-28: newest QRZ export date, taken from the file name (on3vz.<book>.<YYYYMMDDhhmmss>.adi)
+        files.forEach(function (f) {
+          var d = /\.(20\d{6})\d{6}\.adi$/i.exec(f);
+          if (d && d[1] > lastUpload) lastUpload = d[1];
+        });
         return Promise.all(files.map(function (f) {
           return fetch(DATA_DIR + f + ts).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; });
         }));
@@ -130,11 +136,14 @@
     var out = $('eqResults');
     if (!hits.length) {
       out.innerHTML = '<div class="eq-empty"><strong>No QSO with ' + esc(call) + ' in the log yet.</strong>' +
-        '<span>Logs are usually uploaded within a few days. Please check back later, or contact me if you think a QSO is missing.</span></div>';
+        (lastUpload
+          ? '<span><strong>My log was last updated on ' + niceDate(lastUpload) + '.</strong> Did we work each other around or after that date? Then your QSO is still on its way, so please check back in a few days. Was it earlier? Contact me and I will look it up.</span></div>'
+          : '<span>Logs are usually uploaded within a few days. Please check back later, or contact me if you think a QSO is missing.</span></div>');
       return;
     }
     var html = '<div class="eq-head"><span class="eq-count">' + hits.length + (hits.length === 1 ? ' QSO' : ' QSOs') + ' with ' + esc(call) + '</span>' +
-      '<span class="eq-hint">To download an eQSL, enter the UTC time of the QSO from your own log.</span></div>';
+      '<span class="eq-hint">To download an eQSL, enter the UTC time of the QSO from your own log.</span>' +
+      (lastUpload ? '<span class="eq-hint">Log updated on ' + niceDate(lastUpload) + '. Newer QSOs will follow.</span>' : '') + '</div>';
     hits.forEach(function (q, i) {
       html += '<div class="eq-row" data-i="' + i + '">' +
         '<div class="eq-cell"><span class="eq-k">Date</span><span class="eq-v">' + niceDate(q.date) + '</span></div>' +
