@@ -78,7 +78,7 @@ keywords: "friends nets, Flanders, weekly net, VHF, FM, repeater, SvxLink, DMR, 
 <p class="dm-lead">Sometimes you cannot see the forest for the trees. We have more ways to communicate than ever, and fewer QSOs. A friends net fixes that: a fixed time, a fixed frequency, and someone who makes sure everybody gets a turn. New people, other stories, and you are working with radio waves.</p>
 <p class="dm-byline">ON3VZ Kristof Cornelis · November 2026</p>
 
-But who, where, when and how? The nets are spread over club websites, the UBA, the VRA and a handful of repeater pages. This post bundles the ones I could **confirm on the club's own page**: FM, 80 m, SvxLink and DMR. Every net links to the club behind it. Nets I could only find on an old list are not in here.
+But who, where, when and how? The nets are spread over club websites, the UBA, the VRA and a handful of repeater pages. This post bundles the ones I could **confirm on the club's own page**: FM, 80 m, SvxLink and DMR. Every net links to the club behind it. The two Sunday nets on 80 m are the exception: they come from the CQ België calendar and are marked that way. Nets I could only find on an old list are not in here.
 
 <div class="dm-legend"><span class="l-what">VHF FM</span><span class="l-why">HF 80 m</span><span class="l-mean">DMR</span><span class="l-steps">SvxLink</span></div>
 
@@ -130,7 +130,9 @@ All times are Belgian local time. Tap a mode to filter. Today's row lights up.
 <div class="wk-net" data-main="dmr" data-mode="dmr"><span class="wk-time">16:00 UTC</span><a class="wk-club" href="https://www.on4mlb.be/2026/03/dmr-world-wide-check-in/">DMR World Wide Check-In</a><span class="wk-freq">DMR, BrandMeister TG 91</span><span class="wk-chips"><i class="m-dmr">DMR</i></span><span class="wk-note">Not Flemish: a worldwide net, listed because Saturday is otherwise empty</span></div>
 <div class="wk-none">No net in this mode.</div></div></div>
 <div class="wk-day" data-day="sun"><div class="wk-dayname">SUN<span class="wk-today">today</span></div><div class="wk-list">
+<div class="wk-net" data-main="hf" data-mode="hf"><span class="wk-time">09:15</span><a class="wk-club" href="https://cqbelgie.radio-actief.be/vriendenrondes/">West-Vlaamse UBA Vriendenronde (80 m)</a><span class="wk-freq">3.700 MHz LSB +/- QRM, ON4UVW, until 10:00</span><span class="wk-chips"><i class="m-hf">HF 80 m</i></span><span class="wk-note">Via the CQ België calendar, not confirmed on a club page</span></div>
 <div class="wk-net" data-main="vhf" data-mode="vhf"><span class="wk-time">09:30</span><a class="wk-club" href="https://www.uba-tra.be/west-vlaamse-vriendenronde/">West-Vlaamse UBA Vriendenronde</a><span class="wk-freq">144.575 MHz FM simplex, until 10:30</span><span class="wk-chips"><i class="m-vhf">VHF FM</i></span><span class="wk-note">A different West Flemish section leads each week</span></div>
+<div class="wk-net" data-main="hf" data-mode="hf"><span class="wk-time">10:00</span><a class="wk-club" href="https://cqbelgie.radio-actief.be/vriendenrondes/">KTK Kortrijk</a><span class="wk-freq">Around 3.655 MHz, until 11:00</span><span class="wk-chips"><i class="m-hf">HF 80 m</i></span><span class="wk-note">Via the CQ België calendar, not confirmed on a club page</span></div>
 <div class="wk-none">No net in this mode.</div></div></div>
 </div>
 
@@ -163,7 +165,7 @@ All times are Belgian local time. Tap a mode to filter. Today's row lights up.
 <div class="dm-box dm-warn" markdown="1">
 <p class="dm-box-label">Watch out</p>
 
-Clubs change times, take summer breaks and skip holidays. I last checked these pages on **9 November 2026**. Before you rely on a net, open the club link on its card. Missing a net, or something changed? Tell me via the [contact page](/contact/).
+Clubs change times, take summer breaks and skip holidays. I last checked the club pages on **9 November 2026**, and the 80 m nets and the SvxLink list on **28 December 2026**. Before you rely on a net, open the club link on its card. Missing a net, or something changed? Tell me via the [contact page](/contact/).
 </div>
 
 ## 2. Monthly and fortnightly nets {#fn-2}
@@ -224,7 +226,7 @@ SvxLink links repeaters (and some simplex gateways) over the internet. A call on
 </div>
 
 <details markdown="1">
-<summary><strong>SvxLink repeaters in Flanders</strong> (list version 4 of 14 May 2026, from CQ België)</summary>
+<summary><strong>SvxLink repeaters in Flanders</strong> (list version 5 of 21 December 2026, from CQ België)</summary>
 
 Set your radio's **receive** to the output frequency and **transmit** to the input frequency.
 
@@ -232,19 +234,20 @@ Set your radio's **receive** to the output frequency and **transmit** to the inp
 |---|---|---|---|---|
 | ON0APS | Appels | 438.3625 | 430.7625 | 79.7 |
 | ON0BRK | Brakel | 438.9125 | 431.3125 | 79.7 |
-| ON0BXL | Brussel | 439.550 | 431.950 | 131.8 |
+| ON0BXL | Brussel | 439.1375 | 431.5375 | 131.8 |
 | ON0CK | Ooigem | 439.2375 | 431.6375 | 79.7 |
 | ON0DEN | Dendermonde | 439.0375 | 431.4375 | 79.7 |
 | ON0GRC | Gent | 439.250 | 431.650 | 79.7 |
 | ON0HOE | Hoegaarden | 439.425 | 431.825 | 131.8 |
 | ON0LB | Vreren | 438.900 | 431.300 | 131.8 |
-| ON0LEE | Lede | 438.675 | 431.075 | 79.7 |
 | ON0ODR | Oudenaarde | 439.150 | 431.550 | 79.7 |
 | ON0ONZ | Knokke | 438.725 | 431.125 | 79.7 |
 | ON0ORA | Opwijk | 438.800 | 431.200 | 131.8 |
 | ON0OSB | Brugge | 439.4375 | 431.8375 | 79.7 |
 | ON0OST | Oostende | 439.300 | 431.700 | 79.7 |
 | ON0UHF | Oostduinkerke | 439.3375 | 431.7375 | 79.7 |
+
+**Changed in version 5:** ON0BXL moved to 439.1375 MHz (it was 439.550), and ON0LEE (Lede) is no longer on the list.
 
 Check the CQ België page for the latest version before you program these.
 </details>
@@ -299,7 +302,9 @@ On-demand groups are **dynamic**. A repeater or hotspot only carries one after s
 
 ## 7. 80 m: a word for ON3 {#fn-7}
 
-Only one confirmed net in the planner uses 80 m: the Grimbergen net on every other Wednesday, around 3.700 MHz with some QRM. As an ON3 I may only use part of each band, so look at the [UBA band plan](https://www.uba.be/en/hf/bandplanning) and the licence conditions before you call on HF. On the net itself the same check-in steps apply.
+Three nets in the planner use 80 m. Grimbergen alternates on Wednesday at 20:00 between 2 m and 3.700 MHz. On Sunday there is the West Flemish UBA net at 09:15 on 3.700 MHz, and the KTK net at 10:00 around 3.655 MHz. I found the two Sunday nets in the [CQ België calendar](https://cqbelgie.radio-actief.be/vriendenrondes/), not on a club page, so listen first. All frequencies can shift a little because of QRM.
+
+Good news for ON3: with a Class C licence you may use the whole 80 m band, 3.5 to 3.8 MHz, with a maximum of 25 W ([UBA table](https://www.uba.be/fr/info/frequences-puissances), in French). So you can simply join, in LSB. On the net itself the same check-in steps apply.
 
 ## 8. Sources and links {#fn-8}
 
