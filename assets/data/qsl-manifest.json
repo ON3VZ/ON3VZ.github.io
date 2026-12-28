@@ -786,5 +786,19 @@
     "mode": "SSB",
     "freq": "3.749",
     "rst": "59"
+  },
+  {
+    "id": "on2bv-2026-12-28",
+    "image": "/assets/images/qsl/on2bv-2026-12-28.jpg",
+    "fromCall": "ON2BV",
+    "fromName": "Bruno",
+    "country": "Belgium",
+    "continent": "Europe",
+    "date": "2026-12-28",
+    "time": "22:42z",
+    "band": "40m",
+    "mode": "FT8",
+    "freq": "7.076",
+    "rst": "+16"
   }
 ]
