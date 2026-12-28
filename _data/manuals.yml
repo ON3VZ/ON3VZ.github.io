@@ -68,6 +68,8 @@
         - ftm-510de-part-2-repeaters-channels-zones
         - ftm-510de-part-4-aprs-from-zero
         - ftm-510de-part-5-gm-mobile-hidden-features
+    - slug: radtel-rt-950-pro-ferrite-setup-belgian-zones
+      note: "Backup, Ferrite firmware, 316 channels in 28 zones and every key."
     - slug: half-a-year-in-shack-vhf-uhf-maas-amt-920-uv
       note: "A new channel list, scan groups and settings for the shack radio."
     - slug: flemish-friends-nets-weekly-planner
