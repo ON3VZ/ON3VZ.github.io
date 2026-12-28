@@ -19,7 +19,7 @@ extra_css:
   <section class="sk-hero container anim-1">
     <div class="section-label">ON3VZ · Portable</div>
     <h1 class="section-title">The outdoor shack</h1>
-    <p class="section-sub sk-lead">WWFF activations and field operations, from a 25 W HF station on a battery to a 5 W QRP kit that fits in a backpack. On VHF and UHF, three handhelds for FM and DMR, and the Belgian SvxLink network.</p>
+    <p class="section-sub sk-lead">WWFF activations and field operations, from a 25 W HF station on a battery to a 5 W QRP kit that fits in a backpack. On VHF and UHF, five handhelds for FM and DMR, and the Belgian SvxLink network.</p>
 
     <figure class="sk-hero__photo">
       <img src="/assets/images/qrp-portable-station-overview.jpg" width="1600" height="715" alt="The complete QRP portable station in the field: battery, buck converter at 11.50 V, QMX transceiver and speaker" fetchpriority="high">
@@ -64,6 +64,9 @@ extra_css:
           <li><b>Baofeng DM-1801 Pro</b><span>FM and DMR handheld</span></li>
           <!-- HD1-PORTABLE 2026-12-11: glance entry, remove this line and the one below to revert -->
           <li><b>Retevis Ailunce HD1</b><span>10 W FM and DMR handheld</span></li>
+          <!-- HANDHELDS-PORTABLE 2026-12-28: two glance entries, remove these lines to revert -->
+          <li><b>Radioddity GD-88</b><span>FM and DMR handheld with APRS</span></li>
+          <li><b>Radtel RT-950 Pro</b><span>10 W FM handheld with APRS</span></li>
           <li><b>SvxLink app</b><span>Belgian SVX Reflector network</span></li>
           <li><b>ABBREE BT mic</b><span>Bluetooth speaker microphone</span></li>
         </ul>
@@ -204,10 +207,46 @@ extra_css:
         <div class="sk-bands sk-bands--cyan"><span>2 m</span><span>70 cm</span><span>FM</span><span>DMR Tier II</span><span>10 W</span><span>IP67</span></div>
       </div>
     </div>
+
+    <!-- HANDHELDS-PORTABLE 2026-12-28: start. GD-88, RT-950 Pro and comparison table, delete up to the matching end marker to revert -->
+    <div class="sk-item">
+      <figure class="sk-item__photo sk-item__photo--hand"><img src="/assets/images/gd88/radio-dual-display.jpg" width="900" height="1200" style="aspect-ratio: 900 / 1200;" alt="Radioddity GD-88 with the hotspot channel HS 2061 on the upper line and the FM repeater ON0AND on the lower line" loading="lazy"></figure>
+      <div class="sk-item__body">
+        <div class="sk-kicker sk-kicker--cyan">DMR handheld with GPS and APRS</div>
+        <h3 class="sk-h3">Radioddity GD-88</h3>
+        <p>My third digital handheld, and the first that can show my position on the APRS map. It has two real receivers, so it listens to two channels at the same time.</p>
+        <p>The Belgian repeaters and zones are the same as on the HD1 and the Baofeng, so switching between the three takes no thinking. Here on the hotspot on the upper line and ON0AND (FM) on the lower line.</p>
+        <div class="sk-bands sk-bands--cyan"><span>2 m</span><span>70 cm</span><span>FM</span><span>DMR Tier II</span><span>7 W</span><span>APRS</span></div>
+      </div>
+    </div>
+
+    <article class="sk-card sk-hh-new">
+      <div class="sk-kicker sk-kicker--cyan">New · FM handheld with GPS and APRS</div>
+      <h3 class="sk-h3">Radtel RT-950 Pro</h3>
+      <p>The newest one, and the one to experiment with. It is an FM radio without DMR, but it has GPS and APRS on board and can also receive shortwave. I am setting it up now with the open Ferrite firmware, which lets it follow three channels, and with the same Belgian FM repeaters as the others.</p>
+      <div class="sk-bands sk-bands--cyan"><span>2 m</span><span>70 cm</span><span>FM</span><span>10 W</span><span>APRS</span><span>Shortwave receive</span></div>
+    </article>
+
+    <h3 class="sk-h3 sk-h3--section" id="handhelds-compared">Which one do I take?</h3>
+    <p>Five handhelds, each with its own job.</p>
+    <table class="sk-compare">
+      <thead><tr><th scope="col">Handheld</th><th scope="col">Modes</th><th scope="col">Power</th><th scope="col">Outdoors</th><th scope="col">GPS and APRS</th><th scope="col">I take it for</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Yaesu FT-65</th><td data-label="Modes">FM</td><td data-label="Power">5 W</td><td data-label="Outdoors">Splash proof, IP54</td><td data-label="GPS and APRS">No</td><td data-label="I take it for">Simple, reliable FM on a walk or activation</td></tr>
+        <tr><th scope="row">Baofeng DM-1801 Pro</th><td data-label="Modes">FM, DMR</td><td data-label="Power">5 W</td><td data-label="Outdoors">Dry weather only</td><td data-label="GPS and APRS">No</td><td data-label="I take it for">Everyday DMR in dry weather</td></tr>
+        <tr><th scope="row">Retevis Ailunce HD1</th><td data-label="Modes">FM, DMR</td><td data-label="Power">10 W on 2 m, 8 W on 70 cm</td><td data-label="Outdoors">Waterproof, IP67</td><td data-label="GPS and APRS">GPS only</td><td data-label="I take it for">Bad weather and distant repeaters</td></tr>
+        <tr><th scope="row">Radioddity GD-88</th><td data-label="Modes">FM, DMR</td><td data-label="Power">7 W</td><td data-label="Outdoors">Splash proof, IP54</td><td data-label="GPS and APRS">Yes, sends my position</td><td data-label="I take it for">APRS and two channels at once</td></tr>
+        <tr><th scope="row">Radtel RT-950 Pro</th><td data-label="Modes">FM</td><td data-label="Power">10 W</td><td data-label="Outdoors">Dry weather only</td><td data-label="GPS and APRS">Yes</td><td data-label="I take it for">Experimenting, FM repeaters and APRS</td></tr>
+      </tbody>
+    </table>
+    <!-- HANDHELDS-PORTABLE 2026-12-28: end -->
     <div class="sk-links">
       <a class="sk-link" href="/2026/10/29/dm1801pro-part-1-setup/"><span>Blog</span>Baofeng DM-1801 Pro: setup and codeplug</a>
       <a class="sk-link" href="/2026/10/29/dm1801pro-part-2-daily-use/"><span>Blog</span>Baofeng DM-1801 Pro: day to day use</a>
       <a class="sk-link" href="/2026/12/09/retevis-ailunce-hd1-setup-codeplug-daily-use/"><span>Blog</span>Retevis Ailunce HD1: setup, codeplug and daily use</a>
+      <!-- HANDHELDS-PORTABLE 2026-12-28: two GD-88 links, remove these lines to revert -->
+      <a class="sk-link" href="/2026/12/19/radioddity-gd-88-part-1-setup-cpeditor-codeplug/"><span>Blog</span>Radioddity GD-88: setup and codeplug</a>
+      <a class="sk-link" href="/2026/12/19/radioddity-gd-88-part-2-daily-use-qsy-hotspot-aprs/"><span>Blog</span>Radioddity GD-88: daily use and APRS</a>
     </div>
     <!-- HD1-PORTABLE 2026-12-11: end -->
   </section>
