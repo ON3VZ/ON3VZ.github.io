@@ -800,5 +800,20 @@
     "mode": "FT8",
     "freq": "7.076",
     "rst": "+16"
+  },
+  {
+    "id": "f4ctj-2026-12-28",
+    "image": "/assets/images/qsl/f4ctj-2026-12-28.jpg",
+    "fromCall": "F4CTJ",
+    "fromName": "Karim",
+    "qth": "Normandie, JN09OQ",
+    "country": "France",
+    "continent": "Europe",
+    "date": "2026-12-28",
+    "time": "22:54z",
+    "band": "80m",
+    "mode": "FT8",
+    "freq": "3.574",
+    "rst": "-02"
   }
 ]
