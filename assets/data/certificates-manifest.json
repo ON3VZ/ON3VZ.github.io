@@ -11,6 +11,11 @@
       "about": "Contacts with protected nature areas activated anywhere in the world."
     },
     {
+      "id": "dlff",
+      "name": "DLFF German Flora & Fauna",
+      "about": "Contacts with amateur stations in German national parks and nature reserves."
+    },
+    {
       "id": "bafara",
       "name": "BAFARA Award OR80AF",
       "about": "80 years of the Belgian Air Force, October 2026.",
@@ -97,6 +102,18 @@
       "image": "/assets/images/certificates/uba-on-contest-2026-ssb.jpg",
       "imageLarge": "/assets/images/certificates/uba-on-contest-2026-ssb-large.jpg",
       "alt": "UBA ON Contest 2026 certificate for ON3VZ, 40/80m SSB, ON stations, place 35 with 1650 points"
+    },
+    {
+      "id": "dlff-bronze-3342",
+      "program": "dlff",
+      "title": "DL Flora & Fauna in Bronze",
+      "detail": "Contacts with amateur stations in German national parks and nature reserves",
+      "number": "#3342",
+      "date": "2026-12-31",
+      "manager": "DL4BBH",
+      "image": "/assets/images/certificates/dlff-bronze-3342.jpg",
+      "imageLarge": "/assets/images/certificates/dlff-bronze-3342-large.jpg",
+      "alt": "DL Flora and Fauna certificate in bronze for ON3VZ, diploma number 3342, issued by DARC local chapter Syke (I25)"
     }
   ]
 }
